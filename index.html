@@ -165,6 +165,12 @@
     font-size:12px;font-weight:700;color:var(--ink-3);
     margin-left:auto;white-space:nowrap;
   }
+  .sec-note{
+    margin:-2px 2px 14px;
+    font-size:12.5px;line-height:1.6;color:var(--ink-3);
+    word-break:keep-all;
+  }
+  .sec-note b{color:var(--ink-2);font-weight:700}
 
   .cards{display:grid;gap:14px}
   @media (min-width:760px){
@@ -217,6 +223,7 @@
   .thumb .state.high{color:#A96A00;border-color:#F6DFAE;background:#FFFBF0}
   .thumb .state.top{color:var(--blue-deep);border-color:#C9E0FA;background:#F6FAFF}
   .thumb .state.new{color:var(--mint);border-color:#BFE9D9;background:#F4FCF9}
+  .thumb .state.ret{color:var(--blue-deep);border-color:#C9E0FA;background:#F6FAFF}
 
   .body{padding:12px 3px 0;display:flex;flex-direction:column;gap:8px;flex:1}
   .cats{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
@@ -366,7 +373,7 @@
 <div class="topbar">
   <div class="topbar-in">
     <span class="brand"><span class="dot"></span>오늘의 득템</span>
-    <span class="topdate">12/9 (수) 오전 9시 기준</span>
+    <span class="topdate">12/9 (수) 낮 12시 기준</span>
   </div>
 </div>
 
@@ -374,10 +381,10 @@
 
   <header class="hero">
     <p class="eyebrow">쿠팡 반품마켓 × 오늘특가</p>
-    <h1>오늘 챙길 만한<br><span class="accent">알뜰 특가</span> <span class="mark">6개</span></h1>
+    <h1>오늘 챙길 만한<br><span class="accent">알뜰 특가</span> <span class="mark">12개</span></h1>
     <p class="lede">
-      반품이라 더 싸진 득템 4개랑, 오늘만 내려간 생필품 2개만 골라 왔어요.
-      가격은 제가 직접 열어서 <b>하나하나 확인</b>했어요.
+      반품마켓에서 고른 8개랑, 오늘 내려간 생필품 4개만 담았어요.
+      가격은 오늘 제가 직접 열어서 <b>하나하나 확인</b>한 값이에요.
     </p>
 
     <div class="legend">
@@ -394,9 +401,14 @@
   <section>
     <div class="sec-head">
       <span class="num">1</span>
-      <h2>반품이라 더 싼 득템</h2>
-      <span class="cnt">4개 · 새 상품보다 최대 45% 저렴</span>
+      <h2>반품마켓에서 고른 득템</h2>
+      <span class="cnt">8개</span>
     </div>
+    <p class="sec-note">
+      <b>01~04번</b>은 상품 페이지에서 반품 등급 가격까지 확인한 상품이에요.
+      <b>05~08번</b>은 지금 올라온 <b>새 상품 판매가</b>이고, 반품 등급 상품이 풀리면 같은 페이지 안
+      ‘반품’ 버튼에서 이보다 더 싼 가격으로 고를 수 있어요.
+    </p>
     <div class="cards">
 
       <article class="deal">
@@ -503,6 +515,110 @@
         </div>
       </article>
 
+      <article class="deal">
+        <div class="thumb">
+          <span class="rank">05</span>
+          <img src="item5.jpg" alt="홈플래닛 초음파 가습기 4L RD210 화이트" width="640" height="640" loading="lazy">
+          <span class="state ret">반품 옵션 있음</span>
+        </div>
+        <div class="body">
+          <div class="cats"><span class="cat">가전 · 가습기</span></div>
+          <h3>홈플래닛 초음파 가습기 4L
+            <small>RD210 / 화이트 · 4L 대용량</small>
+          </h3>
+          <div class="price">
+            <span class="pct">52%</span>
+            <strong class="now">23,690<em>원</em></strong>
+            <span class="was">49,500원</span>
+          </div>
+          <div class="chips">
+            <span class="chip rocket">로켓배송</span>
+            <span class="chip plain">새 상품 판매가</span>
+          </div>
+          <p class="point">겨울 건조할 때 쓰는 4L 대용량. 반품 등급 상품이 올라오면 <span class="hl">이보다 더 내려가요</span>.</p>
+          <div class="meta"><span><strong>오늘 12시 확인</strong></span><span class="sep"></span><span>내일(목) 도착 예정</span></div>
+          <a class="go" href="https://link.coupang.com/a/jkBiDDXg4W">쿠팡에서 반품 옵션 확인하기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="deal">
+        <div class="thumb">
+          <span class="rank">06</span>
+          <img src="item6.jpg" alt="키친아트 솔리드 전기주전자 KAEK-B1500FT" width="640" height="640" loading="lazy">
+          <span class="state ret">반품 옵션 있음</span>
+        </div>
+        <div class="body">
+          <div class="cats"><span class="cat">주방 · 전기주전자</span></div>
+          <h3>키친아트 솔리드 전기주전자
+            <small>KAEK-B1500FT · 무선 전기주전자</small>
+          </h3>
+          <div class="price">
+            <span class="pct">59%</span>
+            <strong class="now">10,400<em>원</em></strong>
+            <span class="was">25,900원</span>
+          </div>
+          <div class="chips">
+            <span class="chip rocket">로켓배송</span>
+            <span class="chip plain">새 상품 판매가</span>
+          </div>
+          <p class="point">아침마다 쓰는 전기주전자, 정가 2만 원대가 <span class="hl">1만 원대</span>. 반품 등급도 자주 풀려요.</p>
+          <div class="meta"><span><strong>오늘 12시 확인</strong></span><span class="sep"></span><span>내일(목) 도착 예정</span></div>
+          <a class="go" href="https://link.coupang.com/a/jkBeRO0Xfg">쿠팡에서 반품 옵션 확인하기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="deal">
+        <div class="thumb">
+          <span class="rank">07</span>
+          <img src="item7.jpg" alt="스피디 양면발열 손난로 겸용 보조배터리 5200mAh 퍼플" width="640" height="640" loading="lazy">
+          <span class="state ret">반품 옵션 있음</span>
+        </div>
+        <div class="body">
+          <div class="cats"><span class="cat">생활 · 손난로</span></div>
+          <h3>스피디 양면발열 손난로 겸용 보조배터리
+            <small>5,200mAh · SPE-B2DHWP01 · 퍼플</small>
+          </h3>
+          <div class="price">
+            <span class="pct">69%</span>
+            <strong class="now">8,990<em>원</em></strong>
+            <span class="was">29,660원</span>
+          </div>
+          <div class="chips">
+            <span class="chip rocket">로켓배송</span>
+            <span class="chip plain">새 상품 판매가</span>
+          </div>
+          <p class="point">손난로로 쓰고 보조배터리로도 쓰는 5,200mAh. <span class="hl">8천 원대</span>라 하나씩 들이기 좋아요.</p>
+          <div class="meta"><span><strong>오늘 12시 확인</strong></span><span class="sep"></span><span>내일(목) 도착 예정</span></div>
+          <a class="go" href="https://link.coupang.com/a/jkBjty90zQ">쿠팡에서 반품 옵션 확인하기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="deal">
+        <div class="thumb">
+          <span class="rank">08</span>
+          <img src="item8.jpg" alt="오랄비 DB5 배터리 전동칫솔 3750 화이트 1개" width="640" height="640" loading="lazy">
+          <span class="state ret">반품 옵션 있음</span>
+        </div>
+        <div class="body">
+          <div class="cats"><span class="cat">생활 · 구강</span></div>
+          <h3>오랄비 DB5 배터리 전동칫솔
+            <small>3750 · 화이트 · 1개</small>
+          </h3>
+          <div class="price">
+            <span class="pct">35%</span>
+            <strong class="now">12,890<em>원</em></strong>
+            <span class="was">19,900원</span>
+          </div>
+          <div class="chips">
+            <span class="chip rocket">로켓배송</span>
+            <span class="chip plain">새 상품 판매가</span>
+          </div>
+          <p class="point">입문용 배터리 전동칫솔. <span class="hl">아이 칫솔 바꿔 줄 때</span> 부담 없는 가격이에요.</p>
+          <div class="meta"><span><strong>오늘 12시 확인</strong></span><span class="sep"></span><span>내일(목) 도착 예정</span></div>
+          <a class="go" href="https://link.coupang.com/a/jkBheiSRVs">쿠팡에서 반품 옵션 확인하기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
     </div>
   </section>
 
@@ -512,14 +628,14 @@
     <div class="sec-head">
       <span class="num">2</span>
       <h2>오늘 하루 내려간 생필품</h2>
-      <span class="cnt">2개 · 내일 아침까지</span>
+      <span class="cnt">4개</span>
     </div>
     <div class="cards">
 
       <article class="deal">
         <div class="thumb">
-          <span class="rank">05</span>
-          <img src="item5.jpg" alt="코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤 2팩" width="640" height="640" loading="lazy">
+          <span class="rank">09</span>
+          <img src="item9.jpg" alt="코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤 2팩" width="640" height="640" loading="lazy">
           <span class="state new">와우회원가</span>
         </div>
         <div class="body">
@@ -537,7 +653,7 @@
             <span class="chip wow">와우회원가</span>
             <span class="chip plain">10m당 117원</span>
           </div>
-          <p class="point">한 달에 <span class="hl">5만 명 넘게 사 간 화장지</span>. 60롤이면 세 식구 두 달은 넉넉해요.</p>
+          <p class="point">한 달에 <span class="hl">5만 명 넘게 사 간 화장지</span>. 60롤이면 두 달은 넉넉해요.</p>
           <div class="meta"><span><strong>상품평 96만</strong></span><span class="sep"></span><span>내일(목) 12/10 도착</span></div>
           <a class="go wowbtn" href="https://link.coupang.com/a/jksfkJDcSi">쿠팡에서 가격 확인하기 <span class="arrow">→</span></a>
         </div>
@@ -545,8 +661,8 @@
 
       <article class="deal">
         <div class="thumb">
-          <span class="rank">06</span>
-          <img src="item6.jpg" alt="피죤 강력탈취 섬유유연제 핑크로즈 3.1L 4개" width="640" height="640" loading="lazy">
+          <span class="rank">10</span>
+          <img src="item10.jpg" alt="피죤 강력탈취 섬유유연제 핑크로즈 3.1L 4개" width="640" height="640" loading="lazy">
           <span class="state new">와우회원가</span>
         </div>
         <div class="body">
@@ -570,21 +686,74 @@
         </div>
       </article>
 
+      <article class="deal">
+        <div class="thumb">
+          <span class="rank">11</span>
+          <img src="item11.jpg" alt="퍼실 딥클린 초미세세탁 라벤더젤 겸용 액체세제 리필 2L 1개" width="640" height="640" loading="lazy">
+          <span class="state new">오늘 확인가</span>
+        </div>
+        <div class="body">
+          <div class="cats"><span class="cat">생필품 · 세탁세제</span></div>
+          <h3>퍼실 딥클린 초미세세탁 라벤더젤 겸용 액체세제 리필
+            <small>2L · 1개</small>
+          </h3>
+          <div class="price">
+            <span class="pct">63%</span>
+            <strong class="now">8,390<em>원</em></strong>
+            <span class="was">22,900원</span>
+          </div>
+          <div class="chips">
+            <span class="chip rocket">로켓배송</span>
+            <span class="chip plain">2L 리필</span>
+          </div>
+          <p class="point">정가 2만 원대가 <span class="hl">8천 원대</span>. 빨래 많은 겨울에 리필 하나 담아 두면 좋아요.</p>
+          <div class="meta"><span><strong>오늘 12시 확인</strong></span><span class="sep"></span><span>내일(목) 도착 예정</span></div>
+          <a class="go wowbtn" href="https://link.coupang.com/a/jkBkrMonim">쿠팡에서 가격 확인하기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="deal">
+        <div class="thumb">
+          <span class="rank">12</span>
+          <img src="item12.jpg" alt="순샘 구연산 자몽향 주방세제 리필 1.6L 2개" width="640" height="640" loading="lazy">
+          <span class="state new">오늘 확인가</span>
+        </div>
+        <div class="body">
+          <div class="cats"><span class="cat">생필품 · 주방세제</span></div>
+          <h3>순샘 구연산 자몽향 주방세제 리필
+            <small>1.6L × 2개</small>
+          </h3>
+          <div class="price">
+            <span class="pct">72%</span>
+            <strong class="now">7,150<em>원</em></strong>
+            <span class="was">26,000원</span>
+          </div>
+          <div class="chips">
+            <span class="chip rocket">로켓배송</span>
+            <span class="chip plain">1.6L × 2개</span>
+          </div>
+          <p class="point">설거지통에 붓는 <span class="hl">1.6L 리필 두 개</span>. 늘 쓰는 물건이라 이 가격이면 넉넉해요.</p>
+          <div class="meta"><span><strong>오늘 12시 확인</strong></span><span class="sep"></span><span>내일(목) 도착 예정</span></div>
+          <a class="go wowbtn" href="https://link.coupang.com/a/jkBliZrUn6">쿠팡에서 가격 확인하기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
     </div>
   </section>
 
   <div class="tips">
-    <h2><span class="ico">✓</span>반품 특가, 이렇게 사면 돼요</h2>
+    <h2><span class="ico">✓</span>특가, 이렇게 사면 돼요</h2>
     <ol>
       <li>상품 페이지를 열면 가격 옆에 <b>‘새 상품 (n) / 반품 (m)’</b> 버튼이 있어요. <b>반품 옵션 꼭 눌러 보세요.</b></li>
-      <li>그 안에서 등급(미개봉·최상·상·중)을 고르면 위에 적은 가격이 나와요. 등급마다 가격이 달라요.</li>
+      <li>그 안에서 등급(미개봉·최상·상·중)을 고르면 01~04번에 적은 가격이 나와요. 등급마다 가격이 달라요.</li>
       <li>반품은 수량이 적어서 금방 품절돼요. 마음에 들면 미루지 않는 게 좋아요.</li>
-      <li>오늘특가 두 개의 <b>‘와우회원가’는 쿠팡 와우 멤버십 기준 가격</b>이에요.</li>
+      <li><b>05~08번</b>은 지금 올라온 <b>새 상품 판매가</b>예요. 반품 등급 상품은 같은 페이지의 ‘반품’ 버튼에서 따로 골라야 하고, 등급이 높을수록 조금 더 비싸요.</li>
+      <li><b>09~10번의 ‘와우회원가’</b>는 쿠팡 와우 멤버십 기준 가격이에요.</li>
     </ol>
   </div>
 
   <footer>
-    가격 확인 시각: 2026년 12월 9일 오전 9시 ~ 9시 35분 (쿠팡 앱·웹 기준). 쿠폰·재고·판매자 사정에 따라 실제 결제 가격과 등급 구성은 달라질 수 있어요.
+    가격 확인 시각: 2026년 12월 9일 오전 9시~9시 35분(01~04·09~10번), 낮 12시경(05~08·11~12번). 쿠폰·재고·판매자 사정에 따라 실제 결제 가격과 등급 구성은 달라질 수 있어요.
     <span class="law">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   </footer>
 
