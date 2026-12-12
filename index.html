@@ -693,6 +693,17 @@
     color:#101012;font-variant-numeric:tabular-nums;
   }
   #pane-travel .pkg-sum .sum-v em{font-style:normal;font-size:.58em;font-weight:800;color:var(--gold-ink);margin-left:1px}
+  #pane-travel .pkg-sum .sum-save{
+    flex:1 0 100%;display:flex;align-items:center;justify-content:center;gap:5px;
+    margin-top:2px;padding:5px 10px;border-radius:9px;
+    font-size:11.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35;text-align:center;
+    color:var(--gold-bright);background:linear-gradient(135deg,#18181B 0%, #2E2820 52%, #18181B 100%);
+    border:1px solid rgba(212,175,55,.55);
+    box-shadow:0 2px 10px rgba(24,24,27,.20), inset 0 1px 0 rgba(255,255,255,.07);
+    font-variant-numeric:tabular-nums;
+  }
+  #pane-travel .pkg-sum .sum-save::before{content:"✦";font-size:9px;color:var(--gold-2)}
+  #pane-travel .pkg-sum .sum-save b{color:#FFF1C1;font-weight:800}
   #pane-travel .pkg-sum .sum-note{
     flex:1 0 100%;font-size:10.5px;font-weight:700;color:#9A7C2A;letter-spacing:-.01em;
   }
@@ -877,6 +888,19 @@
   }
   #pane-travel .now em{font-style:normal;font-size:.6em;font-weight:700;margin-left:1px}
   #pane-travel .was{font-size:12.5px;color:var(--ink-3);text-decoration:line-through}
+  /* 실제 할인 금액 배지 — 정가 대비 얼마나 깎이는지 한눈에 */
+  #pane-travel .price .save{
+    display:inline-flex;align-items:center;gap:4px;align-self:center;
+    font-size:11.5px;font-weight:800;letter-spacing:-.02em;line-height:1;
+    color:#1A1A1D;background:var(--gold-grad);
+    padding:4px 9px 4px 8px;border-radius:999px;white-space:nowrap;
+    border:1px solid rgba(255,255,255,.62);
+    box-shadow:0 2px 9px rgba(197,155,39,.34), inset 0 1px 0 rgba(255,255,255,.7);
+    font-variant-numeric:tabular-nums;
+  }
+  #pane-travel .price .save::before{
+    content:"▼";font-size:7.5px;line-height:1;color:#6B5108;transform:translateY(-.5px);
+  }
   #pane-travel .meta{
     display:flex;align-items:center;gap:6px;flex-wrap:wrap;
     font-size:11.5px;color:var(--ink-3);
@@ -1400,6 +1424,7 @@ document.documentElement.className = document.documentElement.className.replace(
         <li><b>숙소는 독채·프라이빗 풀빌라·스파 위주</b>에, 부대시설 좋은 <b>5성 호캉스 호텔 1곳</b>을 더했어요. 가격은 <b>1박 최저가</b>고 날짜·요일·객실에 따라 달라져요.</li>
         <li><b>놀거리는 그 숙소에서 차로 갈 수 있는 같은 지역</b>만 붙였어요. 가격은 판매처 판매가고 다음 날 바로 쓸 수 있는 권종 위주예요.</li>
         <li><b>10% 할인</b>은 쿠팡 <b>와우회원</b> 가격이에요. 비회원은 정가로 보일 수 있어요.</li>
+        <li><b>▼ 6,750원 할인</b> 배지는 <b>정가에서 실제로 깎이는 금액</b>이에요. 코스 위쪽 <b>총 할인</b>은 그 코스 두 상품의 할인 금액을 더한 값이에요.</li>
       </ul>
     </div>
   
@@ -1419,6 +1444,7 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">83,950<em>원~</em></strong>
+        <span class="sum-save">최대 <b>27%</b> · 총 <b>15,550원</b> 할인</span>
         <span class="sum-note">숙소 60,750 + 놀거리 23,200 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">✨</span>해 질 때 미륵산 케이블카로 바다를 한 번에 보고, 해 진 뒤엔 디피랑 불빛. 마지막은 테라스에서 와인 한 잔.</p>
@@ -1474,6 +1500,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">10%</span>
             <strong class="now">60,750<em>원</em></strong>
             <span class="was">67,500원</span>
+            <span class="save">6,750원 할인</span>
           </div>
           <div class="meta">
             <span class="chip wow">와우회원 10%</span>
@@ -1511,6 +1538,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">27%</span>
             <strong class="now">23,200<em>원</em></strong>
             <span class="was">32,000원</span>
+            <span class="save">8,800원 할인</span>
           </div>
           <div class="meta">
             <span class="chip deal">정가 대비 27%</span>
@@ -1536,6 +1564,7 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">95,000<em>원~</em></strong>
+        <span class="sum-save">최대 <b>21%</b> · 총 <b>10,000원</b> 할인</span>
         <span class="sum-note">숙소 59,500 + 놀거리 35,500 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🐬</span>비 와도 되는 실내 아쿠아리움으로 하루를 보내고, 밤엔 아이 재울 수 있는 조용한 독채. 제주 동부로 들어가는 코스.</p>
@@ -1625,6 +1654,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">21%</span>
             <strong class="now">35,500<em>원</em></strong>
             <span class="was">45,500원</span>
+            <span class="save">10,000원 할인</span>
           </div>
           <div class="meta">
             <span class="chip deal">12월 특가 21%</span>
@@ -1650,6 +1680,7 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">113,700<em>원~</em></strong>
+        <span class="sum-save">최대 <b>10%</b> · 총 <b>11,300원</b> 할인</span>
         <span class="sum-note">숙소 90,000 + 놀거리 23,700 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🎢</span>첫날은 숙소 프라이빗 풀에서 물놀이, 다음 날은 이천 테르메덴 온천 풀. 물놀이를 두 번 하는 코스예요.</p>
@@ -1703,6 +1734,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">10%</span>
             <strong class="now">90,000<em>원</em></strong>
             <span class="was">100,000원</span>
+            <span class="save">10,000원 할인</span>
           </div>
           <div class="meta">
             <span class="chip wow">와우회원 10%</span>
@@ -1740,6 +1772,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">5%</span>
             <strong class="now">23,700<em>원</em></strong>
             <span class="was">25,000원</span>
+            <span class="save">1,300원 할인</span>
           </div>
           <div class="meta">
             <span class="chip deal">겨울 시즌권</span>
@@ -1765,6 +1798,7 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">113,700<em>원~</em></strong>
+        <span class="sum-save">최대 <b>25%</b> · 총 <b>15,300원</b> 할인</span>
         <span class="sum-note">숙소 101,700 + 놀거리 12,000 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">📸</span>낮엔 파스텔 지붕 골목에서 인생샷, 밤엔 숲이 창에 걸린 실내 풀. 사진만 남는 하루.</p>
@@ -1818,6 +1852,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">10%</span>
             <strong class="now">101,700<em>원</em></strong>
             <span class="was">113,000원</span>
+            <span class="save">11,300원 할인</span>
           </div>
           <div class="meta">
             <span class="chip wow">와우회원 10%</span>
@@ -1855,6 +1890,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">25%</span>
             <strong class="now">12,000<em>원</em></strong>
             <span class="was">16,000원</span>
+            <span class="save">4,000원 할인</span>
           </div>
           <div class="meta">
             <span class="chip deal">정가 대비 25%</span>
@@ -1880,6 +1916,7 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">328,900<em>원~</em></strong>
+        <span class="sum-save">최대 <b>10%</b> · 총 <b>36,100원</b> 할인</span>
         <span class="sum-note">숙소 315,900 + 놀거리 13,000 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🌿</span>걸음은 적게, 풍경은 크게. 창 전체가 산으로 열린 조용한 풀빌라에서 하루, 다음 날 바다 위 케이블카 한 번.</p>
@@ -1934,6 +1971,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">10%</span>
             <strong class="now">315,900<em>원</em></strong>
             <span class="was">351,000원</span>
+            <span class="save">35,100원 할인</span>
           </div>
           <div class="meta">
             <span class="chip wow">와우회원 10%</span>
@@ -1971,6 +2009,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">7%</span>
             <strong class="now">13,000<em>원</em></strong>
             <span class="was">14,000원</span>
+            <span class="save">1,000원 할인</span>
           </div>
           <div class="meta">
             <span class="chip deal">정가 대비 7%</span>
@@ -1996,6 +2035,7 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">177,499<em>원~</em></strong>
+        <span class="sum-save">최대 <b>5%</b> · 총 <b>1,500원</b> 할인</span>
         <span class="sum-note">숙소 148,999 + 놀거리 28,500 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🏙️</span>공항 옆 섬에서 하루는 호텔 물놀이, 다음 날은 씨메르에서 반나절. 두 곳 다 영종해안남로라 차로 5~10분이면 옮겨요.</p>
@@ -2086,6 +2126,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">5%</span>
             <strong class="now">28,500<em>원</em></strong>
             <span class="was">30,000원</span>
+            <span class="save">1,500원 할인</span>
           </div>
           <div class="meta">
             <span class="chip deal">정가 대비 5%</span>
@@ -2111,6 +2152,7 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">180,900<em>원~</em></strong>
+        <span class="sum-save">최대 <b>43%</b> · 총 <b>17,100원</b> 할인</span>
         <span class="sum-note">숙소 159,000 + 놀거리 21,900 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🏯</span>형산강 끝 독채 한옥에서 물놀이로 하루, 다음 날 아침엔 경주월드. 밤엔 대릉원·황리단길 야경까지 차로 10분 안팎이에요.</p>
@@ -2200,6 +2242,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">43%</span>
             <strong class="now">21,900<em>원</em></strong>
             <span class="was">39,000원</span>
+            <span class="save">17,100원 할인</span>
           </div>
           <div class="meta">
             <span class="chip deal">정가 대비 43%</span>
@@ -2225,6 +2268,7 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">214,410<em>원~</em></strong>
+        <span class="sum-save">최대 <b>10%</b> · 총 <b>22,490원</b> 할인</span>
         <span class="sum-note">숙소 202,410 + 놀거리 12,000 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🌊</span>연곡 바다 앞 풀빌라에서 노을, 다음 날 경포의 아르떼뮤지엄에서 빛. 비가 와도 반은 실내라 일정이 안 무너져요.</p>
@@ -2278,6 +2322,7 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="pct">10%</span>
             <strong class="now">202,410<em>원</em></strong>
             <span class="was">224,900원</span>
+            <span class="save">22,490원 할인</span>
           </div>
           <div class="meta">
             <span class="chip wow">와우회원 10%</span>
