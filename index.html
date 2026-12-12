@@ -638,11 +638,22 @@
   }
 
   /* course */
-  #pane-travel .pkg{margin-top:30px;scroll-margin-top:calc(var(--topbar-h) + 78px)}
+  #pane-travel .pkg{
+    position:relative;margin-top:28px;padding:11px 11px 13px;
+    background:linear-gradient(180deg, rgba(255,255,255,.94) 0%, rgba(255,251,242,.97) 42%, rgba(250,241,221,.78) 100%);
+    border:1px solid rgba(212,175,55,.42);border-radius:26px;
+    box-shadow:0 2px 4px rgba(110,84,20,.05), 0 16px 40px rgba(110,84,20,.10);
+    scroll-margin-top:calc(var(--topbar-h) + 78px);
+  }
+  #pane-travel .pkg::before{
+    content:"";position:absolute;left:30px;right:30px;top:-1px;height:2px;border-radius:2px;
+    background:var(--gold-grad);opacity:.95;pointer-events:none;
+  }
   #pane-travel .pkg-head{
-    background:linear-gradient(135deg,#FFFFFF 0%, #FFFCF7 46%, #FBF3DF 100%);
-    border:1px solid rgba(212,175,55,.34);border-radius:22px;
-    padding:15px 16px 14px;box-shadow:0 10px 26px rgba(110,84,20,.10);margin-bottom:15px;
+    background:linear-gradient(135deg,#FFFFFF 0%, #FFFCF7 50%, #FBF1D8 100%);
+    border:1px solid rgba(212,175,55,.30);border-radius:19px;
+    padding:13px 14px;box-shadow:0 1px 2px rgba(70,52,10,.04), 0 6px 16px rgba(110,84,20,.07);
+    margin-bottom:12px;
   }
   #pane-travel .pkg-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
   #pane-travel .pkg-no{
@@ -666,6 +677,24 @@
   }
   #pane-travel .pkg-head h2 small{
     display:block;margin-top:3px;font-size:12px;font-weight:600;color:var(--ink-3);letter-spacing:-.01em;
+  }
+  #pane-travel .pkg-sum{
+    margin:11px 0 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    background:linear-gradient(135deg,#FFF7E2 0%, #FBEECB 100%);
+    border:1px solid rgba(197,155,39,.45);border-radius:13px;padding:8px 12px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.8);
+  }
+  #pane-travel .pkg-sum .sum-k{
+    font-size:11px;font-weight:800;color:var(--gold-ink);letter-spacing:-.01em;
+  }
+  #pane-travel .pkg-sum .sum-k::before{content:"🎟";margin-right:4px}
+  #pane-travel .pkg-sum .sum-v{
+    margin-left:auto;font-size:20px;font-weight:800;letter-spacing:-.04em;line-height:1;
+    color:#101012;font-variant-numeric:tabular-nums;
+  }
+  #pane-travel .pkg-sum .sum-v em{font-style:normal;font-size:.58em;font-weight:800;color:var(--gold-ink);margin-left:1px}
+  #pane-travel .pkg-sum .sum-note{
+    flex:1 0 100%;font-size:10.5px;font-weight:700;color:#9A7C2A;letter-spacing:-.01em;
   }
   #pane-travel .route{
     margin:11px 0 0;display:flex;align-items:flex-start;gap:8px;
@@ -693,15 +722,18 @@
   }
   #pane-travel .tl-row li b{color:var(--ink);font-weight:800}
 
-  #pane-travel .stays{display:grid;gap:16px}
+  #pane-travel .stays{display:grid;gap:12px}
   @media (min-width:760px){
-    #pane-travel .stays{grid-template-columns:1fr 1fr}
+    #pane-travel .stays{grid-template-columns:1fr 1fr;gap:14px}
+    #pane-travel .pkg{padding:16px 16px 18px;border-radius:30px}
+    #pane-travel .pkg-head{padding:16px 18px}
   }
 
   /* stay card */
   #pane-travel .stay{
-    background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;
-    box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;
+    background:var(--paper);border:1px solid rgba(212,175,55,.24);border-radius:19px;overflow:hidden;
+    box-shadow:0 1px 2px rgba(70,52,10,.04), 0 6px 16px rgba(110,84,20,.06);
+    display:flex;flex-direction:column;min-width:0;
     transition:box-shadow .22s ease,transform .22s ease;
   }
   @media (hover:hover){
@@ -731,14 +763,24 @@
     background:linear-gradient(to top, rgba(18,14,6,.52) 0%, rgba(18,14,6,.14) 34%, rgba(18,14,6,0) 58%);
   }
   #pane-travel .photo::after{display:none}
-  #pane-travel .rank{
-    position:absolute;top:10px;left:10px;z-index:3;
-    display:inline-flex;align-items:center;justify-content:center;
-    min-width:27px;height:27px;padding:0 8px;background:rgba(255,252,247,.96);
-    color:var(--gold-ink);font-weight:800;font-size:13px;border-radius:10px;
-    border:1px solid rgba(212,175,55,.55);
-    box-shadow:0 2px 8px rgba(18,14,6,.22);
+  #pane-travel .role{
+    position:absolute;top:0;left:0;z-index:3;
+    display:inline-flex;align-items:center;
+    padding:6px 11px 6px 10px;border-radius:0 0 12px 0;
+    font-weight:800;line-height:1;white-space:nowrap;
+    background:rgba(255,252,247,.95);color:var(--gold-ink);
+    border-right:1px solid rgba(212,175,55,.5);border-bottom:1px solid rgba(212,175,55,.5);
+    box-shadow:0 2px 8px rgba(18,14,6,.18);
+    backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
   }
+  #pane-travel .role b{font-size:10px;font-weight:800;letter-spacing:.14em}
+  #pane-travel .role span{font-size:10.5px;font-weight:800;letter-spacing:-.01em;opacity:.9}
+  #pane-travel .role b + span::before{content:"·";margin:0 4px;opacity:.5}
+  #pane-travel .role.play{
+    background:linear-gradient(135deg,#B76E79 0%, #8E4E58 100%);color:#fff;
+    border-color:rgba(255,255,255,.34);border-right-color:rgba(255,255,255,.34);
+  }
+  #pane-travel .role.play span{opacity:.92}
   #pane-travel .kind{
     position:absolute;top:10px;right:10px;z-index:3;
     font-size:11px;font-weight:800;letter-spacing:-.01em;
@@ -844,14 +886,6 @@
   #pane-travel .meta .chip.plain{background:#F6F2E6;color:var(--ink-2)}
   #pane-travel .meta .chip.deal{background:var(--terra-wash);color:var(--rose-deep)}
   #pane-travel .meta .dot{width:3px;height:3px;border-radius:50%;background:rgba(212,175,55,.6)}
-
-  #pane-travel .pairline{
-    display:block;font-size:11.8px;line-height:1.55;font-weight:700;
-    color:var(--gold-ink);background:linear-gradient(135deg,#FFFCF7 0%, #FBF3DF 100%);
-    border-left:3px solid var(--gold-1);border-radius:10px;padding:8px 10px;
-    word-break:keep-all;
-  }
-  #pane-travel .pairline .n{font-weight:800;color:#B8912A;margin-right:4px}
 
   #pane-travel .go{
     margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;
@@ -1382,6 +1416,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>연인 로맨틱 야경 코스
         <small>커플·신혼 추천 · 노을 케이블카 → 디피랑 야경 → 테라스 와인</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">83,950<em>원~</em></strong>
+        <span class="sum-note">숙소 60,750 + 놀거리 23,200 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">✨</span>해 질 때 미륵산 케이블카로 바다를 한 번에 보고, 해 진 뒤엔 디피랑 불빛. 마지막은 테라스에서 와인 한 잔.</p>
       <div class="tl" data-card="D1 케이블카 노을 → 디피랑 야경 · D2 동피랑 골목 산책">
         <div class="tl-row">
@@ -1416,7 +1455,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay1_4.jpg" alt="통영 프레전트 감성펜션 오션뷰 객실" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay1_5.jpg" alt="통영 프레전트 감성펜션 루프탑 라운지" loading="lazy" draggable="false">
             </div>
-            <span class="rank">01</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind warm">감성펜션</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1440,7 +1479,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip wow">와우회원 10%</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>02번 통영 케이블카+디피랑</b> · 디피랑은 걸어서 5분, 케이블카역은 차로 20분</div>
           <a class="go" href="https://link.coupang.com/a/jpL9FJSBXg">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1453,7 +1491,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure1_2.jpg" alt="통영 케이블카 상부 전망대 스카이워크" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure1_3.jpg" alt="통영 케이블카역과 한려수도 전망" loading="lazy" draggable="false">
             </div>
-            <span class="rank">02</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1478,7 +1516,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip deal">정가 대비 27%</span>
             <span class="dot"></span><span>묶음 할인권</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>01번 프레전트에 묶는 놀거리 · 디피랑은 숙소에서 걸어서 5분</div>
           <a class="go" href="https://link.coupang.com/a/jpNc1uyaaG">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1496,6 +1533,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>유아·어린이 가족 나들이 코스
         <small>아이와 함께 · 실내 아쿠아리움 → 조용한 독채 → 아침 산책</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">95,000<em>원~</em></strong>
+        <span class="sum-note">숙소 59,500 + 놀거리 35,500 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">🐬</span>비 와도 되는 실내 아쿠아리움으로 하루를 보내고, 밤엔 아이 재울 수 있는 조용한 독채. 제주 동부로 들어가는 코스.</p>
       <div class="tl" data-card="D1 아쿠아플라넷(실내) → 동부 독채 · D2 송당 산책 후 공항">
         <div class="tl-row">
@@ -1529,7 +1571,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay2_4.jpg" alt="제주 순덕이별당 거실과 계단" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay2_5.jpg" alt="제주 순덕이별당 주방" loading="lazy" draggable="false">
             </div>
-            <span class="rank">03</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">독채 스테이</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1551,7 +1593,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip plain">독채</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>04번 아쿠아플라넷 제주</b> · 중문까지 차로 50분 안팎</div>
           <a class="go" href="https://link.coupang.com/a/jpMhSHj8ai">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1564,7 +1605,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure2_2.jpg" alt="아쿠아플라넷 제주 해저터널" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure2_3.jpg" alt="아쿠아플라넷 제주 해녀 공연" loading="lazy" draggable="false">
             </div>
-            <span class="rank">04</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1589,7 +1630,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip deal">12월 특가 21%</span>
             <span class="dot"></span><span>실내 관람</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>03번 순덕이별당에 묶는 놀거리 · 유모차로 한 바퀴 도는 실내 코스</div>
           <a class="go" href="https://link.coupang.com/a/jpNeJiTrJk">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1607,6 +1647,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>초등·신나는 액티비티 코스
         <small>물놀이 좋아하는 초등과 · 숙소 프라이빗 풀 → 이천 테르메덴</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">113,700<em>원~</em></strong>
+        <span class="sum-note">숙소 90,000 + 놀거리 23,700 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">🎢</span>첫날은 숙소 프라이빗 풀에서 물놀이, 다음 날은 이천 테르메덴 온천 풀. 물놀이를 두 번 하는 코스예요.</p>
       <div class="tl" data-card="D1 숙소 프라이빗 풀·바비큐 · D2 이천 테르메덴(차 40~50분)">
         <div class="tl-row">
@@ -1639,7 +1684,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay3_4.jpg" alt="양평 에피소드706 대형 제트스파" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay3_5.jpg" alt="양평 에피소드706 복층 침실" loading="lazy" draggable="false">
             </div>
-            <span class="rank">05</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">프라이빗 풀</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1663,7 +1708,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip wow">와우회원 10%</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>06번 이천 테르메덴</b> · 같은 수도권, 차로 40~50분</div>
           <a class="go" href="https://link.coupang.com/a/jpNItcE3fE">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1676,7 +1720,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure3_2.jpg" alt="이천 테르메덴 실내 풀장" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure3_3.jpg" alt="이천 테르메덴 노천 스파" loading="lazy" draggable="false">
             </div>
-            <span class="rank">06</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1701,7 +1745,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip deal">겨울 시즌권</span>
             <span class="dot"></span><span>12/1~3/1 사용</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>05번 에피소드706에 묶는 놀거리 · 둘째 날 오전에 출발하면 딱</div>
           <a class="go" href="https://link.coupang.com/a/jpOtCtq3no">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1719,6 +1762,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>친구끼리 감성 인생샷 코스
         <small>친구·동갑내기 · 파스텔 마을 인생샷 → 숲 보이는 실내 풀</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">113,700<em>원~</em></strong>
+        <span class="sum-note">숙소 101,700 + 놀거리 12,000 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">📸</span>낮엔 파스텔 지붕 골목에서 인생샷, 밤엔 숲이 창에 걸린 실내 풀. 사진만 남는 하루.</p>
       <div class="tl" data-card="D1 쁘띠프랑스 인생샷 → 감성216 실내 풀 · D2 청평호 카페">
         <div class="tl-row">
@@ -1751,7 +1799,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay4_4.jpg" alt="가평 감성216 침실과 계곡 뷰" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay4_5.jpg" alt="가평 감성216 유리 테라스 다이닝" loading="lazy" draggable="false">
             </div>
-            <span class="rank">07</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">스파 풀빌라</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1775,7 +1823,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip wow">와우회원 10%</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>08번 쁘띠프랑스</b> · 같은 가평, 체크인 전에 들르기 좋아요</div>
           <a class="go" href="https://link.coupang.com/a/jpMbX4pIMC">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1788,7 +1835,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure4_2.jpg" alt="쁘띠프랑스 거리 풍경" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure4_3.jpg" alt="이탈리아마을 피노키오와 다빈치" loading="lazy" draggable="false">
             </div>
-            <span class="rank">08</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1813,7 +1860,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip deal">정가 대비 25%</span>
             <span class="dot"></span><span>특별 할인권</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>07번 감성216에 묶는 놀거리 · 체크인 15시 전에 사진 먼저</div>
           <a class="go" href="https://link.coupang.com/a/jpNbp9416W">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1831,6 +1877,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>부모님 모시고 시니어 힐링 코스
         <small>부모님·시니어 추천 · 창 전체가 산인 풀빌라 → 바다 위 케이블카</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">328,900<em>원~</em></strong>
+        <span class="sum-note">숙소 315,900 + 놀거리 13,000 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">🌿</span>걸음은 적게, 풍경은 크게. 창 전체가 산으로 열린 조용한 풀빌라에서 하루, 다음 날 바다 위 케이블카 한 번.</p>
       <div class="tl" data-card="D1 누누하우스 체크인·온수풀 · D2 송도 해상케이블카(차 30~40분)">
         <div class="tl-row">
@@ -1864,7 +1915,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay5_4.jpg" alt="부산 누누하우스 외관" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay5_5.jpg" alt="부산 누누하우스 욕조와 오션 뷰" loading="lazy" draggable="false">
             </div>
-            <span class="rank">09</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">프라이빗 풀빌라</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1888,7 +1939,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip wow">와우회원 10%</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>10번 송도 해상케이블카</b> · 같은 부산, 차로 30~40분</div>
           <a class="go" href="https://link.coupang.com/a/jpNLRcj09Y">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1901,7 +1951,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure5_2.jpg" alt="부산 송도 해상케이블카 전망대 노을" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure5_3.jpg" alt="부산 송도 해상케이블카 유리바닥 산책로" loading="lazy" draggable="false">
             </div>
-            <span class="rank">10</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -1926,7 +1976,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip deal">정가 대비 7%</span>
             <span class="dot"></span><span>12월 사용권</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>09번 누누하우스에 묶는 놀거리 · 둘째 날 점심은 남포동에서</div>
           <a class="go" href="https://link.coupang.com/a/jpOyE0Tplc">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -1944,6 +1993,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>비 와도 성공하는 영종도 호캉스
         <small>커플·친구 추천 · 인피니티풀 호텔 → 씨메르 스파</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">177,499<em>원~</em></strong>
+        <span class="sum-note">숙소 148,999 + 놀거리 28,500 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">🏙️</span>공항 옆 섬에서 하루는 호텔 물놀이, 다음 날은 씨메르에서 반나절. 두 곳 다 영종해안남로라 차로 5~10분이면 옮겨요.</p>
       <div class="tl" data-card="D1 네스트 호텔 체크인·인피니티풀 · D2 씨메르 아쿠아스파(차 5~10분)">
         <div class="tl-row">
@@ -1978,7 +2032,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay6_4.jpg" alt="네스트 호텔 인천 통창 라운지 오션뷰" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay6_5.jpg" alt="네스트 호텔 인천 잔디정원과 외관" loading="lazy" draggable="false">
             </div>
-            <span class="rank">11</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">5성 디자인 호텔</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2000,7 +2054,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip plain">5성</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>12번 씨메르</b> · 같은 영종해안남로, 차로 5~10분</div>
           <a class="go" href="https://link.coupang.com/a/jpS7Xg9O68">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2013,7 +2066,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure6_2.jpg" alt="파라다이스시티 씨메르 실내 아쿠아스파 풀" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure6_3.jpg" alt="파라다이스시티 씨메르 동굴형 찜질 스파" loading="lazy" draggable="false">
             </div>
-            <span class="rank">12</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2038,7 +2091,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip deal">정가 대비 5%</span>
             <span class="dot"></span><span>12~2월 사용권</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>11번 네스트 호텔에 묶는 놀거리 · 둘째 날 오전에 넉넉히</div>
           <a class="go" href="https://link.coupang.com/a/jpTh2RDeN2">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2056,6 +2108,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>한옥에서 자고 경주월드에서 놀고
         <small>초등·친구 추천 · 실내 온수풀 한옥 독채 → 경주월드 종일권</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">180,900<em>원~</em></strong>
+        <span class="sum-note">숙소 159,000 + 놀거리 21,900 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">🏯</span>형산강 끝 독채 한옥에서 물놀이로 하루, 다음 날 아침엔 경주월드. 밤엔 대릉원·황리단길 야경까지 차로 10분 안팎이에요.</p>
       <div class="tl" data-card="D1 노블리안 형산 체크인·온수풀 · D2 경주월드 종일권(차 15~20분)">
         <div class="tl-row">
@@ -2089,7 +2146,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay7_4.jpg" alt="경주 노블리안 형산 파란 모자이크 온수풀" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay7_5.jpg" alt="경주 노블리안 형산 다이닝과 풀" loading="lazy" draggable="false">
             </div>
-            <span class="rank">13</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">한옥 독채</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2111,7 +2168,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip plain">독채 한옥</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>14번 경주월드</b> · 보문까지 차로 15~20분</div>
           <a class="go" href="https://link.coupang.com/a/jpTd5IbHEa">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2124,7 +2180,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure7_2.jpg" alt="경주월드 입구 광장과 드라켄" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure7_3.jpg" alt="경주월드 드라켄 조형물 분수대" loading="lazy" draggable="false">
             </div>
-            <span class="rank">14</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2149,7 +2205,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip deal">정가 대비 43%</span>
             <span class="dot"></span><span>종일권 · 특가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>13번 노블리안 형산에 묶는 놀거리 · 둘째 날 아침에 바로</div>
           <a class="go" href="https://link.coupang.com/a/jpTjncrl2i">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2167,6 +2222,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>바다가 창문이 되는 강릉 하루
         <small>커플·친구 추천 · 바다 보이는 인피니티풀 → 아르떼뮤지엄</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">214,410<em>원~</em></strong>
+        <span class="sum-note">숙소 202,410 + 놀거리 12,000 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">🌊</span>연곡 바다 앞 풀빌라에서 노을, 다음 날 경포의 아르떼뮤지엄에서 빛. 비가 와도 반은 실내라 일정이 안 무너져요.</p>
       <div class="tl" data-card="D1 리벤티아 체크인·오션뷰 풀 · D2 아르떼뮤지엄 강릉(차 20분)">
         <div class="tl-row">
@@ -2199,7 +2259,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay8_4.jpg" alt="강릉 리벤티아에서 본 동해 노을" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay8_5.jpg" alt="강릉 리벤티아 침대에서 본 바다" loading="lazy" draggable="false">
             </div>
-            <span class="rank">15</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">오션뷰 풀빌라</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2223,7 +2283,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip wow">와우회원 10%</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>16번 아르떼뮤지엄</b> · 경포까지 차로 20분 안팎</div>
           <a class="go" href="https://link.coupang.com/a/jpTbcK9sXc">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2236,7 +2295,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure8_2.jpg" alt="아르떼뮤지엄 강릉 파란 빛의 터널" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure8_3.jpg" alt="아르떼뮤지엄 강릉 수묵 미디어아트" loading="lazy" draggable="false">
             </div>
-            <span class="rank">16</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2259,7 +2318,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip plain">실내 전시</span>
             <span class="dot"></span><span>현장가 19,000원</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>15번 리벤티아에 묶는 놀거리 · 둘째 날 오전에 다녀오기</div>
           <a class="go" href="https://link.coupang.com/a/jpTkO43GtE">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2277,6 +2335,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>여수 밤바다, 물 위에서 자고 하늘에서 보기
         <small>연인·친구 추천 · 오션뷰 독채 풀빌라 → 해상케이블카+녹테마레</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">248,080<em>원~</em></strong>
+        <span class="sum-note">숙소 222,580 + 놀거리 25,500 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">🌙</span>화양 바다 앞 독채에서 일몰, 해 진 뒤 돌산 케이블카와 빛의 정원. 밤을 두 번 보는 코스예요.</p>
       <div class="tl" data-card="D1 아티스트 체크인·노을 · D1 저녁 케이블카+녹테마레(차 30분)">
         <div class="tl-row">
@@ -2311,7 +2374,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay9_4.jpg" alt="여수 아티스트 입구와 조명" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay9_5.jpg" alt="여수 아티스트 테라스 다이닝" loading="lazy" draggable="false">
             </div>
-            <span class="rank">17</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">오션뷰 독채</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2333,7 +2396,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip plain">독채</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>18번 해상케이블카+녹테마레</b> · 돌산까지 차로 30분 안팎</div>
           <a class="go" href="https://link.coupang.com/a/jpTficFPwG">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2346,7 +2408,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure9_2.jpg" alt="여수 해상케이블카와 여수 앞바다" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure9_3.jpg" alt="여수 해상케이블카 돌산 정류장" loading="lazy" draggable="false">
             </div>
-            <span class="rank">18</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2369,7 +2431,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip plain">묶음권</span>
             <span class="dot"></span><span>12/31까지</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>17번 아티스트에 묶는 놀거리 · 첫날 저녁에 노을 보고 오기</div>
           <a class="go" href="https://link.coupang.com/a/jpTmoqu75M">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2387,6 +2448,11 @@ document.documentElement.className = document.documentElement.className.replace(
       <h2>서울에서 한 시간, 포천 숲속 하루
         <small>가족·부모님 추천 · 독채 풀빌라 → 허브아일랜드 불빛정원</small>
       </h2>
+      <div class="pkg-sum">
+        <span class="sum-k">1박 2일 코스 합계</span>
+        <strong class="sum-v">307,000<em>원~</em></strong>
+        <span class="sum-note">숙소 299,000 + 놀거리 8,000 · 숙소 1박 + 할인권 1매 최저가</span>
+      </div>
       <p class="route"><span class="ico">🌲</span>이동면 계곡 옆 독채에서 하루, 다음 날 신북 허브아일랜드. 아이도 어른도 지치지 않는 동선이에요.</p>
       <div class="tl" data-card="D1 토담풀빌라 체크인·풀 · D2 허브아일랜드 불빛정원(차 30분)">
         <div class="tl-row">
@@ -2419,7 +2485,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/stay10_4.jpg" alt="포천 토담풀빌라 야외 풀과 숙소" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/stay10_5.jpg" alt="포천 토담풀빌라 슬라이드 야외 풀" loading="lazy" draggable="false">
             </div>
-            <span class="rank">19</span>
+            <span class="role stay"><b>STAY</b><span>숙소</span></span>
             <span class="kind">독채 풀빌라</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2441,7 +2507,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip plain">독채</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>20번 허브아일랜드</b> · 신북까지 차로 30분 안팎</div>
           <a class="go" href="https://link.coupang.com/a/jpTgscS8RM">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2454,7 +2519,7 @@ document.documentElement.className = document.documentElement.className.replace(
               <img class="gal-img" src="travel/leisure10_2.jpg" alt="허브아일랜드 베네치아 마을과 수로" loading="lazy" draggable="false">
               <img class="gal-img" src="travel/leisure10_3.jpg" alt="허브아일랜드 공작 정원" loading="lazy" draggable="false">
             </div>
-            <span class="rank">20</span>
+            <span class="role play"><b>PLAY</b><span>놀거리</span></span>
             <span class="kind">레저 할인권</span>
             <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
             <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
@@ -2477,7 +2542,6 @@ document.documentElement.className = document.documentElement.className.replace(
             <span class="chip plain">입장권</span>
             <span class="dot"></span><span>겨울 불빛축제 시즌</span>
           </div>
-          <div class="pairline"><span class="n">↔</span>19번 토담풀빌라에 묶는 놀거리 · 둘째 날 오후에 들르기</div>
           <a class="go" href="https://link.coupang.com/a/jpUeQmx2Au">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
@@ -2488,8 +2552,8 @@ document.documentElement.className = document.documentElement.className.replace(
     <ol>
       <li>숙소는 <b>‘1박 최저가’</b>예요. 링크를 열고 <b>날짜를 먼저 바꿔 보세요.</b> 주말·연휴는 금액이 올라가요.</li>
       <li>할인권은 <b>사용 기간</b>이 정해져 있어요. 씨메르는 <b>12~2월</b>, 여수 해상케이블카+녹테마레는 <b>12월 31일까지</b>, 테르메덴은 2027년 3월 1일까지, 송도 해상케이블카는 12월 31일까지예요. 나머지는 상품 페이지의 유효기간을 확인하세요.</li>
-      <li><b>야외 풀·온천 운영</b>은 계절과 날짜에 따라 달라요. 03번 양평·10번 포천은 야외 풀이고, 06번 네스트 호텔은 겨울에 <b>온수로 운영</b>돼요. 날짜를 고를 때 운영 여부를 먼저 확인하세요.</li>
-      <li><b>운영일</b>도 확인하세요. 10번 허브아일랜드는 <b>매주 수요일 휴무</b>이고, 07번 경주월드·08번 아르떼뮤지엄은 계절·시즌에 따라 운영 시간이 달라져요.</li>
+      <li><b>야외 풀·온천 운영</b>은 계절과 날짜에 따라 달라요. 양평 에피소드706·포천 토담풀빌라는 야외 풀이고, 네스트 호텔 인천은 겨울에 <b>온수로 운영</b>돼요. 날짜를 고를 때 운영 여부를 먼저 확인하세요.</li>
+      <li><b>운영일</b>도 확인하세요. 허브아일랜드는 <b>매주 수요일 휴무</b>이고, 경주월드·아르떼뮤지엄은 계절·시즌에 따라 운영 시간이 달라져요.</li>
       <li>숙소 <b>취소·환불 규정</b>과 결제 화면의 <b>최종 금액·객실 인원</b>을 마지막에 다시 확인하세요.</li>
     </ol>
   </div>
