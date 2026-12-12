@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>서연's 오늘의 픽 | 반품특가 · 감성숙소 &amp; 여행코스</title>
-<meta name="description" content="반품·살림 특가 12종과, 숙소+놀거리를 1:1로 묶은 주말 1박 2일 여행 코스 10개(상품 20개)를 한 페이지에서. 서연이 직접 비교해서 고른 오늘의 픽.">
-<meta property="og:title" content="서연's 오늘의 픽 | 반품특가 · 감성숙소 &amp; 여행코스">
-<meta property="og:description" content="매일 고르는 알뜰 특가 &amp; 주말 여행 코스 — 직접 비교해서 찾은 생필품 최대 할인부터 1박 2일 감성 코스까지.">
+<title>서연's 오늘의 픽 | 반품특가 · 여행코스 · 데스크 · 선물</title>
+<meta name="description" content="반품·살림 특가 12종, 주말 1박 2일 여행 코스 10개, 책상 셋업 4가지, 상황별 선물 8종을 한 페이지에서. 서연이 직접 골라 정리한 오늘의 픽.">
+<meta property="og:title" content="서연's 오늘의 픽 | 반품특가 · 여행 · 데스크 · 선물">
+<meta property="og:description" content="생필품 특가부터 1박 2일 감성 코스, 책상 셋업과 상황별 선물까지 — 직접 골라 정리한 오늘의 픽.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -959,6 +959,187 @@
     box-shadow:0 1px 4px rgba(197,155,39,.4);
   }
   #pane-travel .tips b{color:var(--ink);font-weight:800}
+
+  /* =========================================================
+     프리미엄 큐레이션 코너 (#pane-desk, #pane-gift)
+     ========================================================= */
+  #pane-desk,#pane-gift{padding-top:2px}
+  .hp-hero{padding:4px 0 2px}
+  .hp-eyebrow{
+    display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;
+    font-size:11.5px;font-weight:700;letter-spacing:.02em;
+    color:#8A6A12;background:#FBF3DC;border-radius:999px;padding:5px 11px;
+  }
+  #pane-gift .hp-eyebrow{color:#8F4256;background:#FCEFF2}
+  .hp-title{
+    margin:0 0 10px;font-size:25px;line-height:1.28;letter-spacing:-.03em;
+    font-weight:900;color:var(--ink);
+  }
+  .hp-title .hp-accent{color:#A87B22}
+  #pane-gift .hp-title .hp-accent{color:#A24A60}
+  .hp-title .hp-mark{
+    display:inline-flex;align-items:baseline;gap:2px;
+    font-size:.62em;font-weight:800;color:#8A6A12;
+    background:#FBF3DC;border-radius:999px;padding:2px 9px;vertical-align:middle;
+  }
+  #pane-gift .hp-title .hp-mark{color:#8F4256;background:#FCEFF2}
+  .hp-lede{margin:0 0 13px;font-size:13.4px;line-height:1.68;color:var(--ink-2);word-break:keep-all}
+  .hp-lede b{color:var(--ink);font-weight:800}
+  .hp-nav{display:flex;gap:7px;overflow-x:auto;padding:1px 0 3px;margin:0 0 12px;scrollbar-width:none}
+  .hp-nav::-webkit-scrollbar{display:none}
+  .hp-nav a{
+    flex:none;text-decoration:none;white-space:nowrap;
+    font-size:11.8px;font-weight:800;color:#6B5A33;
+    background:#FDF9EF;border:1px solid #EEDFBC;border-radius:999px;
+    padding:7px 12px;transition:background-color .16s ease,border-color .16s ease;
+  }
+  #pane-gift .hp-nav a{color:#8A4F62;background:#FFF7F9;border-color:#F2DCE2}
+  .hp-nav a:hover{background:#F8EED4;border-color:#E4CF9E}
+  .hp-legend{
+    margin:0 0 18px;padding:12px 13px;border-radius:15px;
+    background:#FFFDF7;border:1px solid #EFE4C9;
+    font-size:12px;line-height:1.62;color:var(--ink-2);word-break:keep-all;
+  }
+  #pane-gift .hp-legend{background:#FFFAFB;border-color:#F3E0E4}
+  .hp-legend b{color:var(--ink);font-weight:800}
+  .hp-legend .lg{
+    display:inline-block;margin-right:6px;font-size:10.5px;font-weight:800;
+    color:#8A6A12;background:#FBF3DC;border-radius:999px;padding:1px 7px;
+  }
+  #pane-gift .hp-legend .lg{color:#8F4256;background:#FCEFF2}
+
+  /* 상황별 통합 박스 */
+  .cset{
+    position:relative;background:#FFFDFA;border:1px solid #EFE3C8;
+    border-radius:26px;padding:0 0 16px;margin:0 0 18px;overflow:hidden;
+    box-shadow:0 2px 6px rgba(120,92,30,.05), 0 14px 34px rgba(120,92,30,.08);
+  }
+  #pane-gift .cset{background:#FFFCFD;border-color:#F2DFE4;box-shadow:0 2px 6px rgba(140,70,95,.05), 0 14px 34px rgba(140,70,95,.08)}
+  .cset::before{
+    content:"";position:absolute;left:0;right:0;top:0;height:3px;
+    background:linear-gradient(90deg,#D6B77E,#B8924A 42%,#E8D3A4);
+  }
+  #pane-gift .cset::before{background:linear-gradient(90deg,#E5B9C4,#B76A83 42%,#EFD3DA)}
+  .cset-head{padding:16px 16px 14px;background:linear-gradient(180deg,#FDF7E9 0%,#FFFDFA 100%)}
+  #pane-gift .cset-head{background:linear-gradient(180deg,#FDF1F4 0%,#FFFCFD 100%)}
+  .cset-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+  .cset-no{
+    font-size:10px;font-weight:900;letter-spacing:.10em;color:#8A6A12;
+    background:#F6E9C6;border-radius:7px;padding:3px 8px;
+  }
+  #pane-gift .cset-no{color:#8F4256;background:#F8E1E7}
+  .cset-who{
+    display:inline-flex;align-items:center;gap:4px;
+    font-size:11.5px;font-weight:800;color:#5B4A24;
+    background:#fff;border:1px solid #EADFC2;border-radius:999px;padding:3px 10px;
+  }
+  #pane-gift .cset-who{color:#7C4557;border-color:#F0D8DF}
+  .cset-budget{
+    font-size:11px;font-weight:800;color:#8A6A12;
+    background:#FBF3DC;border-radius:999px;padding:3px 9px;margin-left:auto;
+  }
+  #pane-gift .cset-budget{color:#8F4256;background:#FCEFF2}
+  .cset-head h2{
+    margin:0 0 10px;font-size:18px;line-height:1.32;font-weight:900;
+    letter-spacing:-.03em;color:var(--ink);word-break:keep-all;
+  }
+  .cset-head h2 small{
+    display:block;margin-top:4px;font-size:11.8px;font-weight:600;
+    color:var(--ink-3);letter-spacing:0;line-height:1.5;
+  }
+  .cset-sum{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;
+    padding:11px 13px;border-radius:15px;
+    background:linear-gradient(135deg,#2A2519 0%,#443A22 100%);
+    box-shadow:0 8px 18px rgba(60,48,20,.16);
+  }
+  #pane-gift .cset-sum{background:linear-gradient(135deg,#30202A 0%,#4A2C38 100%);box-shadow:0 8px 18px rgba(80,40,55,.16)}
+  .cset-sum .sum-k{font-size:11px;font-weight:800;color:#E9D7AC;letter-spacing:.01em}
+  .cset-sum .sum-v{font-size:24px;font-weight:900;color:#FFF8E6;letter-spacing:-.03em;line-height:1}
+  .cset-sum .sum-v em{font-style:normal;font-size:.56em;font-weight:800;color:#E5CE9B;margin-left:1px}
+  .cset-sum .sum-love{
+    display:inline-flex;align-items:center;gap:4px;margin-left:auto;
+    font-size:10.8px;font-weight:700;color:#F3E3BE;
+  }
+  .cset-sum .sum-note{flex-basis:100%;font-size:10.8px;font-weight:600;color:#C9B992;line-height:1.5}
+  .cset-line{margin:11px 0 0;font-size:12.4px;line-height:1.6;color:var(--ink-2);word-break:keep-all}
+  .cset-line .ico{margin-right:5px}
+
+  .cset-items{display:grid;gap:12px;padding:14px 14px 0}
+  @media (min-width:760px){
+    .cset-items{grid-template-columns:1fr 1fr;gap:14px}
+  }
+  .citem{
+    display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+    border-radius:20px;overflow:hidden;
+    box-shadow:0 1px 2px rgba(17,24,39,.04), 0 6px 16px rgba(17,24,39,.04);
+    transition:transform .18s ease,box-shadow .18s ease;
+  }
+  .citem:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(17,24,39,.05), 0 14px 28px rgba(17,24,39,.09)}
+  .cpic{position:relative;background:#F7F5F0;aspect-ratio:1/1;overflow:hidden}
+  .cpic img{width:100%;height:100%;object-fit:cover;display:block}
+  .ctag{
+    position:absolute;left:9px;top:9px;
+    font-size:10px;font-weight:900;letter-spacing:.02em;color:#3F3726;
+    background:rgba(255,255,255,.94);border:1px solid #EADFC2;border-radius:999px;padding:3px 8px;
+  }
+  #pane-gift .ctag{color:#7C4557;border-color:#F0D8DF}
+  .cbody{padding:12px 13px 13px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .cbody h3{margin:0;font-size:13.2px;line-height:1.42;font-weight:800;color:var(--ink);word-break:keep-all}
+  .cbody h3 small{display:block;margin-top:2px;font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:0}
+  .clove{
+    display:inline-flex;align-items:center;gap:4px;align-self:flex-start;
+    font-size:10.5px;font-weight:800;color:#8A6A12;background:#FBF3DC;
+    border-radius:999px;padding:2px 8px;
+  }
+  #pane-gift .clove{color:#8F4256;background:#FCEFF2}
+  .cpoint{margin:0;font-size:11.6px;line-height:1.55;color:var(--ink-2);word-break:keep-all}
+  .cpoint .hl{font-weight:800;color:var(--ink);background:linear-gradient(transparent 62%,#FBEBC0 62%)}
+  #pane-gift .cpoint .hl{background:linear-gradient(transparent 62%,#F8DDE4 62%)}
+  .cprice{display:flex;align-items:baseline;gap:5px;margin-top:auto}
+  .cprice .cnow{
+    font-size:19px;font-weight:900;color:var(--ink);letter-spacing:-.03em;line-height:1.1;
+    font-variant-numeric:tabular-nums;
+  }
+  .cprice .cnow em{font-style:normal;font-size:.6em;font-weight:800;color:var(--ink-2);margin-left:1px}
+  .cprice .cship{font-size:10.8px;font-weight:700;color:var(--ink-3)}
+  .cgo{
+    display:flex;align-items:center;justify-content:center;gap:5px;
+    margin-top:2px;text-decoration:none;
+    font-size:12px;font-weight:800;color:#FFFDF6;
+    background:linear-gradient(135deg,#3A3122 0%,#5A4A2C 100%);
+    border-radius:11px;padding:9px 10px;transition:filter .16s ease;
+  }
+  #pane-gift .cgo{background:linear-gradient(135deg,#422734 0%,#6A3B4C 100%)}
+  .cgo:hover{filter:brightness(1.12)}
+  .cgo .arrow{font-weight:900}
+
+  /* 탭 바: 4개 탭 */
+  .hub-tabs{grid-template-columns:1fr 1fr}
+  @media (min-width:720px){.hub-tabs{grid-template-columns:repeat(4,1fr)}}
+  .hub-tab[data-tab="desk"].is-active{
+    background:linear-gradient(135deg,#2C3440 0%, #14181F 55%, #2C3440 100%);
+    color:#F3DC9E;
+    box-shadow:0 4px 14px rgba(20,24,31,.30), inset 0 0 0 1px rgba(214,183,126,.55);
+  }
+  .hub-tab[data-tab="desk"].is-active .tab-n{background:rgba(243,220,158,.18);color:#F3DC9E}
+  .hub-tab[data-tab="gift"].is-active{
+    background:linear-gradient(135deg,#5B3341 0%, #3A2029 55%, #5B3341 100%);
+    color:#F7DBE2;
+    box-shadow:0 4px 14px rgba(58,32,41,.30), inset 0 0 0 1px rgba(229,185,196,.55);
+  }
+  .hub-tab[data-tab="gift"].is-active .tab-n{background:rgba(247,219,226,.18);color:#F7DBE2}
+  body[data-tab="desk"] .hub-tabs{
+    border-color:rgba(184,146,74,.34);
+    box-shadow:0 8px 24px rgba(150,120,40,.13);
+    background:rgba(255,253,248,.97);
+  }
+  body[data-tab="gift"] .hub-tabs{
+    border-color:rgba(183,106,131,.30);
+    box-shadow:0 8px 24px rgba(150,80,100,.13);
+    background:rgba(255,250,251,.97);
+  }
+
 </style>
 <script>/* JS가 있으면 첫 페인트 전에 no-js 폴백을 끕니다(두 코너가 동시에 그려지는 깜빡임 방지) */
 document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/, '');</script>
@@ -968,7 +1149,7 @@ document.documentElement.className = document.documentElement.className.replace(
 <div class="topbar">
   <div class="topbar-in">
     <span class="brand"><span class="dot"></span>서연의 오늘의 픽</span>
-    <span class="topdate">12/12 (토) · 여행 16:50 기준</span>
+    <span class="topdate">12/12 (토) · 가격 17:25 기준</span>
   </div>
 </div>
 
@@ -976,25 +1157,9 @@ document.documentElement.className = document.documentElement.className.replace(
 
   <!-- ===== 페이지 마스트헤드 (통합 성격 안내) ===== -->
   <div class="page-head">
-    <h1>매일 고르는 <span class="a1">알뜰 특가</span> <span class="amp">&amp;</span> <span class="a2">주말 여행 코스</span></h1>
-    <p>직접 비교해서 찾은 생필품 최대 할인부터, 숙소+놀거리를 1:1로 묶은 1박 2일 감성 코스까지 — 오늘 쓸 것과 이번 주말 갈 곳을 한 페이지에 모았어요.</p>
+    <h1>매일 고르는 <span class="a1">알뜰 특가</span> <span class="amp">&amp;</span> <span class="a2">취향 좋은 큐레이션</span></h1>
+    <p>생필품 특가부터 주말 1박 2일 코스, 책상 위 셋업, 상황별 선물까지 — 오늘 쓸 것과 이번 주말 갈 곳, 그리고 건넬 선물을 한 페이지에 모았어요.</p>
   </div>
-
-  <!-- ===== 큐레이터 카드 ===== -->
-  <div class="curator">
-    <div class="curator-pic">
-      <img src="seoyeon_avatar.jpg" alt="서연 오늘의 픽">
-      <span class="curator-badge">서연 PICK ✨</span>
-    </div>
-    <div class="curator-msg">
-      <span class="curator-name">💜 @seoyeon.daily_log</span>
-      <p class="curator-bubble">반품·살림살이부터 주말 1박 2일 여행까지, <b>제가 직접 열어보고 비교해서</b> 진짜 괜찮은 것만 골랐어요. 아래 탭에서 골라 보세요 🛒🏡</p>
-      <div class="curator-bio">
-        <span>외국계 13년 차 팀장</span>
-        <span>AI·이커머스 실험</span>
-        <span>살림·여행 큐레이션</span>
-      </div>
-    </div>
   </div>
 
   <!-- ===== 탭 바 =====
@@ -1006,10 +1171,16 @@ document.documentElement.className = document.documentElement.className.replace(
   <nav class="hub-tabs" role="tablist" aria-label="서연의 오늘의 픽 코너">
     <button class="hub-tab is-active" type="button" role="tab" id="tab-deals"
             data-tab="deals" aria-controls="pane-deals" aria-selected="true" tabindex="0"
-            aria-label="🛒 오늘의 반품·살림 특가 (12)">🛒 오늘의 반품·살림 특가<span class="tab-n">12</span></button>
+            aria-label="🛒 오늘의 반품·살림 특가 (12)">🛒 반품·살림<span class="tab-n">12</span></button>
     <button class="hub-tab" type="button" role="tab" id="tab-travel"
             data-tab="travel" aria-controls="pane-travel" aria-selected="false" tabindex="-1"
-            aria-label="🏡 주말 1박 2일 여행·레저 (10코스 · 20)">🏡 주말 1박 2일 여행·레저<span class="tab-n">10코스 · 20</span></button>
+            aria-label="🏡 주말 1박 2일 여행·레저 (10코스)">🏡 여행·레저<span class="tab-n">10코스</span></button>
+    <button class="hub-tab" type="button" role="tab" id="tab-desk"
+            data-tab="desk" aria-controls="pane-desk" aria-selected="false" tabindex="-1"
+            aria-label="💻 데스크·가젯 (8)">💻 데스크·가젯<span class="tab-n">8</span></button>
+    <button class="hub-tab" type="button" role="tab" id="tab-gift"
+            data-tab="gift" aria-controls="pane-gift" aria-selected="false" tabindex="-1"
+            aria-label="🎁 실패 없는 선물 (8)">🎁 선물<span class="tab-n">8</span></button>
   </nav>
 
   <!-- ===== 패널 1 ===== -->
@@ -1423,8 +1594,8 @@ document.documentElement.className = document.documentElement.className.replace(
       <ul>
         <li><b>숙소는 독채·프라이빗 풀빌라·스파 위주</b>에, 부대시설 좋은 <b>5성 호캉스 호텔 1곳</b>을 더했어요. 가격은 <b>1박 최저가</b>고 날짜·요일·객실에 따라 달라져요.</li>
         <li><b>놀거리는 그 숙소에서 차로 갈 수 있는 같은 지역</b>만 붙였어요. 가격은 판매처 판매가고 다음 날 바로 쓸 수 있는 권종 위주예요.</li>
-        <li><b>10% 할인</b>은 쿠팡 <b>와우회원</b> 가격이에요. 비회원은 정가로 보일 수 있어요.</li>
-        <li><b>▼ 6,750원 할인</b> 배지는 <b>정가에서 실제로 깎이는 금액</b>이에요. 코스 위쪽 <b>총 할인</b>은 그 코스에서 할인되는 상품의 할인 금액을 더한 값이에요.</li>
+        <li>가격은 <b>날짜·요일·객실·권종</b>에 따라 달라져요. 링크에서 날짜를 먼저 바꿔 확인하세요.</li>
+        <li>코스 위쪽 <b>코스 합계</b>는 <b>숙소 1박 + 할인권 1매</b>를 더한 금액이에요.</li>
       </ul>
     </div>
   
@@ -1444,7 +1615,6 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">83,950<em>원~</em></strong>
-        <span class="sum-save">최대 <b>27%</b> · 총 <b>15,550원</b> 할인</span>
         <span class="sum-note">숙소 60,750 + 놀거리 23,200 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">✨</span>해 질 때 미륵산 케이블카로 바다를 한 번에 보고, 해 진 뒤엔 디피랑 불빛. 마지막은 테라스에서 와인 한 잔.</p>
@@ -1497,14 +1667,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">바비큐 그릴에 와인까지 차려지는 <span class="hl">테라스 뷰 맛집</span>이에요.</p>
           <div class="price">
-            <span class="pct">10%</span>
             <strong class="now">60,750<em>원</em></strong>
-            <span class="was">67,500원</span>
-            <span class="save">6,750원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
+          <div class="meta"><span>1박 최저가</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpL9FJSBXg">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
@@ -1535,14 +1700,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">낮엔 케이블카로 바다, 밤엔 <span class="hl">디피랑 불빛</span>까지 한 장으로.</p>
           <div class="price">
-            <span class="pct">27%</span>
             <strong class="now">23,200<em>원</em></strong>
-            <span class="was">32,000원</span>
-            <span class="save">8,800원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip deal">정가 대비 27%</span>
-            <span class="dot"></span><span>묶음 할인권</span>
+          <div class="meta"><span>묶음 할인권</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpNc1uyaaG">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
@@ -1564,7 +1724,6 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">95,000<em>원~</em></strong>
-        <span class="sum-save">최대 <b>21%</b> · 총 <b>10,000원</b> 할인</span>
         <span class="sum-note">숙소 59,500 + 놀거리 35,500 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🐬</span>비 와도 되는 실내 아쿠아리움으로 하루를 보내고, 밤엔 아이 재울 수 있는 조용한 독채. 제주 동부로 들어가는 코스.</p>
@@ -1651,14 +1810,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">바다를 <span class="hl">실내에서 한 번에</span> 보는 곳, 12월 특가로 35,500원.</p>
           <div class="price">
-            <span class="pct">21%</span>
             <strong class="now">35,500<em>원</em></strong>
-            <span class="was">45,500원</span>
-            <span class="save">10,000원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip deal">12월 특가 21%</span>
-            <span class="dot"></span><span>실내 관람</span>
+          <div class="meta"><span>실내 관람</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpNeJiTrJk">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
@@ -1680,7 +1834,6 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">113,700<em>원~</em></strong>
-        <span class="sum-save">최대 <b>10%</b> · 총 <b>11,300원</b> 할인</span>
         <span class="sum-note">숙소 90,000 + 놀거리 23,700 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🎢</span>첫날은 숙소 프라이빗 풀에서 물놀이, 다음 날은 이천 테르메덴 온천 풀. 물놀이를 두 번 하는 코스예요.</p>
@@ -1731,14 +1884,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">조명 걸린 <span class="hl">프라이빗 야외 풀</span>과 카페 자리가 한 세트예요.</p>
           <div class="price">
-            <span class="pct">10%</span>
             <strong class="now">90,000<em>원</em></strong>
-            <span class="was">100,000원</span>
-            <span class="save">10,000원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
+          <div class="meta"><span>1박 최저가</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpNItcE3fE">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
@@ -1769,14 +1917,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">숲 속 <span class="hl">노천온천 + 실내외 풀</span>, 겨울에 물놀이 한 번 더.</p>
           <div class="price">
-            <span class="pct">5%</span>
             <strong class="now">23,700<em>원</em></strong>
-            <span class="was">25,000원</span>
-            <span class="save">1,300원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip deal">겨울 시즌권</span>
-            <span class="dot"></span><span>12/1~3/1 사용</span>
+          <div class="meta"><span>12/1~3/1 사용</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpOtCtq3no">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
@@ -1798,7 +1941,6 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">113,700<em>원~</em></strong>
-        <span class="sum-save">최대 <b>25%</b> · 총 <b>15,300원</b> 할인</span>
         <span class="sum-note">숙소 101,700 + 놀거리 12,000 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">📸</span>낮엔 파스텔 지붕 골목에서 인생샷, 밤엔 숲이 창에 걸린 실내 풀. 사진만 남는 하루.</p>
@@ -1849,14 +1991,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">창밖이 <span class="hl">숲이라 더 예쁜 실내 풀</span>, 튜브 하나만 있어도 사진이 돼요.</p>
           <div class="price">
-            <span class="pct">10%</span>
             <strong class="now">101,700<em>원</em></strong>
-            <span class="was">113,000원</span>
-            <span class="save">11,300원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
+          <div class="meta"><span>1박 최저가</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpMbX4pIMC">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
@@ -1887,14 +2024,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">파스텔 지붕 골목이 <span class="hl">사진 스팟</span>인 곳, 12,000원이 제일 부담 없어요.</p>
           <div class="price">
-            <span class="pct">25%</span>
             <strong class="now">12,000<em>원</em></strong>
-            <span class="was">16,000원</span>
-            <span class="save">4,000원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip deal">정가 대비 25%</span>
-            <span class="dot"></span><span>특별 할인권</span>
+          <div class="meta"><span>특별 할인권</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpNbp9416W">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
@@ -1916,7 +2048,6 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">328,900<em>원~</em></strong>
-        <span class="sum-save">최대 <b>10%</b> · 총 <b>36,100원</b> 할인</span>
         <span class="sum-note">숙소 315,900 + 놀거리 13,000 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🌿</span>걸음은 적게, 풍경은 크게. 창 전체가 산으로 열린 조용한 풀빌라에서 하루, 다음 날 바다 위 케이블카 한 번.</p>
@@ -1968,14 +2099,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">창가 <span class="hl">프라이빗 수영장</span>에서 산을 통째로 봐요.</p>
           <div class="price">
-            <span class="pct">10%</span>
             <strong class="now">315,900<em>원</em></strong>
-            <span class="was">351,000원</span>
-            <span class="save">35,100원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
+          <div class="meta"><span>1박 최저가</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpNLRcj09Y">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
@@ -2006,14 +2132,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">바다 위로 <span class="hl">왕복 30~40분</span>, 앉아서 부산 앞바다를 다 봐요.</p>
           <div class="price">
-            <span class="pct">7%</span>
             <strong class="now">13,000<em>원</em></strong>
-            <span class="was">14,000원</span>
-            <span class="save">1,000원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip deal">정가 대비 7%</span>
-            <span class="dot"></span><span>12월 사용권</span>
+          <div class="meta"><span>12월 사용권</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpOyE0Tplc">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
@@ -2035,7 +2156,6 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">177,499<em>원~</em></strong>
-        <span class="sum-save">최대 <b>5%</b> · 총 <b>1,500원</b> 할인</span>
         <span class="sum-note">숙소 148,999 + 놀거리 28,500 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🏙️</span>공항 옆 섬에서 하루는 호텔 물놀이, 다음 날은 씨메르에서 반나절. 두 곳 다 영종해안남로라 차로 5~10분이면 옮겨요.</p>
@@ -2123,14 +2243,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">실내외 인피니티풀에 <span class="hl">LED 미디어아트 스파</span>까지 한 장으로.</p>
           <div class="price">
-            <span class="pct">5%</span>
             <strong class="now">28,500<em>원</em></strong>
-            <span class="was">30,000원</span>
-            <span class="save">1,500원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip deal">정가 대비 5%</span>
-            <span class="dot"></span><span>12~2월 사용권</span>
+          <div class="meta"><span>12~2월 사용권</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpTh2RDeN2">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
@@ -2152,7 +2267,6 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">180,900<em>원~</em></strong>
-        <span class="sum-save">최대 <b>43%</b> · 총 <b>17,100원</b> 할인</span>
         <span class="sum-note">숙소 159,000 + 놀거리 21,900 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🏯</span>형산강 끝 독채 한옥에서 물놀이로 하루, 다음 날 아침엔 경주월드. 밤엔 대릉원·황리단길 야경까지 차로 10분 안팎이에요.</p>
@@ -2239,14 +2353,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">드라켄·파에톤까지 <span class="hl">종일 자유이용</span>, 겨울엔 스노우파크도.</p>
           <div class="price">
-            <span class="pct">43%</span>
             <strong class="now">21,900<em>원</em></strong>
-            <span class="was">39,000원</span>
-            <span class="save">17,100원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip deal">정가 대비 43%</span>
-            <span class="dot"></span><span>종일권 · 특가</span>
+          <div class="meta"><span>종일권 · 특가</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpTjncrl2i">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
@@ -2268,7 +2377,6 @@ document.documentElement.className = document.documentElement.className.replace(
       <div class="pkg-sum">
         <span class="sum-k">1박 2일 코스 합계</span>
         <strong class="sum-v">214,410<em>원~</em></strong>
-        <span class="sum-save">최대 <b>10%</b> · 총 <b>22,490원</b> 할인</span>
         <span class="sum-note">숙소 202,410 + 놀거리 12,000 · 숙소 1박 + 할인권 1매 최저가</span>
       </div>
       <p class="route"><span class="ico">🌊</span>연곡 바다 앞 풀빌라에서 노을, 다음 날 경포의 아르떼뮤지엄에서 빛. 비가 와도 반은 실내라 일정이 안 무너져요.</p>
@@ -2319,14 +2427,9 @@ document.documentElement.className = document.documentElement.className.replace(
           </h3>
           <p class="point">침대에서도, 물속에서도 <span class="hl">동해가 통째로</span> 보여요.</p>
           <div class="price">
-            <span class="pct">10%</span>
             <strong class="now">202,410<em>원</em></strong>
-            <span class="was">224,900원</span>
-            <span class="save">22,490원 할인</span>
           </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
+          <div class="meta"><span>1박 최저가</span>
           </div>
           <a class="go" href="https://link.coupang.com/a/jpTbcK9sXc">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
@@ -2611,9 +2714,465 @@ document.documentElement.className = document.documentElement.className.replace(
     </button>
   </section>
 
+
+  <!-- ===== 패널 · 💻 데스크·가젯 ===== -->
+  <section class="pane" id="pane-desk" role="tabpanel" aria-labelledby="tab-desk">
+    <header class="hp-hero">
+      <p class="hp-eyebrow">💻 책상 위 8개 상품 · 4가지 셋업</p>
+      <h2 class="hp-title">책상 하나 바꾸면<br><span class="hp-accent">하루가 편해지는</span> <span class="hp-mark">4가지 셋업</span></h2>
+      <p class="hp-lede">카페 노마드·집 책상·출장 파우치·촬영까지, <b>상황마다 두 개씩</b> 골랐어요.
+      오래 써 보고 사람들이 오래 칭찬한 것들만 — 신지모루·앤커·샤오미·로지텍처럼 <b>이름이 있는 물건</b>으로 맞췄어요.</p>
+      <nav class="hp-nav"><a href="#desk1">☕ 카페 노마드</a><a href="#desk2">🖥️ 거북목·손목</a><a href="#desk3">🧳 출장·외근</a><a href="#desk4">🎬 크리에이터·촬영</a></nav>
+      <div class="hp-legend"><span class="lg">고르는 법</span> 각 카드에는 <b>지금 판매가</b>만 적었어요.
+      위쪽 <b>세트 합계</b>는 두 상품을 함께 담았을 때 금액이고, 리뷰 수는 카드에 적은 그대로예요.
+      쿠팡 판매가·재고는 시간에 따라 조금씩 달라질 수 있어요.</div>
+    </header>
+
+  <section class="cset" id="desk1">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 01</span>
+        <span class="cset-who">☕ 카페 노마드</span>
+        <span class="cset-budget">세트 5만원대</span>
+      </div>
+      <h2>카페 노마드 미니멀 셋업<small>알루미늄 노트북 거치대 + 앤커 65W 미니 충전기 · 가방에서 꺼내면 책상이 돼요</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">51,800<em>원</em></strong>
+        <span class="sum-love">✦ 리뷰 5.0 · 548개</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>거치대는 6단으로 접혀 파우치에 들어가고, 충전기는 주먹만 한 65W. 카페 자리에서 선 두 개만 남아요.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="desk/desk1_1.jpg" alt="신지모루 슬림폴드 노트북 거치대" width="640" height="640" loading="lazy">
+          <span class="ctag">거치대</span>
+        </div>
+        <div class="cbody">
+          <h3>신지모루 슬림폴드 6단 알루미늄 거치대<small>실버 · 휴대용 파우치 포함</small></h3>
+          <span class="clove">✦ 5.0 · 리뷰 548</span>
+          <p class="cpoint">접어서 파우치에. <span class="hl">6단 각도</span>로 눈높이를 맞춰요.</p>
+          <div class="cprice">
+            <strong class="cnow">8,900<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpX9ghYWEC">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="desk/desk1_2.jpg" alt="앤커 나노2 65W 미니 충전기" width="640" height="640" loading="lazy">
+          <span class="ctag">충전기</span>
+        </div>
+        <div class="cbody">
+          <h3>앤커 나노2 65W 미니 충전기<small>블랙 · 3포트</small></h3>
+          <span class="clove">✦ 5.0 · 리뷰 482</span>
+          <p class="cpoint">노트북·폰·이어폰을 <span class="hl">동시에</span>. 주먹만 한데 65W.</p>
+          <div class="cprice">
+            <strong class="cnow">42,900<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpX7EmBXGu">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="desk2">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 02</span>
+        <span class="cset-who">🖥️ 거북목·손목</span>
+        <span class="cset-budget">세트 10만원대</span>
+      </div>
+      <h2>거북목·손목 집 책상 셋업<small>샤오미 모니터 램프 1S + 로지텍 리프트 · 목은 들고, 손목은 세우고</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">104,490<em>원</em></strong>
+        <span class="sum-love">✦ 리뷰 1,196 · 10,237</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>화면 반사 없이 책상만 밝히는 램프, 손목을 자연스럽게 세우는 버티컬 마우스. 하루 종일 앉는 날에 먼저 와닿아요.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="desk/desk2_1.jpg" alt="샤오미 1S 미지아 모니터 램프" width="640" height="640" loading="lazy">
+          <span class="ctag">조명</span>
+        </div>
+        <div class="cbody">
+          <h3>샤오미 1S 미지아 모니터 램프<small>블랙 · 무단계 밝기</small></h3>
+          <span class="clove">✦ 리뷰 1,196</span>
+          <p class="cpoint">모니터에 걸어 쓰는 <span class="hl">스크린 램프</span>. 눈부심 없이 책상만.</p>
+          <div class="cprice">
+            <strong class="cnow">39,900<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpYbvyoV4e">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="desk/desk2_2.jpg" alt="로지텍 리프트 버티컬 무선 마우스" width="640" height="640" loading="lazy">
+          <span class="ctag">마우스</span>
+        </div>
+        <div class="cbody">
+          <h3>로지텍 리프트 버티컬 무선 마우스<small>그래파이트 · MR0094</small></h3>
+          <span class="clove">✦ 리뷰 10,237</span>
+          <p class="cpoint">손목을 비틀지 않는 <span class="hl">버티컬</span>. 조용한 클릭에 블루투스.</p>
+          <div class="cprice">
+            <strong class="cnow">64,590<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpYampaeJg">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="desk3">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 03</span>
+        <span class="cset-who">🧳 출장·외근</span>
+        <span class="cset-budget">세트 9만원대</span>
+      </div>
+      <h2>출장·외근 파우치 셋업<small>앤커 45W 보조배터리 + 앤커 7-in-1 허브 · 노트북 확장과 충전을 한 번에</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">94,800<em>원</em></strong>
+        <span class="sum-love">✦ 앤커 베스트셀러</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>케이블이 달린 보조배터리와 손바닥만 한 허브. 회의실에서 남의 노트북 빌리지 않고 HDMI까지 연결돼요.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="desk/desk3_1.jpg" alt="앤커 나노 파워뱅크 45W" width="640" height="640" loading="lazy">
+          <span class="ctag">보조배터리</span>
+        </div>
+        <div class="cbody">
+          <h3>앤커 나노 파워뱅크 45W 10000mAh<small>화이트 · 케이블 일체형</small></h3>
+          <span class="clove">✦ 앤커</span>
+          <p class="cpoint">선을 따로 안 챙겨도 되는 <span class="hl">케이블 일체형</span>. 45W 고속.</p>
+          <div class="cprice">
+            <strong class="cnow">59,900<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpYcGWWyxo">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="desk/desk3_2.jpg" alt="앤커 7-in-1 USB-C 허브" width="640" height="640" loading="lazy">
+          <span class="ctag">허브</span>
+        </div>
+        <div class="cbody">
+          <h3>앤커 USB-C 7-in-1 4K HDMI 허브<small>실버 · A83D2</small></h3>
+          <span class="clove">✦ 앤커</span>
+          <p class="cpoint">알루미늄 바디에 <span class="hl">HDMI 4K</span>·USB·카드리더까지 7포트.</p>
+          <div class="cprice">
+            <strong class="cnow">34,900<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpYdIyvGDI">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="desk4">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 04</span>
+        <span class="cset-who">🎬 크리에이터·촬영</span>
+        <span class="cset-budget">세트 4만원대</span>
+      </div>
+      <h2>1인 크리에이터·촬영 셋업<small>신지모루 맥세이프 셀픽스 + Ditwo 링라이트 · 폰을 세우고 빛을 채우고</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">42,700<em>원</em></strong>
+        <span class="sum-love">✦ 리뷰 1,207 · 971</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>맥세이프로 붙여 세우고 리모컨으로 찍고, 클립 라이트로 얼굴을 살려요. 촬영 준비가 두 개로 끝나요.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="desk/desk4_1.jpg" alt="신지모루 맥세이프 셀픽스" width="640" height="640" loading="lazy">
+          <span class="ctag">삼각대</span>
+        </div>
+        <div class="cbody">
+          <h3>신지모루 맥세이프 M 셀픽스 올인원<small>블루투스 리모컨 · 삼각대</small></h3>
+          <span class="clove">✦ 리뷰 1,207</span>
+          <p class="cpoint">붙이고, 세우고, <span class="hl">리모컨으로</span> 찍어요.</p>
+          <div class="cprice">
+            <strong class="cnow">27,900<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXGEcKoiy">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="desk/desk4_2.jpg" alt="Ditwo 클립형 LED 링라이트" width="640" height="640" loading="lazy">
+          <span class="ctag">조명</span>
+        </div>
+        <div class="cbody">
+          <h3>Ditwo 클립형 LED 링라이트<small>화이트 · 충전식</small></h3>
+          <span class="clove">✦ 리뷰 971</span>
+          <p class="cpoint">폰에 물려 쓰는 <span class="hl">충전식 링라이트</span>. 그림자 없이.</p>
+          <div class="cprice">
+            <strong class="cnow">14,800<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXIlUD1oW">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+    <button class="other-link" type="button" data-goto="gift">
+      <span class="t">🎁 선물 고민도 같이 끝내 볼까요?</span>
+      <span class="s">집들이·승진·부모님·기념일, 상황마다 두 개씩 8종을 네 번째 탭에 정리했어요 →</span>
+    </button>
+  </section>
+
+  <!-- ===== 패널 · 🎁 실패 없는 선물 ===== -->
+  <section class="pane" id="pane-gift" role="tabpanel" aria-labelledby="tab-gift">
+    <header class="hp-hero">
+      <p class="hp-eyebrow">🎁 선물 8종 · 4가지 상황</p>
+      <h2 class="hp-title">누구에게 줄지로 고르는<br><span class="hp-accent">실패 없는 선물</span> <span class="hp-mark">4가지 상황</span></h2>
+      <p class="hp-lede">집들이·승진·부모님·기념일 — <b>상황마다 두 가지</b>를 놓았어요.
+      브랜드가 분명하고, 써 본 사람이 많이 칭찬한 것들로 골랐습니다. 하나만 골라도 충분해요.</p>
+      <nav class="hp-nav"><a href="#gift1">🏠 집들이·답례</a><a href="#gift2">🖊️ 승진·감사</a><a href="#gift3">💆 부모님 건강</a><a href="#gift4">💝 연인·친구 기념일</a></nav>
+      <div class="hp-legend"><span class="lg">고르는 법</span> 한 상황에 <b>두 가지</b> — 하나만 골라도 되고, 같이 담으면 세트가 돼요.
+      가격은 <b>지금 판매가</b>이고, 위쪽 <b>세트 합계</b>는 둘 다 담았을 때 금액이에요. 포장·각인 옵션은 상품 페이지에서 확인하세요.</div>
+    </header>
+
+  <section class="cset" id="gift1">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 01</span>
+        <span class="cset-who">🏠 집들이·답례</span>
+        <span class="cset-budget">한 개 1~2만원대</span>
+      </div>
+      <h2>집들이·답례는 소모품이 안전해요<small>디퓨저 3개입 선물세트 + 핸드크림 6종세트 · 나눠주기 좋은 구성</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">31,300<em>원</em></strong>
+        <span class="sum-love">✦ 리뷰 46,675 · 10,009</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>향은 취향을 덜 타고, 남아도 부담이 없어요. 하나는 집에 두고 하나는 나눠 주세요.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="gift/gift1_1.jpg" alt="뷰카 클래식 디퓨저 선물세트" width="640" height="640" loading="lazy">
+          <span class="ctag">디퓨저</span>
+        </div>
+        <div class="cbody">
+          <h3>뷰카 클래식 디퓨저 선물세트<small>일랑일랑 · 510ml · 3개</small></h3>
+          <span class="clove">✦ 리뷰 46,675</span>
+          <p class="cpoint"><span class="hl">3개입</span>이라 답례품으로 나누기 좋아요.</p>
+          <div class="cprice">
+            <strong class="cnow">19,400<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXKbByOu4">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="gift/gift1_2.jpg" alt="메디플라워 핸드크림 6종세트" width="640" height="640" loading="lazy">
+          <span class="ctag">핸드크림</span>
+        </div>
+        <div class="cbody">
+          <h3>메디플라워 보니타 가든 핸드크림 6종<small>1세트 · 쇼핑백 패키지</small></h3>
+          <span class="clove">✦ 리뷰 10,009</span>
+          <p class="cpoint">6가지 향이 한 박스에. <span class="hl">쇼핑백</span>이라 그대로 건네요.</p>
+          <div class="cprice">
+            <strong class="cnow">11,900<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXLLHytrM">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="gift2">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 02</span>
+        <span class="cset-who">🖊️ 승진·감사</span>
+        <span class="cset-budget">한 개 4~5만원대</span>
+      </div>
+      <h2>승진·감사엔 오래 쓰는 필기구<small>LAMY 사파리 만년필 한정 에디션 + 볼펜·볼펜심 세트 · 선물포장까지</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">88,900<em>원</em></strong>
+        <span class="sum-love">✦ LAMY · 정식수입처</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>꽃보다 오래 책상에 남는 것. 만년필을 쓰는 사람이면 한정 에디션, 실용이 우선이면 볼펜 세트.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="gift/gift2_1.jpg" alt="LAMY 사파리 만년필 해리포터 에디션" width="640" height="640" loading="lazy">
+          <span class="ctag">만년필</span>
+        </div>
+        <div class="cbody">
+          <h3>LAMY 사파리 만년필 해리포터 에디션<small>EF · 그리핀도르</small></h3>
+          <span class="clove">✦ LAMY</span>
+          <p class="cpoint">가지고 싶어 하던 동료에게. <span class="hl">한정 에디션</span>.</p>
+          <div class="cprice">
+            <strong class="cnow">42,000<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXO3MYLPo">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="gift/gift2_2.jpg" alt="라미 사파리 볼펜 세트" width="640" height="640" loading="lazy">
+          <span class="ctag">볼펜</span>
+        </div>
+        <div class="cbody">
+          <h3>라미 사파리 볼펜 + 볼펜심 세트<small>차콜블랙 · 선물포장</small></h3>
+          <span class="clove">✦ LAMY</span>
+          <p class="cpoint">볼펜심까지 든 <span class="hl">선물포장</span> 세트. 회사에서 바로.</p>
+          <div class="cprice">
+            <strong class="cnow">46,900<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXQcnX6Hs">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="gift3">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 03</span>
+        <span class="cset-who">💆 부모님 건강</span>
+        <span class="cset-budget">한 개 8만원대</span>
+      </div>
+      <h2>부모님은 몸이 편한 걸 좋아하세요<small>스파알 목·어깨 마사지기 + 휴리아 찜질 베개 · 버튼 하나로 켜는 쪽</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">160,710<em>원</em></strong>
+        <span class="sum-love">✦ 리뷰 485 · 740</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>목에 걸고 버튼만 누르면 되는 방식이라 설명이 필요 없어요. 무선이라 소파에서도 그대로.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="gift/gift3_1.jpg" alt="스파알 포터블 목 어깨 마사지기" width="640" height="640" loading="lazy">
+          <span class="ctag">마사지기</span>
+        </div>
+        <div class="cbody">
+          <h3>스파알 포터블 목 어깨 마사지기<small>블랙라벨 2400</small></h3>
+          <span class="clove">✦ 리뷰 485</span>
+          <p class="cpoint">목에 걸고 <span class="hl">버튼 하나</span>. 휴대용이라 소파·차 안에서도.</p>
+          <div class="cprice">
+            <strong class="cnow">79,000<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXRIGdKw0">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="gift/gift3_2.jpg" alt="휴리아 목 어깨 안마 엑스" width="640" height="640" loading="lazy">
+          <span class="ctag">찜질베개</span>
+        </div>
+        <div class="cbody">
+          <h3>휴리아 목 어깨 안마 엑스<small>HB-005 · 무선 온열 지압</small></h3>
+          <span class="clove">✦ 리뷰 740</span>
+          <p class="cpoint">베개처럼 베고 눕는 <span class="hl">찜질형</span>. 눕는 걸 편해하시면.</p>
+          <div class="cprice">
+            <strong class="cnow">81,710<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXSSTImiG">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="gift4">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 04</span>
+        <span class="cset-who">💝 연인·친구 기념일</span>
+        <span class="cset-budget">한 개 1~2만원대</span>
+      </div>
+      <h2>기념일엔 불이 켜지는 선물<small>유리돔 꽃다발 무드등(각인) + 수정구슬 무드등 선물상자 · 시들지 않는 쪽으로</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">29,180<em>원</em></strong>
+        <span class="sum-love">✦ 리뷰 236 · 1,379</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>꽃은 시들지만 이건 안 시들어요. 각인을 넣거나, 선물상자에 담긴 걸로 가볍게.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="gift/gift4_1.jpg" alt="마음담은집 영생화 유리돔 무드등" width="640" height="640" loading="lazy">
+          <span class="ctag">무드등</span>
+        </div>
+        <div class="cbody">
+          <h3>마음담은집 “영생화” 유리돔 무드등<small>로제 핑크 · 커스텀 각인</small></h3>
+          <span class="clove">✦ 리뷰 236</span>
+          <p class="cpoint">유리돔 속 꽃다발에 <span class="hl">각인</span>까지. 100일·1주년에.</p>
+          <div class="cprice">
+            <strong class="cnow">21,750<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXVcv5Q9k">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="gift/gift4_2.jpg" alt="아로무드 수정구슬 무드등" width="640" height="640" loading="lazy">
+          <span class="ctag">무드등</span>
+        </div>
+        <div class="cbody">
+          <h3>아로무드 모던 감성 수정구슬 무드등<small>선물상자 포함 · 네잎클로버</small></h3>
+          <span class="clove">✦ 리뷰 1,379</span>
+          <p class="cpoint"><span class="hl">선물상자</span>에 담겨 오는 가성비 픽.</p>
+          <div class="cprice">
+            <strong class="cnow">7,430<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jpXWgdUCmO">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+    <button class="other-link" type="button" data-goto="deals">
+      <span class="t">🛒 오늘의 반품·살림 특가도 볼까요?</span>
+      <span class="s">반품마켓·골드박스 생활용품 12종, 오늘 확인한 가격 그대로 첫 번째 탭에 있어요 →</span>
+    </button>
+  </section>
+
   <footer class="site-foot">
     <div class="foot-t">가격 확인 시각</div>
-    <p>살림·반품 특가 12종은 <b>2026년 12월 12일(토) 오후 12시 15분</b>, 여행·레저 10개 코스는 같은 날 <b>오후 4시 50분</b> 기준으로 직접 열어 확인한 값이에요. 01~05번 코스 가격은 오후 3시 조회값이에요.</p>
+    <p>살림·반품 특가 12종은 <b>2026년 12월 12일(토) 오후 12시 15분</b>, 여행·레저 10개 코스와 데스크·선물 16종은 같은 날 <b>오후 5시 25분</b> 기준으로 직접 열어 확인한 값이에요.</p>
     <p>쿠폰·재고·판매자 사정에 따라 실제 결제 가격과 등급 구성은 달라질 수 있어요. 숙소 금액은 <b>1박 최저가</b>, 할인권은 <b>판매처 판매가</b>이며 날짜·요일·객실·권종에 따라 달라지고, 여행 사진은 각 숙소·시설이 공개한 실제 사진(여기어때·공식 홈페이지 등)이라 판매처 대표 이미지와 다를 수 있어요.</p>
     <span class="law">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   </footer>
@@ -2622,7 +3181,7 @@ document.documentElement.className = document.documentElement.className.replace(
 
 <noscript>
   <div style="max-width:1040px;margin:0 auto;padding:0 16px 40px;font-size:12.5px;line-height:1.6;color:#4B5563">
-    자바스크립트를 켜면 탭으로 넘겨 볼 수 있어요. 지금은 두 코너를 위아래로 모두 표시합니다.
+    자바스크립트를 켜면 탭으로 넘겨 볼 수 있어요. 지금은 네 코너를 위아래로 모두 표시합니다.
   </div>
 </noscript>
 
@@ -2702,6 +3261,10 @@ document.documentElement.className = document.documentElement.className.replace(
     var h = (window.location.hash || '').replace('#', '');
     if (h === 'travel' || /^course([1-9]|10)$/.test(h)) {
       activate('travel', /^course/.test(h) ? h : null);
+    } else if (h === 'desk' || /^desk[1-4]$/.test(h)) {
+      activate('desk', /^desk[1-4]$/.test(h) ? h : null);
+    } else if (h === 'gift' || /^gift[1-4]$/.test(h)) {
+      activate('gift', /^gift[1-4]$/.test(h) ? h : null);
     } else {
       activate('deals');
     }
