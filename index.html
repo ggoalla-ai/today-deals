@@ -60,8 +60,9 @@
   }
   body[data-tab="travel"]{
     background:
-      radial-gradient(1200px 520px at 82% -10%, #FBE7DC 0%, rgba(251,231,220,0) 70%),
-      #FDF9F6;
+      radial-gradient(1200px 560px at 84% -12%, #FCF0D2 0%, rgba(252,240,210,0) 68%),
+      radial-gradient(900px 420px at 6% 0%, #FDF8EC 0%, rgba(253,248,236,0) 70%),
+      #FFFCF7;
   }
   a{-webkit-tap-highlight-color:transparent}
   .wrap{
@@ -83,7 +84,7 @@
     padding-top:env(safe-area-inset-top);
     transition:background-color .35s ease,border-color .35s ease;
   }
-  body[data-tab="travel"] .topbar{background:rgba(253,249,246,.93);border-bottom-color:#F1DFD5}
+  body[data-tab="travel"] .topbar{background:rgba(255,252,247,.94);border-bottom-color:rgba(212,175,55,.24)}
   .topbar-in{
     max-width:1040px;margin:0 auto;
     padding:10px 16px;
@@ -116,8 +117,8 @@
     color:#101828;
   }
   .page-head h1 .a1{background:linear-gradient(transparent 60%, #CFE6FF 60%);padding:0 2px}
-  .page-head h1 .a2{background:linear-gradient(transparent 60%, #FCE2D4 60%);padding:0 2px}
-  .page-head h1 .amp{color:#D96B43;font-weight:800}
+  .page-head h1 .a2{background:linear-gradient(transparent 60%, #F3E5AB 60%);padding:0 2px}
+  .page-head h1 .amp{color:#B8912A;font-weight:800}
   .page-head p{
     margin:10px 0 0;
     font-size:13.2px;line-height:1.62;color:var(--ink-2);
@@ -193,8 +194,9 @@
     transition:border-color .35s ease,box-shadow .35s ease;
   }
   body[data-tab="travel"] .hub-tabs{
-    border-color:var(--coral-line);
-    box-shadow:0 6px 20px rgba(217,107,67,.12);
+    border-color:rgba(212,175,55,.34);
+    box-shadow:0 8px 24px rgba(197,155,39,.14);
+    background:rgba(255,252,247,.97);
   }
   .hub-tab{
     -webkit-appearance:none;appearance:none;
@@ -220,9 +222,12 @@
     box-shadow:0 4px 12px rgba(109,40,217,.26);
   }
   .hub-tab[data-tab="travel"].is-active{
-    background:linear-gradient(135deg,#E07A5F 0%, #B4522F 100%);
-    color:#fff;
-    box-shadow:0 4px 12px rgba(180,82,47,.26);
+    background:linear-gradient(135deg,#18181B 0%, #2B2721 52%, #18181B 100%);
+    color:#F5D77F;
+    box-shadow:0 4px 14px rgba(24,24,27,.30), inset 0 0 0 1px rgba(212,175,55,.6);
+  }
+  .hub-tab[data-tab="travel"].is-active .tab-n{
+    background:rgba(245,215,127,.16);color:#F5D77F;
   }
   .hub-tab:not(.is-active):hover{background:#F7F5FB}
   .hub-tab:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
@@ -258,8 +263,8 @@
   .other-link .t{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;color:#6D28D9}
   .other-link .s{display:block;margin-top:3px;font-size:12px;color:var(--ink-3);font-weight:600;line-height:1.55}
   #pane-travel ~ * .other-link,
-  .other-link[data-goto="deals"]{border-color:#EBD9CC}
-  .other-link[data-goto="deals"] .t{color:var(--coral-deep)}
+  .other-link[data-goto="deals"]{border-color:rgba(212,175,55,.38)}
+  .other-link[data-goto="deals"] .t{color:#8A6A12}
 
   /* ---------- 공통 푸터 ---------- */
   .site-foot{
@@ -543,39 +548,56 @@
 
   /* =========================================================
      패널 2 · 주말 1박 2일 여행·레저  (#pane-travel)
-     선셋 코랄·테라코타 톤은 이 패널 안에서만 적용됩니다.
+     샴페인 골드 · 리치 골드 · 다크 차콜의 럭셔리 톤.
      ========================================================= */
   #pane-travel{
-    --cream:#FDF9F6;
-    --cream-2:#F8EAE2;
-    --paper:#FFFDFB;
-    --line:#F1DFD5;
-    --line-soft:#FAEDE5;
-    --ink:#2E2622;
-    --ink-2:#5F544D;
-    --ink-3:#9A8B81;
-    --coral:#D96B43;
-    --coral-deep:#B4522F;
-    --coral-wash:#FFF5F0;
-    --coral-line:#F4D5C6;
-    --terra:#E07A5F;
-    --terra-wash:#FDEDE5;
-    --gold:#B98A2F;
-    --shadow:0 1px 2px rgba(90,50,30,.05), 0 6px 20px rgba(90,50,30,.07);
+    --cream:#FFFCF7;
+    --cream-2:#F7F0E1;
+    --paper:#FFFFFF;
+    --line:rgba(212,175,55,.28);
+    --line-soft:rgba(212,175,55,.15);
+    --ink:#141416;
+    --ink-2:#4A4642;
+    --ink-3:#8E8578;
+    --gold-1:#D4AF37;
+    --gold-2:#F3E5AB;
+    --gold-3:#C59B27;
+    --gold-ink:#8A6A12;
+    --gold-bright:#F5D77F;
+    --gold-grad:linear-gradient(135deg,#D4AF37 0%,#F3E5AB 50%,#C59B27 100%);
+    --champagne:#FBF3DF;
+    --rose:#B76E79;
+    --rose-deep:#8E4E58;
+    --dark:#18181B;
+    --coral:#C59B27;
+    --coral-deep:#8A6A12;
+    --coral-wash:#FBF3DF;
+    --coral-line:rgba(212,175,55,.30);
+    --terra:#B76E79;
+    --terra-wash:#F8EEF0;
+    --gold:#B8912A;
+    --shadow:0 1px 2px rgba(70,52,10,.05), 0 10px 28px rgba(70,52,10,.09);
     color:var(--ink);
   }
   #pane-travel .hero{padding:4px 0 2px}
   #pane-travel .eyebrow{
     display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;
-    font-size:11.5px;font-weight:800;letter-spacing:.01em;color:var(--coral-deep);
-    background:var(--coral-wash);border:1px solid var(--coral-line);border-radius:999px;padding:5px 12px;
+    font-size:11.5px;font-weight:800;letter-spacing:.01em;color:var(--gold-ink);
+    background:var(--champagne);border:1px solid rgba(212,175,55,.38);border-radius:999px;padding:5px 12px;
+    box-shadow:0 2px 10px rgba(212,175,55,.16);
   }
   #pane-travel .pane-title{
     margin:0;font-size:clamp(25px,6.8vw,37px);line-height:1.24;font-weight:800;
-    letter-spacing:-.04em;color:#2A211D;
+    letter-spacing:-.04em;color:#101012;
   }
-  #pane-travel .pane-title .accent{color:var(--coral)}
-  #pane-travel .pane-title .mark{background:linear-gradient(transparent 60%, #FCE2D4 60%);padding:0 3px}
+  #pane-travel .pane-title .accent{
+    background:linear-gradient(135deg,#8A6A12 0%, #C59B27 38%, #D4AF37 62%, #8A6A12 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    -webkit-text-fill-color:transparent;
+  }
+  #pane-travel .pane-title .mark{
+    background:linear-gradient(transparent 58%, rgba(243,229,171,.85) 58%);padding:0 3px;
+  }
   #pane-travel .lede{
     margin:12px 0 0;font-size:14.2px;line-height:1.68;color:var(--ink-2);word-break:keep-all;
   }
@@ -584,18 +606,19 @@
   /* quick nav */
   #pane-travel .nav{
     margin:16px 0 0;display:flex;gap:7px;overflow-x:auto;
-    padding-bottom:4px;-webkit-overflow-scrolling:touch;
+    padding-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none;
   }
+  #pane-travel .nav::-webkit-scrollbar{display:none}
   #pane-travel .nav a{
     flex:none;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:-.01em;
-    color:var(--coral-deep);background:#fff;border:1px solid var(--coral-line);
+    color:var(--gold-ink);background:#FFFFFF;border:1px solid rgba(212,175,55,.42);
     border-radius:999px;padding:7px 12px;
-    box-shadow:0 2px 8px rgba(217,107,67,.08);white-space:nowrap;
+    box-shadow:0 2px 10px rgba(212,175,55,.14);white-space:nowrap;
   }
 
   /* guide */
   #pane-travel .guide{
-    margin:18px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:18px;
+    margin:18px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:20px;
     padding:15px 15px 14px;box-shadow:var(--shadow);
   }
   #pane-travel .guide h2{
@@ -611,39 +634,42 @@
   #pane-travel .guide li b{color:var(--ink);font-weight:800}
   #pane-travel .guide li::before{
     content:"";position:absolute;left:4px;top:8px;width:7px;height:7px;border-radius:50%;
-    background:var(--coral);box-shadow:0 0 0 3px var(--coral-wash);
+    background:var(--gold-grad);box-shadow:0 0 0 3px rgba(212,175,55,.16);
   }
 
   /* course */
   #pane-travel .pkg{margin-top:30px;scroll-margin-top:calc(var(--topbar-h) + 78px)}
   #pane-travel .pkg-head{
-    background:linear-gradient(135deg,#FFFFFF 0%, var(--coral-wash) 100%);
-    border:1.5px solid var(--coral-line);border-radius:20px;
-    padding:15px 16px 14px;box-shadow:0 8px 20px rgba(217,107,67,.08);margin-bottom:15px;
+    background:linear-gradient(135deg,#FFFFFF 0%, #FFFCF7 46%, #FBF3DF 100%);
+    border:1px solid rgba(212,175,55,.34);border-radius:22px;
+    padding:15px 16px 14px;box-shadow:0 10px 26px rgba(110,84,20,.10);margin-bottom:15px;
   }
   #pane-travel .pkg-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
   #pane-travel .pkg-no{
-    display:inline-flex;align-items:center;gap:5px;background:var(--coral-deep);color:#fff;
-    font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px;
+    display:inline-flex;align-items:center;gap:5px;
+    background:linear-gradient(135deg,#18181B 0%, #2C2820 55%, #18181B 100%);
+    color:var(--gold-bright);
+    font-size:10.5px;font-weight:800;letter-spacing:.08em;padding:4px 10px;border-radius:999px;
+    box-shadow:inset 0 0 0 1px rgba(212,175,55,.5), 0 2px 8px rgba(24,24,27,.22);
   }
   #pane-travel .pkg-who{
-    font-size:11px;font-weight:800;color:#96482D;background:var(--terra-wash);
-    border:1px solid #F6D8C9;padding:3px 9px;border-radius:999px;white-space:nowrap;
+    font-size:11px;font-weight:800;color:var(--gold-ink);background:var(--champagne);
+    border:1px solid rgba(212,175,55,.36);padding:3px 9px;border-radius:999px;white-space:nowrap;
   }
   #pane-travel .pkg-day{
-    font-size:11px;font-weight:800;color:var(--coral-deep);background:#fff;
-    border:1px solid var(--coral-line);padding:3px 9px;border-radius:999px;white-space:nowrap;
+    font-size:11px;font-weight:800;color:var(--gold-ink);background:#fff;
+    border:1px solid rgba(212,175,55,.42);padding:3px 9px;border-radius:999px;white-space:nowrap;
   }
   #pane-travel .pkg-head h2{
     margin:9px 0 0;font-size:clamp(19px,4.8vw,23px);font-weight:800;
-    letter-spacing:-.035em;color:#2A211D;
+    letter-spacing:-.035em;color:#101012;
   }
   #pane-travel .pkg-head h2 small{
     display:block;margin-top:3px;font-size:12px;font-weight:600;color:var(--ink-3);letter-spacing:-.01em;
   }
   #pane-travel .route{
     margin:11px 0 0;display:flex;align-items:flex-start;gap:8px;
-    background:#FFFDFB;border:1px dashed var(--coral-line);border-radius:13px;padding:10px 12px;
+    background:#FFFCF7;border:1px dashed rgba(212,175,55,.5);border-radius:13px;padding:10px 12px;
     font-size:12.8px;line-height:1.6;font-weight:700;color:var(--ink);word-break:keep-all;
   }
   #pane-travel .route .ico{flex:none;font-size:13px;line-height:1.35}
@@ -655,14 +681,15 @@
     border:1px solid var(--line-soft);border-radius:13px;padding:10px 12px;
   }
   #pane-travel .tl-day{
-    flex:none;font-size:10.5px;font-weight:800;letter-spacing:.04em;color:#fff;
-    background:var(--coral);padding:3px 8px;border-radius:7px;margin-top:1px;
+    flex:none;font-size:10.5px;font-weight:800;letter-spacing:.04em;color:#1A1A1D;
+    background:var(--gold-grad);padding:3px 8px;border-radius:7px;margin-top:1px;
+    box-shadow:0 1px 4px rgba(197,155,39,.35);
   }
   #pane-travel .tl-row ul{margin:0;padding:0;list-style:none;display:grid;gap:3px}
   #pane-travel .tl-row li{font-size:12.4px;line-height:1.55;color:var(--ink-2);word-break:keep-all}
   #pane-travel .tl-row li .t{
     display:inline-block;min-width:42px;font-variant-numeric:tabular-nums;
-    font-weight:800;color:var(--coral-deep);
+    font-weight:800;color:var(--gold-ink);
   }
   #pane-travel .tl-row li b{color:var(--ink);font-weight:800}
 
@@ -673,48 +700,121 @@
 
   /* stay card */
   #pane-travel .stay{
-    background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;
+    background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;
     box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;
+    transition:box-shadow .22s ease,transform .22s ease;
   }
-  #pane-travel .photo{position:relative;aspect-ratio:4/3;background:var(--cream-2);overflow:hidden}
-  #pane-travel .photo img{display:block;width:100%;height:100%;object-fit:cover}
-  #pane-travel .photo::after{
-    content:"";position:absolute;inset:0;
-    background:linear-gradient(to top, rgba(46,26,16,.36) 0%, rgba(46,26,16,0) 42%);
+  @media (hover:hover){
+    #pane-travel .stay:hover{box-shadow:0 2px 4px rgba(70,52,10,.06), 0 16px 40px rgba(70,52,10,.14);transform:translateY(-2px)}
   }
+  #pane-travel .photo{position:relative;aspect-ratio:3/2;background:var(--cream-2);overflow:hidden}
+
+  /* ---------- 스와이프 갤러리 ---------- */
+  #pane-travel .gal{position:absolute;inset:0}
+  #pane-travel .gal-track{
+    display:flex;height:100%;width:100%;
+    overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+    scrollbar-width:none;-ms-overflow-style:none;
+    touch-action:pan-x pan-y;
+  }
+  #pane-travel .gal-track::-webkit-scrollbar{width:0;height:0;display:none}
+  #pane-travel .gal-img{
+    flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block;
+    scroll-snap-align:center;scroll-snap-stop:always;
+    -webkit-user-drag:none;user-select:none;
+  }
+  #pane-travel .gal::after{
+    content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+    background:linear-gradient(to top, rgba(18,14,6,.52) 0%, rgba(18,14,6,.14) 34%, rgba(18,14,6,0) 58%);
+  }
+  #pane-travel .photo::after{display:none}
   #pane-travel .rank{
-    position:absolute;top:10px;left:10px;z-index:2;
+    position:absolute;top:10px;left:10px;z-index:3;
     display:inline-flex;align-items:center;justify-content:center;
-    min-width:27px;height:27px;padding:0 8px;background:rgba(255,253,251,.95);
-    color:var(--coral-deep);font-weight:800;font-size:13px;border-radius:10px;
-    box-shadow:0 1px 5px rgba(46,26,16,.14);
+    min-width:27px;height:27px;padding:0 8px;background:rgba(255,252,247,.96);
+    color:var(--gold-ink);font-weight:800;font-size:13px;border-radius:10px;
+    border:1px solid rgba(212,175,55,.55);
+    box-shadow:0 2px 8px rgba(18,14,6,.22);
   }
   #pane-travel .kind{
-    position:absolute;top:10px;right:10px;z-index:2;
+    position:absolute;top:10px;right:10px;z-index:3;
     font-size:11px;font-weight:800;letter-spacing:-.01em;
-    padding:4px 9px;border-radius:999px;background:rgba(180,82,47,.9);color:#fff;
+    padding:4px 9px;border-radius:999px;
+    background:rgba(24,24,27,.88);color:var(--gold-bright);
+    border:1px solid rgba(212,175,55,.5);
+    box-shadow:0 2px 8px rgba(18,14,6,.24);
   }
-  #pane-travel .kind.warm{background:rgba(224,122,95,.94)}
+  #pane-travel .kind.warm{
+    background:var(--gold-grad);color:#1A1A1D;border-color:rgba(255,255,255,.5);
+  }
   #pane-travel .photo .onphoto{
-    position:absolute;left:12px;right:12px;bottom:10px;z-index:2;color:#fff;
-    font-size:12.5px;font-weight:700;letter-spacing:-.01em;text-shadow:0 1px 6px rgba(0,0,0,.45);
+    position:absolute;left:12px;right:78px;bottom:25px;z-index:3;color:#fff;
+    font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+    text-shadow:0 1px 8px rgba(0,0,0,.6);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
   }
+  #pane-travel .gal-count{
+    position:absolute;right:9px;bottom:9px;z-index:3;
+    display:inline-flex;align-items:center;gap:1px;
+    background:rgba(18,14,6,.62);color:#fff;
+    font-size:10.5px;font-weight:800;letter-spacing:.02em;
+    padding:3px 8px;border-radius:999px;
+    border:1px solid rgba(245,215,127,.45);
+    backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+    font-variant-numeric:tabular-nums;
+  }
+  #pane-travel .gal-count b{color:var(--gold-bright);font-weight:800}
+  #pane-travel .gal-count i{font-style:normal;opacity:.65;margin:0 1px}
+  #pane-travel .gal-dots{
+    position:absolute;left:0;right:0;bottom:11px;z-index:3;
+    display:flex;justify-content:center;align-items:center;gap:4px;
+    pointer-events:none;
+  }
+  #pane-travel .gal-dots i{
+    width:5px;height:5px;border-radius:999px;background:rgba(255,255,255,.52);
+    transition:width .2s ease,background-color .2s ease;
+  }
+  #pane-travel .gal-dots i.is-on{width:14px;background:var(--gold-bright);box-shadow:0 0 6px rgba(245,215,127,.8)}
+  #pane-travel .gal-arrow{
+    display:none;position:absolute;top:50%;transform:translateY(-50%);z-index:4;
+    width:30px;height:30px;padding:0;border-radius:50%;cursor:pointer;
+    align-items:center;justify-content:center;
+    background:rgba(255,252,247,.9);color:#141416;
+    border:1px solid rgba(212,175,55,.6);
+    box-shadow:0 2px 10px rgba(18,14,6,.26);
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    font-size:16px;line-height:1;font-weight:700;
+    transition:opacity .18s ease,background-color .18s ease;
+  }
+  @media (hover:hover) and (pointer:fine){
+    #pane-travel .gal-arrow{display:inline-flex}
+  }
+  #pane-travel .gal-arrow.is-prev{left:8px}
+  #pane-travel .gal-arrow.is-next{right:8px}
+  #pane-travel .gal-arrow[disabled]{opacity:.32;cursor:default}
+  #pane-travel .gal-arrow:not([disabled]):hover{background:#fff}
 
-  #pane-travel .stay.ticket{border-color:#F0DCCE}
-  #pane-travel .stay.ticket .photo img{filter:saturate(.94)}
-  #pane-travel .stay.ticket .kind{background:rgba(150,72,45,.93)}
-  #pane-travel .stay.ticket .body{background:linear-gradient(180deg,#FFFDFB 0%, #FEF6F0 100%)}
+  #pane-travel .stay.ticket{border-color:rgba(183,110,121,.34)}
+  #pane-travel .stay.ticket .gal-img{filter:saturate(.96)}
+  #pane-travel .stay.ticket .kind{
+    background:linear-gradient(135deg,#B76E79 0%, #8E4E58 100%);color:#fff;
+    border-color:rgba(255,255,255,.42);
+  }
+  #pane-travel .stay.ticket .body{background:linear-gradient(180deg,#FFFFFF 0%, #FDF7F8 100%)}
   #pane-travel .ticket-stub{
     display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;
-    color:var(--terra);background:var(--terra-wash);border:1px solid #F6D8C9;
+    color:var(--rose-deep);background:var(--terra-wash);border:1px solid rgba(183,110,121,.3);
     padding:3px 9px;border-radius:8px;align-self:flex-start;letter-spacing:-.01em;
   }
 
   #pane-travel .body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:9px;flex:1}
-  #pane-travel .region{font-size:11.5px;font-weight:800;color:var(--coral);letter-spacing:.01em}
+  #pane-travel .region{font-size:11.5px;font-weight:800;color:var(--gold-ink);letter-spacing:.02em}
   #pane-travel .stay h3{
     margin:0;font-size:16.5px;line-height:1.38;font-weight:800;
-    letter-spacing:-.03em;word-break:keep-all;
+    letter-spacing:-.03em;word-break:keep-all;color:#101012;
   }
   #pane-travel .stay h3 small{
     display:block;margin-top:4px;font-size:12.5px;font-weight:500;
@@ -722,16 +822,16 @@
   }
   #pane-travel .point{margin:0;font-size:13.2px;line-height:1.58;color:var(--ink-2);word-break:keep-all}
   #pane-travel .point .hl{
-    background:linear-gradient(transparent 56%, #FCE0D1 56%);
+    background:linear-gradient(transparent 56%, rgba(243,229,171,.9) 56%);
     padding:0 1px;color:var(--ink);font-weight:700;
   }
   #pane-travel .price{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-top:1px}
   #pane-travel .pct{
-    font-size:18px;font-weight:800;color:var(--coral);letter-spacing:-.03em;line-height:1;
+    font-size:18px;font-weight:800;color:#B8912A;letter-spacing:-.03em;line-height:1;
   }
   #pane-travel .now{
     font-size:24px;font-weight:800;letter-spacing:-.04em;line-height:1;
-    font-variant-numeric:tabular-nums;color:#2A211D;
+    font-variant-numeric:tabular-nums;color:#101012;
   }
   #pane-travel .now em{font-style:normal;font-size:.6em;font-weight:700;margin-left:1px}
   #pane-travel .was{font-size:12.5px;color:var(--ink-3);text-decoration:line-through}
@@ -740,39 +840,53 @@
     font-size:11.5px;color:var(--ink-3);
   }
   #pane-travel .meta .chip{font-size:11px;font-weight:800;padding:2.5px 7px;border-radius:7px}
-  #pane-travel .meta .chip.wow{background:var(--coral-wash);color:var(--coral-deep)}
-  #pane-travel .meta .chip.plain{background:var(--line-soft);color:var(--ink-2)}
-  #pane-travel .meta .chip.deal{background:var(--terra-wash);color:var(--terra)}
-  #pane-travel .meta .dot{width:3px;height:3px;border-radius:50%;background:#DCC7BB}
+  #pane-travel .meta .chip.wow{background:var(--champagne);color:var(--gold-ink);border:1px solid rgba(212,175,55,.3)}
+  #pane-travel .meta .chip.plain{background:#F6F2E6;color:var(--ink-2)}
+  #pane-travel .meta .chip.deal{background:var(--terra-wash);color:var(--rose-deep)}
+  #pane-travel .meta .dot{width:3px;height:3px;border-radius:50%;background:rgba(212,175,55,.6)}
 
   #pane-travel .pairline{
     display:flex;align-items:flex-start;gap:6px;font-size:11.8px;line-height:1.5;font-weight:700;
-    color:var(--coral-deep);background:var(--coral-wash);border-radius:10px;padding:8px 10px;
+    color:var(--gold-ink);background:linear-gradient(135deg,#FFFCF7 0%, #FBF3DF 100%);
+    border-left:3px solid var(--gold-1);border-radius:10px;padding:8px 10px;
     word-break:keep-all;
   }
-  #pane-travel .pairline .n{flex:none;font-weight:800}
+  #pane-travel .pairline .n{flex:none;font-weight:800;color:#B8912A}
 
   #pane-travel .go{
     margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;
-    text-decoration:none;background:var(--coral-deep);color:#fff;border-radius:13px;
+    text-decoration:none;
+    background:linear-gradient(135deg,#18181B 0%, #262320 55%, #18181B 100%);
+    color:var(--gold-bright);
+    border:1px solid rgba(212,175,55,.55);border-radius:14px;
     padding:12px 14px;font-weight:800;font-size:13.6px;letter-spacing:-.01em;
-    box-shadow:0 5px 14px rgba(180,82,47,.24);
+    box-shadow:0 6px 18px rgba(24,24,27,.28), inset 0 1px 0 rgba(255,255,255,.06);
+    transition:box-shadow .2s ease,transform .18s ease;
   }
-  #pane-travel .stay.ticket .go{background:#96482D;box-shadow:0 5px 14px rgba(150,72,45,.22)}
-  #pane-travel .go:active{transform:translateY(1px);background:#9C4726}
-  #pane-travel .go .arrow{font-size:15px;opacity:.9;font-weight:700}
+  #pane-travel .go .arrow{font-size:15px;font-weight:700;color:var(--gold-2)}
+  @media (hover:hover){
+    #pane-travel .go:hover{box-shadow:0 8px 24px rgba(24,24,27,.34), 0 0 0 1px rgba(245,215,127,.55)}
+  }
+  #pane-travel .go:active{transform:translateY(1px)}
+  #pane-travel .stay.ticket .go{
+    background:linear-gradient(135deg,#2A1F22 0%, #3A2A2E 55%, #2A1F22 100%);
+    color:#FADCE0;border-color:rgba(183,110,121,.55);
+    box-shadow:0 6px 18px rgba(42,31,34,.28), inset 0 1px 0 rgba(255,255,255,.06);
+  }
 
   /* tips */
   #pane-travel .tips{
     margin-top:30px;background:var(--paper);border:1px solid var(--line);
-    border-radius:18px;padding:16px 15px;box-shadow:var(--shadow);
+    border-radius:20px;padding:16px 15px;box-shadow:var(--shadow);
   }
   #pane-travel .tips h2{
     margin:0 0 11px;font-size:14px;font-weight:800;display:flex;align-items:center;gap:7px;
+    color:#101012;
   }
   #pane-travel .tips h2 .ico{
     display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;
-    border-radius:8px;background:var(--coral-wash);color:var(--coral-deep);font-size:12px;
+    border-radius:8px;background:var(--champagne);color:var(--gold-ink);font-size:12px;
+    border:1px solid rgba(212,175,55,.3);
   }
   #pane-travel .tips ol{margin:0;padding:0;list-style:none;display:grid;gap:9px;counter-reset:t}
   #pane-travel .tips li{
@@ -781,8 +895,10 @@
   }
   #pane-travel .tips li::before{
     counter-increment:t;content:counter(t);position:absolute;left:0;top:1px;
-    width:17px;height:17px;border-radius:50%;background:var(--coral-wash);color:var(--coral-deep);
+    width:17px;height:17px;border-radius:50%;
+    background:var(--gold-grad);color:#1A1A1D;
     font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 1px 4px rgba(197,155,39,.4);
   }
   #pane-travel .tips b{color:var(--ink);font-weight:800}
 </style>
@@ -1285,10 +1401,22 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="stays">
       <article class="stay stay-card">
         <div class="photo">
-          <span class="rank">01</span>
-          <span class="kind warm">감성펜션</span>
-          <img src="travel/stay5.jpg" alt="통영 프레전트 감성펜션 테라스" loading="lazy">
-          <span class="onphoto">테라스에 앉으면 물과 마을이 한눈에</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="감성펜션 사진 5장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/stay1_1.jpg" alt="통영 프레전트 감성펜션 테라스 야경과 와인" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay1_2.jpg" alt="통영 프레전트 감성펜션 오션뷰 테라스" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay1_3.jpg" alt="통영 프레전트 감성펜션 개별 테라스 바비큐" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay1_4.jpg" alt="통영 프레전트 감성펜션 오션뷰 객실" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay1_5.jpg" alt="통영 프레전트 감성펜션 루프탑 라운지" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">01</span>
+            <span class="kind warm">감성펜션</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>5</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
+            <span class="onphoto">테라스에 앉으면 물과 마을이 한눈에</span>
+          </div>
         </div>
         <div class="body">
           <div class="region">통영 · 감성펜션 [숙소]</div>
@@ -1312,10 +1440,20 @@ document.documentElement.className = document.documentElement.className.replace(
 
       <article class="stay ticket">
         <div class="photo">
-          <span class="rank">02</span>
-          <span class="kind">레저 할인권</span>
-          <img src="travel/leisure3.jpg" alt="통영 케이블카 1회왕복 + 디피랑" loading="lazy">
-          <span class="onphoto">미륵산 위에서 한려수도를 한눈에</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="레저 할인권 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/leisure1_1.jpg" alt="통영 디피랑 야간 미디어아트" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure1_2.jpg" alt="통영 케이블카 상부 전망대 스카이워크" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure1_3.jpg" alt="통영 케이블카역과 한려수도 전망" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">02</span>
+            <span class="kind">레저 할인권</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+            <span class="onphoto">미륵산 위에서 한려수도를 한눈에</span>
+          </div>
         </div>
         <div class="body">
           <span class="ticket-stub">🚡 케이블카 + 야간 미디어아트</span>
@@ -1376,10 +1514,22 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="stays">
       <article class="stay stay-card">
         <div class="photo">
-          <span class="rank">03</span>
-          <span class="kind">독채 스테이</span>
-          <img src="travel/stay6.jpg" alt="제주 순덕이별당 야경" loading="lazy">
-          <span class="onphoto">제주 밤, 불 켜진 작은 별장</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="독채 스테이 사진 5장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/stay2_1.jpg" alt="제주 순덕이별당 야경 외관" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay2_2.jpg" alt="제주 순덕이별당 객실 테라스에서 본 들판" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay2_3.jpg" alt="제주 순덕이별당 복층 객실 침실" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay2_4.jpg" alt="제주 순덕이별당 거실과 계단" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay2_5.jpg" alt="제주 순덕이별당 주방" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">03</span>
+            <span class="kind">독채 스테이</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>5</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
+            <span class="onphoto">제주 밤, 불 켜진 작은 별장</span>
+          </div>
         </div>
         <div class="body">
           <div class="region">제주 구좌 · 독채 감성숙소 [숙소]</div>
@@ -1401,10 +1551,20 @@ document.documentElement.className = document.documentElement.className.replace(
 
       <article class="stay ticket">
         <div class="photo">
-          <span class="rank">04</span>
-          <span class="kind">레저 할인권</span>
-          <img src="travel/leisure4.jpg" alt="아쿠아플라넷 제주 입장권" loading="lazy">
-          <span class="onphoto">비 와도 OK, 실내 대형 수조</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="레저 할인권 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/leisure2_1.jpg" alt="아쿠아플라넷 제주 메인 수조 제주의 바다" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure2_2.jpg" alt="아쿠아플라넷 제주 해저터널" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure2_3.jpg" alt="아쿠아플라넷 제주 해녀 공연" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">04</span>
+            <span class="kind">레저 할인권</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+            <span class="onphoto">비 와도 OK, 실내 대형 수조</span>
+          </div>
         </div>
         <div class="body">
           <span class="ticket-stub">🐠 아쿠아리움 · 1매</span>
@@ -1464,10 +1624,22 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="stays">
       <article class="stay stay-card">
         <div class="photo">
-          <span class="rank">05</span>
-          <span class="kind">프라이빗 풀</span>
-          <img src="travel/stay1.jpg" alt="양평 에피소드706 프라이빗 풀" loading="lazy">
-          <span class="onphoto">불빛 켜진 풀에서 보내는 밤</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="프라이빗 풀 사진 5장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/stay3_1.jpg" alt="양평 에피소드706 야외 수영장 야경" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay3_2.jpg" alt="양평 에피소드706 독채 외관과 정원" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay3_3.jpg" alt="양평 에피소드706 야외 수영장" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay3_4.jpg" alt="양평 에피소드706 대형 제트스파" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay3_5.jpg" alt="양평 에피소드706 복층 침실" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">05</span>
+            <span class="kind">프라이빗 풀</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>5</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
+            <span class="onphoto">불빛 켜진 풀에서 보내는 밤</span>
+          </div>
         </div>
         <div class="body">
           <div class="region">경기 양평 용문 · 프라이빗 풀 독채 [숙소]</div>
@@ -1491,10 +1663,20 @@ document.documentElement.className = document.documentElement.className.replace(
 
       <article class="stay ticket">
         <div class="photo">
-          <span class="rank">06</span>
-          <span class="kind">레저 할인권</span>
-          <img src="travel/leisure5.jpg" alt="이천 테르메덴 풀앤스파" loading="lazy">
-          <span class="onphoto">숲 속 노천온천, 겨울에 제일 좋은 곳</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="레저 할인권 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/leisure3_1.jpg" alt="이천 테르메덴 야외 인피니티 풀" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure3_2.jpg" alt="이천 테르메덴 실내 풀장" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure3_3.jpg" alt="이천 테르메덴 노천 스파" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">06</span>
+            <span class="kind">레저 할인권</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+            <span class="onphoto">숲 속 노천온천, 겨울에 제일 좋은 곳</span>
+          </div>
         </div>
         <div class="body">
           <span class="ticket-stub">♨️ 온천 · 풀앤스파</span>
@@ -1554,10 +1736,22 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="stays">
       <article class="stay stay-card">
         <div class="photo">
-          <span class="rank">07</span>
-          <span class="kind">스파 풀빌라</span>
-          <img src="travel/stay2.jpg" alt="가평 감성216 스파 풀빌라 실내 수영장" loading="lazy">
-          <span class="onphoto">숲이 그대로 창에 걸린 실내 풀</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="스파 풀빌라 사진 5장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/stay4_1.jpg" alt="가평 감성216 스파 풀빌라 테라스 야경" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay4_2.jpg" alt="가평 감성216 실내 수영장" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay4_3.jpg" alt="가평 감성216 실내 스파" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay4_4.jpg" alt="가평 감성216 침실과 계곡 뷰" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay4_5.jpg" alt="가평 감성216 유리 테라스 다이닝" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">07</span>
+            <span class="kind">스파 풀빌라</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>5</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
+            <span class="onphoto">숲이 그대로 창에 걸린 실내 풀</span>
+          </div>
         </div>
         <div class="body">
           <div class="region">가평 · 스파 풀빌라 [숙소]</div>
@@ -1581,10 +1775,20 @@ document.documentElement.className = document.documentElement.className.replace(
 
       <article class="stay ticket">
         <div class="photo">
-          <span class="rank">08</span>
-          <span class="kind">레저 할인권</span>
-          <img src="travel/leisure2.jpg" alt="쁘띠프랑스 이탈리아마을 입장권" loading="lazy">
-          <span class="onphoto">파스텔 지붕이 늘어선 프랑스 마을</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="레저 할인권 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/leisure4_1.jpg" alt="쁘띠프랑스 프랑스 마을 풍경" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure4_2.jpg" alt="쁘띠프랑스 거리 풍경" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure4_3.jpg" alt="이탈리아마을 피노키오와 다빈치" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">08</span>
+            <span class="kind">레저 할인권</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+            <span class="onphoto">파스텔 지붕이 늘어선 프랑스 마을</span>
+          </div>
         </div>
         <div class="body">
           <span class="ticket-stub">🏰 테마마을 · 1매</span>
@@ -1645,10 +1849,22 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="stays">
       <article class="stay stay-card">
         <div class="photo">
-          <span class="rank">09</span>
-          <span class="kind">프라이빗 풀빌라</span>
-          <img src="travel/stay4.jpg" alt="부산 누누하우스 풀빌라 실내 수영장" loading="lazy">
-          <span class="onphoto">창을 열면 산, 물 위에 앉은 하루</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="프라이빗 풀빌라 사진 5장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/stay5_1.jpg" alt="부산 누누하우스 야외 수영장 야경" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay5_2.jpg" alt="부산 누누하우스 실내 수영장과 바다 뷰" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay5_3.jpg" alt="부산 누누하우스 침실에서 본 노을" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay5_4.jpg" alt="부산 누누하우스 외관" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/stay5_5.jpg" alt="부산 누누하우스 욕조와 오션 뷰" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">09</span>
+            <span class="kind">프라이빗 풀빌라</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>5</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
+            <span class="onphoto">창을 열면 산, 물 위에 앉은 하루</span>
+          </div>
         </div>
         <div class="body">
           <div class="region">부산 강서 · 프라이빗 풀빌라 [숙소]</div>
@@ -1672,10 +1888,20 @@ document.documentElement.className = document.documentElement.className.replace(
 
       <article class="stay ticket">
         <div class="photo">
-          <span class="rank">10</span>
-          <span class="kind">레저 할인권</span>
-          <img src="travel/leisure6.jpg" alt="송도 해상케이블카 왕복탑승권" loading="lazy">
-          <span class="onphoto">바다 위를 가로지르는 짧은 비행</span>
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="레저 할인권 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="travel/leisure5_1.jpg" alt="부산 송도 해상케이블카 바다 위 운행" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure5_2.jpg" alt="부산 송도 해상케이블카 전망대 노을" loading="lazy" draggable="false">
+              <img class="gal-img" src="travel/leisure5_3.jpg" alt="부산 송도 해상케이블카 유리바닥 산책로" loading="lazy" draggable="false">
+            </div>
+            <span class="rank">10</span>
+            <span class="kind">레저 할인권</span>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+            <span class="onphoto">바다 위를 가로지르는 짧은 비행</span>
+          </div>
         </div>
         <div class="body">
           <span class="ticket-stub">🚡 해상케이블카 · 왕복</span>
@@ -1850,6 +2076,87 @@ document.documentElement.className = document.documentElement.className.replace(
 
   syncTopbar();
   fromHash();
+})();
+</script>
+<script>
+/* 숙소·레저 카드의 가로 스와이프 갤러리 (스크롤 스냅 + 순번 배지 + 점 인디케이터 + 화살표) */
+(function () {
+  var gals = Array.prototype.slice.call(document.querySelectorAll('[data-gal]'));
+  if (!gals.length) return;
+
+  gals.forEach(function (gal) {
+    var track = gal.querySelector('.gal-track');
+    var slides = Array.prototype.slice.call(gal.querySelectorAll('.gal-img'));
+    var countB = gal.querySelector('.gal-count b');
+    var dots = Array.prototype.slice.call(gal.querySelectorAll('.gal-dots i'));
+    var prev = gal.querySelector('.gal-arrow.is-prev');
+    var next = gal.querySelector('.gal-arrow.is-next');
+    var total = slides.length;
+    if (!track || total < 2) return;
+
+    var raf = 0;
+    function indexOf() {
+      var w = track.clientWidth || 1;
+      var i = Math.round(track.scrollLeft / w);
+      return Math.max(0, Math.min(total - 1, i));
+    }
+    function render() {
+      raf = 0;
+      var i = indexOf();
+      if (countB) countB.textContent = i + 1;
+      dots.forEach(function (d, k) { d.classList.toggle('is-on', k === i); });
+      if (prev) prev.disabled = i <= 0;
+      if (next) next.disabled = i >= total - 1;
+    }
+    function queue() { if (!raf) raf = window.requestAnimationFrame(render); }
+
+    track.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+
+    function go(dir) {
+      var w = track.clientWidth || 1;
+      var target = Math.max(0, Math.min(total - 1, indexOf() + dir)) * w;
+      if (track.scrollTo) track.scrollTo({ left: target, behavior: 'smooth' });
+      else track.scrollLeft = target;
+    }
+    if (prev) prev.addEventListener('click', function (e) { e.preventDefault(); go(-1); });
+    if (next) next.addEventListener('click', function (e) { e.preventDefault(); go(1); });
+
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    });
+
+    /* 데스크톱 마우스 드래그로도 넘길 수 있게 */
+    var down = false, startX = 0, startLeft = 0, moved = false;
+    track.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'touch') return;
+      down = true; moved = false; startX = e.clientX; startLeft = track.scrollLeft;
+      track.style.cursor = 'grabbing';
+    });
+    track.addEventListener('pointermove', function (e) {
+      if (!down) return;
+      var dx = e.clientX - startX;
+      if (Math.abs(dx) > 4) moved = true;
+      track.scrollLeft = startLeft - dx;
+    });
+    function endDrag() {
+      if (!down) return;
+      down = false; track.style.cursor = '';
+      if (moved) {
+        var w = track.clientWidth || 1;
+        var i = Math.round(track.scrollLeft / w);
+        track.scrollTo({ left: i * w, behavior: 'smooth' });
+      }
+    }
+    track.addEventListener('pointerup', endDrag);
+    track.addEventListener('pointercancel', endDrag);
+    track.addEventListener('pointerleave', endDrag);
+    /* 드래그 후 링크/클릭 튐 방지 */
+    track.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+
+    render();
+  });
 })();
 </script>
 </body>
