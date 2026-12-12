@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>서연의 예쁜 숙소 특가 (12/12)</title>
-<meta name="description" content="매일 아침, 사진 보고 고른 국내 감성 숙소·호텔·풀빌라 특가만 모았어요. 1박 최저가 기준.">
+<title>서연의 예쁜 숙소 &amp; 레저 특가 (12/12)</title>
+<meta name="description" content="사진 보고 고른 국내 감성 숙소 6곳 + 근처 놀거리 할인권 4개를 1박 2일 코스 4개로 묶었어요. 숙소는 1박 최저가, 할인권은 판매가 기준.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -88,7 +88,7 @@
   .eyebrow{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;
     font-size:11.5px;font-weight:800;letter-spacing:.01em;color:var(--sage-deep);
     background:var(--sage-wash);border:1px solid var(--sage-line);border-radius:999px;padding:5px 12px}
-  h1{margin:0;font-size:clamp(27px,7.4vw,40px);line-height:1.22;font-weight:800;letter-spacing:-.04em;color:#26241F}
+  h1{margin:0;font-size:clamp(26px,7vw,38px);line-height:1.24;font-weight:800;letter-spacing:-.04em;color:#26241F}
   h1 .accent{color:var(--sage)}
   h1 .mark{background:linear-gradient(transparent 60%, #E4EEDD 60%);padding:0 3px}
   .lede{margin:12px 0 0;font-size:14.5px;line-height:1.68;color:var(--ink-2);word-break:keep-all}
@@ -105,15 +105,24 @@
   .guide li::before{content:"";position:absolute;left:4px;top:8px;width:7px;height:7px;border-radius:50%;
     background:var(--sage);box-shadow:0 0 0 3px var(--sage-wash)}
 
-  /* ---------- section ---------- */
-  section{margin-top:28px}
-  .sec-head{display:flex;align-items:center;gap:9px;padding:0 2px 12px}
-  .sec-head .num{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:9px;
-    background:var(--sage);color:#fff;font-size:13px;font-weight:800;flex:none}
-  .sec-head h2{margin:0;font-size:clamp(18px,4.6vw,21px);font-weight:800;letter-spacing:-.035em}
-  .sec-head .cnt{margin-left:auto;font-size:12px;font-weight:700;color:var(--ink-3);white-space:nowrap}
-  .sec-note{margin:-2px 2px 15px;font-size:12.5px;line-height:1.62;color:var(--ink-3);word-break:keep-all}
-  .sec-note b{color:var(--ink-2);font-weight:700}
+  /* ---------- package ---------- */
+  .pkg{margin-top:30px}
+  .pkg-head{
+    background:linear-gradient(135deg,#FFFFFF 0%, var(--sage-wash) 100%);
+    border:1.5px solid var(--sage-line);border-radius:20px;
+    padding:15px 16px 14px;box-shadow:0 6px 18px rgba(92,122,98,.08);margin-bottom:15px;
+  }
+  .pkg-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .pkg-no{display:inline-flex;align-items:center;gap:5px;background:var(--sage-deep);color:#fff;
+    font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px}
+  .pkg-day{font-size:11px;font-weight:800;color:var(--sage-deep);background:#fff;border:1px solid var(--sage-line);
+    padding:3px 9px;border-radius:999px}
+  .pkg-head h2{margin:9px 0 0;font-size:clamp(19px,4.8vw,23px);font-weight:800;letter-spacing:-.035em;color:#26241F}
+  .pkg-head h2 small{display:block;margin-top:3px;font-size:12px;font-weight:600;color:var(--ink-3);letter-spacing:-.01em}
+  .route{margin:11px 0 0;display:flex;align-items:flex-start;gap:8px;
+    background:#FFFDF9;border:1px dashed var(--sage-line);border-radius:13px;padding:10px 12px;
+    font-size:12.8px;line-height:1.6;font-weight:700;color:var(--ink);word-break:keep-all}
+  .route .ico{flex:none;font-size:13px;line-height:1.35}
 
   .stays{display:grid;gap:16px}
   @media (min-width:760px){ .stays{grid-template-columns:1fr 1fr} }
@@ -134,12 +143,23 @@
   .photo .onphoto{position:absolute;left:12px;right:12px;bottom:10px;z-index:2;color:#fff;
     font-size:12.5px;font-weight:700;letter-spacing:-.01em;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 
+  /* ticket (leisure) variant */
+  .stay.ticket{border-color:#E7DCC6}
+  .stay.ticket .photo{aspect-ratio:4/3}
+  .stay.ticket .photo img{filter:saturate(.94)}
+  .stay.ticket .kind{background:rgba(188,106,74,.92)}
+  .stay.ticket .body{background:linear-gradient(180deg,#FFFDF9 0%, #FCF6EC 100%)}
+  .ticket-stub{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;
+    color:var(--clay);background:var(--clay-wash);border:1px solid #F0D6C7;padding:3px 9px;border-radius:8px;
+    align-self:flex-start;letter-spacing:-.01em}
+
   .body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:9px;flex:1}
   .region{font-size:11.5px;font-weight:800;color:var(--sage);letter-spacing:.01em}
   .stay h3{margin:0;font-size:16.5px;line-height:1.38;font-weight:800;letter-spacing:-.03em;word-break:keep-all}
   .stay h3 small{display:block;margin-top:4px;font-size:12.5px;font-weight:500;color:var(--ink-3);line-height:1.5}
   .point{margin:0;font-size:13.2px;line-height:1.58;color:var(--ink-2);word-break:keep-all}
   .point .hl{background:linear-gradient(transparent 56%, #E7EFDD 56%);padding:0 1px;color:var(--ink);font-weight:700}
+  .stay.ticket .point .hl{background:linear-gradient(transparent 56%, #F7E3D6 56%)}
   .price{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-top:1px}
   .pct{font-size:18px;font-weight:800;color:var(--clay);letter-spacing:-.03em;line-height:1}
   .now{font-size:24px;font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;color:#26241F}
@@ -149,16 +169,19 @@
   .meta .chip{font-size:11px;font-weight:800;padding:2.5px 7px;border-radius:7px}
   .meta .chip.wow{background:var(--sage-wash);color:var(--sage-deep)}
   .meta .chip.plain{background:var(--line-soft);color:var(--ink-2)}
+  .meta .chip.deal{background:var(--clay-wash);color:var(--clay)}
   .meta .dot{width:3px;height:3px;border-radius:50%;background:#CFC7B6}
 
   .go{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;text-decoration:none;
     background:var(--sage-deep);color:#fff;border-radius:13px;padding:12px 14px;font-weight:800;font-size:13.6px;
     letter-spacing:-.01em;box-shadow:0 4px 12px rgba(62,87,68,.22)}
+  .stay.ticket .go{background:#8E4F35;box-shadow:0 4px 12px rgba(142,79,53,.22)}
   .go:active{transform:translateY(1px);background:#334938}
+  .stay.ticket .go:active{background:#7C442C}
   .go .arrow{font-size:15px;opacity:.9;font-weight:700}
 
   /* ---------- tips ---------- */
-  .tips{margin-top:28px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 15px;box-shadow:var(--shadow)}
+  .tips{margin-top:30px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 15px;box-shadow:var(--shadow)}
   .tips h2{margin:0 0 11px;font-size:14px;font-weight:800;display:flex;align-items:center;gap:7px}
   .tips h2 .ico{display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:8px;
     background:var(--sage-wash);color:var(--sage-deep);font-size:12px}
@@ -184,7 +207,7 @@
 <div class="topbar">
   <div class="topbar-in">
     <span class="brand"><span class="dot"></span>🌿 서연의 예쁜 숙소</span>
-    <span class="topdate">12/12 (토) 오후 2시 40분 기준</span>
+    <span class="topdate">12/12 (토) 오후 2시 45분 기준</span>
   </div>
 </div>
 
@@ -198,7 +221,7 @@
       </div>
       <div class="profile-body">
         <span class="handle">📍 @seoyeon.daily_log</span>
-        <p class="bubble">이번 주말엔 예쁜 숙소 어때요? 사진부터 보고, 가격까지 확인해서 8곳만 골랐어요 🌿</p>
+        <p class="bubble">숙소만 예쁘면 반쪽이더라고요. 사진 예쁜 숙소 6곳에 근처 놀거리 4개를 붙여서 <b>1박 2일 코스</b>로 묶었어요 🌿</p>
         <div class="bio">
           <span>미국계 회사 13년 차</span>
           <span>이커머스 실험 중</span>
@@ -207,40 +230,42 @@
       </div>
     </div>
 
-    <p class="eyebrow">🏡 호텔 · 리조트 · 풀빌라 · 감성펜션</p>
-    <h1>이번 주말,<br><span class="accent">사진이 예쁜 숙소</span> <span class="mark">8곳</span></h1>
+    <p class="eyebrow">🏡 숙소 + 🎡 놀거리 = 1박 2일 코스</p>
+    <h1>이번 주말,<br><span class="accent">예쁜 숙소 &amp; 레저</span> <span class="mark">10곳</span></h1>
     <p class="lede">
-      겨울 주말에 딱 어울리는 <b>호캉스·감성 숙소</b>만 모았어요.
-      호텔 1곳, 풀빌라 3곳, 감성펜션·카라반 4곳이고, 가격은 오늘 직접 열어서 <b>1박 최저가</b>로 확인한 값이에요.
+      사진 보고 고른 <b>감성 숙소 6곳</b>과 <b>근처 놀거리 할인권 4개</b>를 지역별 <b>1박 2일 레저 패키지</b>로 묶었어요.
+      낮엔 놀고, 밤엔 예쁜 숙소에서 자는 동선 그대로예요.
     </p>
 
     <div class="guide">
-      <h2>가격표, 이렇게 읽으면 돼요 <em>모두 1박 기준</em></h2>
+      <h2>가격표, 이렇게 읽으면 돼요 <em>숙소 1박 · 할인권 1매</em></h2>
       <ul>
-        <li><b>1박 최저가</b>예요. 날짜·요일·객실을 바꾸면 가격이 달라져요. 주말·연휴는 더 비싸요.</li>
-        <li><b>10% 할인</b>은 쿠팡 <b>와우회원</b>에게 적용되는 가격이에요. 비회원은 정가로 보일 수 있어요.</li>
-        <li>숙소 특가는 방이 풀리면 바로 사라져요. 마음에 들면 <b>날짜부터 확인</b>하는 게 좋아요.</li>
+        <li><b>숙소 가격은 1박 최저가</b>예요. 날짜·요일·객실을 바꾸면 달라져요. 주말·연휴는 더 비싸요.</li>
+        <li><b>할인권은 판매처 판매가</b>고, 정가에서 깎인 금액을 같이 적었어요. 인원·권종·사용 기간은 상품 페이지에서 확인하세요.</li>
+        <li><b>10% 할인</b> 표시는 쿠팡 <b>와우회원</b>에게 적용되는 가격이에요. 비회원은 정가로 보일 수 있어요.</li>
       </ul>
     </div>
   </header>
 
-  <section>
-    <div class="sec-head">
-      <span class="num">1</span>
-      <h2>오늘의 예쁜 숙소 8곳</h2>
-      <span class="cnt">호텔 1 · 풀빌라 3 · 펜션 4</span>
+  <!-- ================= PACKAGE 01 ================= -->
+  <section class="pkg">
+    <div class="pkg-head">
+      <div class="pkg-top">
+        <span class="pkg-no">PACKAGE 01</span>
+        <span class="pkg-day">인천 · 수도권</span>
+      </div>
+      <h2>인천·수도권 코스
+        <small>호텔 1 + 테마파크 1 · 숙소 1박 + 놀거리 1</small>
+      </h2>
+      <p class="route"><span class="ico">🚗</span>첫날 낮엔 에버랜드, 밤엔 소래포구 루프탑 풀에서 노을. 다음 날은 포구 산책하고 돌아오는 동선.</p>
     </div>
-    <p class="sec-note">
-      사진 분위기 좋은 순서대로 담았어요. 아래 <b>‘쿠팡에서 날짜·가격 보기’</b>를 누르면 그 숙소의 실제 예약 가능 날짜와 최종 결제 금액을 볼 수 있어요.
-    </p>
 
     <div class="stays">
-
-      <article class="stay">
+      <article class="stay stay-card">
         <div class="photo">
           <span class="rank">01</span>
           <span class="kind">호텔 · 호캉스</span>
-          <img src="item1.jpg" alt="인천 파크마린호텔 루프탑 수영장" loading="lazy">
+          <img src="stay1.jpg" alt="인천 파크마린호텔 루프탑 수영장" loading="lazy">
           <span class="onphoto">도심 루프탑 풀에서 노을 보는 밤</span>
         </div>
         <div class="body">
@@ -262,109 +287,54 @@
         </div>
       </article>
 
-      <article class="stay">
+      <article class="stay ticket">
         <div class="photo">
           <span class="rank">02</span>
-          <span class="kind">풀빌라</span>
-          <img src="item2.jpg" alt="강릉 프라이빗강릉 감성풀빌라 실내 수영장" loading="lazy">
-          <span class="onphoto">물 위로 난 창이 인상적인 실내 풀</span>
+          <span class="kind">레저 할인권</span>
+          <img src="leisure1.jpg" alt="에버랜드 종일이용권" loading="lazy">
+          <span class="onphoto">수도권 나들이 1순위, 에버랜드</span>
         </div>
         <div class="body">
-          <div class="region">강릉 · 감성 풀빌라</div>
-          <h3>프라이빗강릉 감성풀빌라
-            <small>겨울에도 물놀이 되는 실내 풀빌라</small>
+          <span class="ticket-stub">🎡 테마파크 · 1매</span>
+          <div class="region">경기 용인 · 테마파크</div>
+          <h3>에버랜드 종일이용권
+            <small>사용 기간 2026.12.1 ~ 2027.1.31</small>
           </h3>
-          <p class="point">밖이 추워도 <span class="hl">물 위로 길게 난 창</span> 덕분에 사진이 잘 나오는 집이에요.</p>
+          <p class="point">정가 55,000원짜리 종일권을 <span class="hl">32,000원</span>에. 주말 나들이 이걸로 결정.</p>
           <div class="price">
-            <strong class="now">239,000<em>원</em></strong>
+            <span class="pct">41%</span>
+            <strong class="now">32,000<em>원</em></strong>
+            <span class="was">55,000원</span>
           </div>
           <div class="meta">
-            <span class="chip plain">독채 풀빌라</span>
-            <span class="dot"></span><span>1박 최저가</span>
+            <span class="chip deal">정가 대비 41%</span>
+            <span class="dot"></span><span>기간 한정</span>
           </div>
-          <a class="go" href="https://link.coupang.com/a/jpL5XvTu6C">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
+          <a class="go" href="https://link.coupang.com/a/jpM8WVZSyO">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
+    </div>
+  </section>
 
-      <article class="stay">
+  <!-- ================= PACKAGE 02 ================= -->
+  <section class="pkg">
+    <div class="pkg-head">
+      <div class="pkg-top">
+        <span class="pkg-no">PACKAGE 02</span>
+        <span class="pkg-day">가평 · 포천</span>
+      </div>
+      <h2>가평·포천 코스
+        <small>풀빌라 1 + 펜션 1 + 테마마을 1 · 숙소 2 중 1곳 + 놀거리 1</small>
+      </h2>
+      <p class="route"><span class="ico">🌲</span>첫날 낮엔 쁘띠프랑스 골목 산책, 밤엔 숲이 창에 걸린 실내 풀. 다음 날 산정호수 한 바퀴.</p>
+    </div>
+
+    <div class="stays">
+      <article class="stay stay-card">
         <div class="photo">
           <span class="rank">03</span>
-          <span class="kind">감성 스테이</span>
-          <img src="item3.jpg" alt="영종도 온화스테이 하얀 건물" loading="lazy">
-          <span class="onphoto">영종도, 조용한 하얀 집</span>
-        </div>
-        <div class="body">
-          <div class="region">인천 영종도 · 감성 스테이</div>
-          <h3>영종도 온화스테이
-            <small>공항 근처, 조용한 동네의 하얀 집</small>
-          </h3>
-          <p class="point">이번 주 <span class="hl">가장 부담 없는 가격</span>이에요. 5만 원으로 영종도에서 하룻밤.</p>
-          <div class="price">
-            <strong class="now">50,000<em>원</em></strong>
-          </div>
-          <div class="meta">
-            <span class="chip plain">가성비 1위</span>
-            <span class="dot"></span><span>1박 최저가</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpL6XfOv80">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-
-      <article class="stay">
-        <div class="photo">
-          <span class="rank">04</span>
-          <span class="kind warm">감성펜션</span>
-          <img src="item4.jpg" alt="통영 프레전트 감성펜션 테라스" loading="lazy">
-          <span class="onphoto">테라스에 앉으면 물과 마을이 한눈에</span>
-        </div>
-        <div class="body">
-          <div class="region">통영 · 감성펜션</div>
-          <h3>통영 프레전트 감성펜션
-            <small>테라스에서 와인 한 잔 하기 좋은 곳</small>
-          </h3>
-          <p class="point">바비큐 그릴에 와인까지 차려지는 <span class="hl">테라스 뷰 맛집</span>이에요.</p>
-          <div class="price">
-            <span class="pct">10%</span>
-            <strong class="now">60,750<em>원</em></strong>
-            <span class="was">67,500원</span>
-          </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpL9FJSBXg">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-
-      <article class="stay">
-        <div class="photo">
-          <span class="rank">05</span>
-          <span class="kind">펜션</span>
-          <img src="item5.jpg" alt="포천 산정호수 로뎀하우스 정원" loading="lazy">
-          <span class="onphoto">붉은 단풍이 남은 겨울 정원</span>
-        </div>
-        <div class="body">
-          <div class="region">포천 산정호수 · 펜션</div>
-          <h3>포천 산정호수 로뎀하우스
-            <small>산정호수 앞, 정원이 넓은 집</small>
-          </h3>
-          <p class="point">마지막 단풍이 남은 <span class="hl">정원 산책로</span>가 예뻐서 사진 찍기 좋아요.</p>
-          <div class="price">
-            <strong class="now">89,000<em>원</em></strong>
-          </div>
-          <div class="meta">
-            <span class="chip plain">호수 앞</span>
-            <span class="dot"></span><span>1박 최저가</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpMaVW2fgi">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-
-      <article class="stay">
-        <div class="photo">
-          <span class="rank">06</span>
           <span class="kind">스파 풀빌라</span>
-          <img src="item6.jpg" alt="가평 감성216 스파 풀빌라 실내 수영장" loading="lazy">
+          <img src="stay4.jpg" alt="가평 감성216 스파 풀빌라 실내 수영장" loading="lazy">
           <span class="onphoto">숲이 그대로 창에 걸린 실내 풀</span>
         </div>
         <div class="body">
@@ -386,11 +356,78 @@
         </div>
       </article>
 
-      <article class="stay">
+      <article class="stay stay-card">
         <div class="photo">
-          <span class="rank">07</span>
+          <span class="rank">04</span>
+          <span class="kind">펜션</span>
+          <img src="stay3.jpg" alt="포천 산정호수 로뎀하우스 정원" loading="lazy">
+          <span class="onphoto">붉은 단풍이 남은 겨울 정원</span>
+        </div>
+        <div class="body">
+          <div class="region">포천 산정호수 · 펜션</div>
+          <h3>포천 산정호수 로뎀하우스
+            <small>산정호수 앞, 정원이 넓은 집</small>
+          </h3>
+          <p class="point">마지막 단풍이 남은 <span class="hl">정원 산책로</span>가 예뻐서 사진 찍기 좋아요.</p>
+          <div class="price">
+            <strong class="now">89,000<em>원</em></strong>
+          </div>
+          <div class="meta">
+            <span class="chip plain">호수 앞</span>
+            <span class="dot"></span><span>1박 최저가</span>
+          </div>
+          <a class="go" href="https://link.coupang.com/a/jpMaVW2fgi">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="stay ticket">
+        <div class="photo">
+          <span class="rank">05</span>
+          <span class="kind">레저 할인권</span>
+          <img src="leisure2.jpg" alt="쁘띠프랑스 이탈리아마을 입장권" loading="lazy">
+          <span class="onphoto">파스텔 지붕이 늘어선 프랑스 마을</span>
+        </div>
+        <div class="body">
+          <span class="ticket-stub">🏰 테마마을 · 1매</span>
+          <div class="region">경기 가평 · 테마마을</div>
+          <h3>쁘띠프랑스 &amp; 이탈리아마을 입장권
+            <small>가평에서 이어서 들르기 좋은 테마마을</small>
+          </h3>
+          <p class="point">파스텔 지붕 골목이 <span class="hl">사진 스팟</span>인 곳, 12,000원이 제일 부담 없어요.</p>
+          <div class="price">
+            <span class="pct">25%</span>
+            <strong class="now">12,000<em>원</em></strong>
+            <span class="was">16,000원</span>
+          </div>
+          <div class="meta">
+            <span class="chip deal">정가 대비 25%</span>
+            <span class="dot"></span><span>특별 할인권</span>
+          </div>
+          <a class="go" href="https://link.coupang.com/a/jpNbp9416W">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= PACKAGE 03 ================= -->
+  <section class="pkg">
+    <div class="pkg-head">
+      <div class="pkg-top">
+        <span class="pkg-no">PACKAGE 03</span>
+        <span class="pkg-day">부산 · 통영</span>
+      </div>
+      <h2>부산·통영 코스
+        <small>카라반 1 + 감성펜션 1 + 케이블카 1 · 숙소 2 중 1곳 + 놀거리 1</small>
+      </h2>
+      <p class="route"><span class="ico">🌊</span>낮엔 미륵산 케이블카로 바다 한 번에, 밤엔 디피랑 불빛. 숙소는 부산 카라반·통영 테라스 펜션 중 하나.</p>
+    </div>
+
+    <div class="stays">
+      <article class="stay stay-card">
+        <div class="photo">
+          <span class="rank">06</span>
           <span class="kind warm">카라반 · 글램핑</span>
-          <img src="item7.jpg" alt="부산 지오클럽카라반펜션 야경" loading="lazy">
+          <img src="stay5.jpg" alt="부산 지오클럽카라반펜션 야경" loading="lazy">
           <span class="onphoto">밤에 더 예뻐지는 전구 불빛</span>
         </div>
         <div class="body">
@@ -410,11 +447,80 @@
         </div>
       </article>
 
-      <article class="stay">
+      <article class="stay stay-card">
+        <div class="photo">
+          <span class="rank">07</span>
+          <span class="kind warm">감성펜션</span>
+          <img src="stay2.jpg" alt="통영 프레전트 감성펜션 테라스" loading="lazy">
+          <span class="onphoto">테라스에 앉으면 물과 마을이 한눈에</span>
+        </div>
+        <div class="body">
+          <div class="region">통영 · 감성펜션</div>
+          <h3>통영 프레전트 감성펜션
+            <small>테라스에서 와인 한 잔 하기 좋은 곳</small>
+          </h3>
+          <p class="point">바비큐 그릴에 와인까지 차려지는 <span class="hl">테라스 뷰 맛집</span>이에요.</p>
+          <div class="price">
+            <span class="pct">10%</span>
+            <strong class="now">60,750<em>원</em></strong>
+            <span class="was">67,500원</span>
+          </div>
+          <div class="meta">
+            <span class="chip wow">와우회원 10%</span>
+            <span class="dot"></span><span>1박 최저가</span>
+          </div>
+          <a class="go" href="https://link.coupang.com/a/jpL9FJSBXg">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="stay ticket">
         <div class="photo">
           <span class="rank">08</span>
+          <span class="kind">레저 할인권</span>
+          <img src="leisure3.jpg" alt="통영 케이블카 1회왕복 + 디피랑" loading="lazy">
+          <span class="onphoto">미륵산 위에서 한려수도를 한눈에</span>
+        </div>
+        <div class="body">
+          <span class="ticket-stub">🚡 케이블카 + 야간 미디어아트</span>
+          <div class="region">경남 통영 · 케이블카</div>
+          <h3>통영 케이블카 1회왕복 + 디피랑
+            <small>케이블카 + 디피랑(야간 미디어아트) 묶음권</small>
+          </h3>
+          <p class="point">낮엔 케이블카로 바다, 밤엔 <span class="hl">디피랑 불빛</span>까지 한 장으로.</p>
+          <div class="price">
+            <span class="pct">27%</span>
+            <strong class="now">23,200<em>원</em></strong>
+            <span class="was">32,000원</span>
+          </div>
+          <div class="meta">
+            <span class="chip deal">정가 대비 27%</span>
+            <span class="dot"></span><span>묶음 할인권</span>
+          </div>
+          <a class="go" href="https://link.coupang.com/a/jpNc1uyaaG">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= PACKAGE 04 ================= -->
+  <section class="pkg">
+    <div class="pkg-head">
+      <div class="pkg-top">
+        <span class="pkg-no">PACKAGE 04</span>
+        <span class="pkg-day">제주</span>
+      </div>
+      <h2>제주 코스
+        <small>독채 숙소 1 + 아쿠아리움 1 · 숙소 1박 + 놀거리 1</small>
+      </h2>
+      <p class="route"><span class="ico">🐬</span>첫날 낮엔 아쿠아플라넷에서 실내 구경, 밤엔 조용한 독채에서 하룻밤. 비 와도 되는 코스.</p>
+    </div>
+
+    <div class="stays">
+      <article class="stay stay-card">
+        <div class="photo">
+          <span class="rank">09</span>
           <span class="kind">독채 스테이</span>
-          <img src="item8.jpg" alt="제주 순덕이별당 야경" loading="lazy">
+          <img src="stay6.jpg" alt="제주 순덕이별당 야경" loading="lazy">
           <span class="onphoto">제주 밤, 불 켜진 작은 별장</span>
         </div>
         <div class="body">
@@ -434,15 +540,41 @@
         </div>
       </article>
 
+      <article class="stay ticket">
+        <div class="photo">
+          <span class="rank">10</span>
+          <span class="kind">레저 할인권</span>
+          <img src="leisure4.jpg" alt="아쿠아플라넷 제주 입장권" loading="lazy">
+          <span class="onphoto">비 와도 OK, 실내 대형 수조</span>
+        </div>
+        <div class="body">
+          <span class="ticket-stub">🐠 아쿠아리움 · 1매</span>
+          <div class="region">제주 서귀포 · 아쿠아리움</div>
+          <h3>아쿠아플라넷 제주 입장권
+            <small>12월 특가 · 실내라 날씨 상관없어요</small>
+          </h3>
+          <p class="point">바다를 <span class="hl">실내에서 한 번에</span> 보는 곳, 12월 특가로 35,500원.</p>
+          <div class="price">
+            <span class="pct">21%</span>
+            <strong class="now">35,500<em>원</em></strong>
+            <span class="was">45,500원</span>
+          </div>
+          <div class="meta">
+            <span class="chip deal">12월 특가 21%</span>
+            <span class="dot"></span><span>실내 관람</span>
+          </div>
+          <a class="go" href="https://link.coupang.com/a/jpNeJiTrJk">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
     </div>
   </section>
 
   <div class="tips">
     <h2><span class="ico">✓</span>예약 전에 이 3가지는 꼭 봐요</h2>
     <ol>
-      <li>위 가격은 <b>‘1박 최저가’</b>예요. 링크를 열고 <b>날짜를 먼저 바꿔 보세요.</b> 주말·연휴는 금액이 올라가요.</li>
-      <li><b>취소·환불 규정</b>을 확인하세요. 숙소 예약은 보통 체크인 며칠 전부터 위약금이 붙어요.</li>
-      <li>10% 할인은 <b>쿠팡 와우회원</b> 기준이에요. 결제 화면에서 최종 금액과 <b>객실 인원</b>을 다시 확인하세요.</li>
+      <li>숙소는 <b>‘1박 최저가’</b>예요. 링크를 열고 <b>날짜를 먼저 바꿔 보세요.</b> 주말·연휴는 금액이 올라가요.</li>
+      <li>할인권은 <b>사용 기간·사용 인원·권종</b>이 정해져 있어요. 에버랜드는 2027년 1월 31일까지, 나머지는 상품 페이지의 유효기간을 확인하세요.</li>
+      <li>숙소 <b>취소·환불 규정</b>과 결제 화면의 <b>최종 금액·객실 인원</b>을 마지막에 다시 확인하세요.</li>
     </ol>
   </div>
 
@@ -452,7 +584,7 @@
   </a>
 
   <footer>
-    가격 확인 시각: 2026년 12월 12일(토) 오후 2시 40분 기준. 모든 금액은 1박 최저가이며, 날짜·요일·객실·재고에 따라 실제 결제 금액이 달라질 수 있어요. 숙소 사진은 판매처가 제공한 대표 이미지입니다.
+    가격 확인 시각: 2026년 12월 12일(토) 오후 2시 45분 기준. 숙소 금액은 1박 최저가, 할인권은 판매처 판매가이며 날짜·요일·객실·권종·재고에 따라 실제 결제 금액이 달라질 수 있어요. 사진은 판매처가 제공한 대표 이미지입니다.
     <span class="law">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   </footer>
 
