@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>서연의 예쁜 숙소 &amp; 레저 특가 (12/12)</title>
-<meta name="description" content="프라이빗 독채·풀빌라·스파 숙소 6곳 + 근처 놀거리 할인권 4개를 1박 2일 코스 4개로 묶었어요. 숙소는 1박 최저가, 할인권은 판매가 기준.">
+<title>서연의 예쁜 숙소 &amp; 근처 놀거리 — 누구랑 가는지로 고르는 5개 코스 (12/12)</title>
+<meta name="description" content="숙소 5곳 + 바로 근처 놀거리 5곳을 1:1로 묶어 연인·유아가족·초등·친구·부모님, 5가지 1박 2일 코스로 만들었어요. 숙소는 1박 최저가, 할인권은 판매가 기준.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -93,6 +93,12 @@
   .lede{margin:12px 0 0;font-size:14.5px;line-height:1.68;color:var(--ink-2);word-break:keep-all}
   .lede b{color:var(--ink);font-weight:800}
 
+  /* ---------- quick nav ---------- */
+  .nav{margin:16px 0 0;display:flex;gap:7px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+  .nav a{flex:none;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:-.01em;
+    color:var(--coral-deep);background:#fff;border:1px solid var(--coral-line);border-radius:999px;padding:7px 12px;
+    box-shadow:0 2px 8px rgba(217,107,67,.08);white-space:nowrap}
+
   /* ---------- guide ---------- */
   .guide{margin:18px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:18px;
     padding:15px 15px 14px;box-shadow:var(--shadow)}
@@ -104,24 +110,37 @@
   .guide li::before{content:"";position:absolute;left:4px;top:8px;width:7px;height:7px;border-radius:50%;
     background:var(--coral);box-shadow:0 0 0 3px var(--coral-wash)}
 
-  /* ---------- package ---------- */
-  .pkg{margin-top:30px}
+  /* ---------- course ---------- */
+  .pkg{margin-top:30px;scroll-margin-top:70px}
   .pkg-head{
     background:linear-gradient(135deg,#FFFFFF 0%, var(--coral-wash) 100%);
     border:1.5px solid var(--coral-line);border-radius:20px;
     padding:15px 16px 14px;box-shadow:0 8px 20px rgba(217,107,67,.08);margin-bottom:15px;
   }
-  .pkg-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .pkg-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
   .pkg-no{display:inline-flex;align-items:center;gap:5px;background:var(--coral-deep);color:#fff;
     font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px}
+  .pkg-who{font-size:11px;font-weight:800;color:#96482D;background:var(--terra-wash);border:1px solid #F6D8C9;
+    padding:3px 9px;border-radius:999px;white-space:nowrap}
   .pkg-day{font-size:11px;font-weight:800;color:var(--coral-deep);background:#fff;border:1px solid var(--coral-line);
-    padding:3px 9px;border-radius:999px}
+    padding:3px 9px;border-radius:999px;white-space:nowrap}
   .pkg-head h2{margin:9px 0 0;font-size:clamp(19px,4.8vw,23px);font-weight:800;letter-spacing:-.035em;color:#2A211D}
   .pkg-head h2 small{display:block;margin-top:3px;font-size:12px;font-weight:600;color:var(--ink-3);letter-spacing:-.01em}
   .route{margin:11px 0 0;display:flex;align-items:flex-start;gap:8px;
     background:#FFFDFB;border:1px dashed var(--coral-line);border-radius:13px;padding:10px 12px;
     font-size:12.8px;line-height:1.6;font-weight:700;color:var(--ink);word-break:keep-all}
   .route .ico{flex:none;font-size:13px;line-height:1.35}
+
+  /* ---------- 1박 2일 타임라인 ---------- */
+  .tl{margin:10px 0 0;display:grid;gap:8px}
+  .tl-row{display:flex;gap:9px;align-items:flex-start;background:#fff;border:1px solid var(--line-soft);
+    border-radius:13px;padding:10px 12px}
+  .tl-day{flex:none;font-size:10.5px;font-weight:800;letter-spacing:.04em;color:#fff;background:var(--coral);
+    padding:3px 8px;border-radius:7px;margin-top:1px}
+  .tl-row ul{margin:0;padding:0;list-style:none;display:grid;gap:3px}
+  .tl-row li{font-size:12.4px;line-height:1.55;color:var(--ink-2);word-break:keep-all}
+  .tl-row li .t{display:inline-block;min-width:42px;font-variant-numeric:tabular-nums;font-weight:800;color:var(--coral-deep)}
+  .tl-row li b{color:var(--ink);font-weight:800}
 
   .stays{display:grid;gap:16px}
   @media (min-width:760px){ .stays{grid-template-columns:1fr 1fr} }
@@ -168,6 +187,10 @@
   .meta .chip.plain{background:var(--line-soft);color:var(--ink-2)}
   .meta .chip.deal{background:var(--terra-wash);color:var(--terra)}
   .meta .dot{width:3px;height:3px;border-radius:50%;background:#DCC7BB}
+
+  .pairline{display:flex;align-items:flex-start;gap:6px;font-size:11.8px;line-height:1.5;font-weight:700;
+    color:var(--coral-deep);background:var(--coral-wash);border-radius:10px;padding:8px 10px;word-break:keep-all}
+  .pairline .n{flex:none;font-weight:800}
 
   .go{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;text-decoration:none;
     background:var(--coral-deep);color:#fff;border-radius:13px;padding:12px 14px;font-weight:800;font-size:13.6px;
@@ -217,7 +240,7 @@
       </div>
       <div class="profile-body">
         <span class="handle">📍 @seoyeon.daily_log</span>
-        <p class="bubble">이번엔 <b>프라이빗한 집</b>만 골랐어요. 독채·풀빌라·스파 숙소 6곳에 근처 놀거리 4개를 붙여 1박 2일 코스로 묶었어요 🌅</p>
+        <p class="bubble">숙소만 예약하면 하루가 반쪽이라, <b>숙소 1곳 + 바로 근처 놀거리 1곳</b>을 1:1로 묶었어요. 누구랑 가는지로 골라 쓰세요 🌅</p>
         <div class="bio">
           <span>미국계 회사 13년 차</span>
           <span>이커머스 실험 중</span>
@@ -226,236 +249,75 @@
       </div>
     </div>
 
-    <p class="eyebrow">🏡 프라이빗 숙소 + 🎡 놀거리 = 1박 2일 코스</p>
-    <h1>이번 주말,<br><span class="accent">예쁜 숙소 &amp; 레저</span> <span class="mark">10곳</span></h1>
+    <p class="eyebrow">🏡 숙소 5 + 🎡 바로 근처 놀거리 5 = 1박 2일 5개 코스</p>
+    <h1>누구랑 가느냐로<br>고르는 <span class="accent">1박 2일</span> <span class="mark">5개 코스</span></h1>
     <p class="lede">
-      독채·프라이빗 풀빌라·스파가 있는 <b>감성 숙소 6곳</b>과 <b>근처 놀거리 할인권 4개</b>를 지역별 <b>1박 2일 레저 패키지</b>로 묶었어요.
-      낮엔 놀고, 밤엔 남의 시선 없는 집에서 쉬는 동선이에요.
+      연인·유아 가족·초등·친구·부모님, <b>다섯 팀에 맞춰 숙소와 놀거리를 1:1로 붙였어요.</b>
+      숙소를 하나 고르면 그 옆 동네 놀거리가 같이 따라오는 구성이라, <b>예약 두 번이면 1박 2일이 끝납니다.</b>
     </p>
+
+    <nav class="nav">
+      <a href="#course1">💑 연인 · 야경</a>
+      <a href="#course2">🧸 유아 · 가족</a>
+      <a href="#course3">🎢 초등 · 액티비티</a>
+      <a href="#course4">📸 친구 · 인생샷</a>
+      <a href="#course5">🌿 부모님 · 힐링</a>
+    </nav>
 
     <div class="guide">
       <h2>가격표, 이렇게 읽으면 돼요 <em>숙소 1박 · 할인권 1매</em></h2>
       <ul>
         <li><b>숙소는 독채·프라이빗 풀빌라·스파 위주</b>로만 골랐어요. 가격은 <b>1박 최저가</b>고 날짜·요일·객실에 따라 달라져요.</li>
-        <li><b>할인권은 판매처 판매가</b>고, 정가에서 깎인 금액을 같이 적었어요. 인원·권종·사용 기간은 상품 페이지에서 확인하세요.</li>
-        <li><b>10% 할인</b> 표시는 쿠팡 <b>와우회원</b>에게 적용되는 가격이에요. 비회원은 정가로 보일 수 있어요.</li>
+        <li><b>놀거리는 그 숙소에서 차로 갈 수 있는 같은 지역</b>만 붙였어요. 가격은 판매처 판매가고 다음 날 바로 쓸 수 있는 권종 위주예요.</li>
+        <li><b>10% 할인</b>은 쿠팡 <b>와우회원</b> 가격이에요. 비회원은 정가로 보일 수 있어요.</li>
       </ul>
     </div>
   </header>
 
-  <!-- ================= PACKAGE 01 ================= -->
-  <section class="pkg">
+  <!-- ================= COURSE 01 ================= -->
+  <section class="pkg" id="course1">
     <div class="pkg-head">
       <div class="pkg-top">
-        <span class="pkg-no">PACKAGE 01</span>
-        <span class="pkg-day">수도권 · 양평/용인</span>
+        <span class="pkg-no">COURSE 01</span>
+        <span class="pkg-who" data-card="연인 · 신혼">💑 연인 · 신혼</span>
+        <span class="pkg-day">1박 2일 · 통영</span>
       </div>
-      <h2>수도권 코스
-        <small>프라이빗 풀 스테이 1 + 테마파크 1</small>
+      <h2>연인 로맨틱 야경 코스
+        <small>커플·신혼 추천 · 노을 케이블카 → 디피랑 야경 → 테라스 와인</small>
       </h2>
-      <p class="route"><span class="ico">✨</span>낮엔 에버랜드, 밤엔 불빛 켜진 프라이빗 풀에서 한 잔. 다음 날은 양평 강변 한 바퀴.</p>
+      <p class="route"><span class="ico">✨</span>해 질 때 미륵산 케이블카로 바다를 한 번에 보고, 해 진 뒤엔 디피랑 불빛. 마지막은 테라스에서 와인 한 잔.</p>
+      <div class="tl" data-card="D1 케이블카 노을 → 디피랑 야경 · D2 동피랑 골목 산책">
+        <div class="tl-row">
+          <span class="tl-day">DAY 1</span>
+          <ul>
+            <li><span class="t">15:00</span><b>통영 프레전트</b> 체크인 · 테라스에서 물과 마을 한눈에</li>
+            <li><span class="t">16:30</span><b>통영 케이블카</b> 왕복 · 미륵산 위에서 한려수도 노을</li>
+            <li><span class="t">19:00</span>강구안·중앙시장에서 저녁 (굴·충무김밥)</li>
+            <li><span class="t">20:30</span><b>디피랑</b> 야간 미디어파크 · 불빛 산책</li>
+            <li><span class="t">22:00</span>숙소 테라스에서 와인 한 잔</li>
+          </ul>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day">DAY 2</span>
+          <ul>
+            <li><span class="t">08:30</span>테라스 커피 · 늦은 아침</li>
+            <li><span class="t">10:30</span>동피랑 벽화마을 골목 산책</li>
+            <li><span class="t">12:30</span>점심 먹고 출발</li>
+          </ul>
+        </div>
+      </div>
     </div>
 
     <div class="stays">
       <article class="stay stay-card">
         <div class="photo">
           <span class="rank">01</span>
-          <span class="kind">프라이빗 풀</span>
-          <img src="stay1.jpg" alt="양평 에피소드706 프라이빗 풀" loading="lazy">
-          <span class="onphoto">불빛 켜진 풀에서 보내는 밤</span>
-        </div>
-        <div class="body">
-          <div class="region">경기 양평 · 프라이빗 풀 스테이</div>
-          <h3>양평 에피소드706
-            <small>밤에 더 예쁜, 불빛 켜진 야외 풀</small>
-          </h3>
-          <p class="point">조명 걸린 <span class="hl">프라이빗 야외 풀</span>과 카페 자리가 한 세트예요.</p>
-          <div class="price">
-            <span class="pct">10%</span>
-            <strong class="now">90,000<em>원</em></strong>
-            <span class="was">100,000원</span>
-          </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpNItcE3fE">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-
-      <article class="stay ticket">
-        <div class="photo">
-          <span class="rank">02</span>
-          <span class="kind">레저 할인권</span>
-          <img src="leisure1.jpg" alt="에버랜드 종일이용권" loading="lazy">
-          <span class="onphoto">수도권 나들이 1순위, 에버랜드</span>
-        </div>
-        <div class="body">
-          <span class="ticket-stub">🎡 테마파크 · 1매</span>
-          <div class="region">경기 용인 · 테마파크</div>
-          <h3>에버랜드 종일이용권
-            <small>사용 기간 2026.12.1 ~ 2027.1.31</small>
-          </h3>
-          <p class="point">정가 55,000원짜리 종일권을 <span class="hl">32,000원</span>에. 주말 나들이 이걸로 결정.</p>
-          <div class="price">
-            <span class="pct">41%</span>
-            <strong class="now">32,000<em>원</em></strong>
-            <span class="was">55,000원</span>
-          </div>
-          <div class="meta">
-            <span class="chip deal">정가 대비 41%</span>
-            <span class="dot"></span><span>기간 한정</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpM8WVZSyO">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ================= PACKAGE 02 ================= -->
-  <section class="pkg">
-    <div class="pkg-head">
-      <div class="pkg-top">
-        <span class="pkg-no">PACKAGE 02</span>
-        <span class="pkg-day">가평</span>
-      </div>
-      <h2>가평 코스
-        <small>스파 풀빌라 1 + 독채 풀빌라 1 + 테마마을 1</small>
-      </h2>
-      <p class="route"><span class="ico">🌲</span>낮엔 쁘띠프랑스 골목 산책, 밤엔 숲이 창에 걸린 스파 풀. 숙소 2곳 중 하나만 골라도 하루가 꽉 차요.</p>
-    </div>
-
-    <div class="stays">
-      <article class="stay stay-card">
-        <div class="photo">
-          <span class="rank">03</span>
-          <span class="kind">스파 풀빌라</span>
-          <img src="stay2.jpg" alt="가평 감성216 스파 풀빌라 실내 수영장" loading="lazy">
-          <span class="onphoto">숲이 그대로 창에 걸린 실내 풀</span>
-        </div>
-        <div class="body">
-          <div class="region">가평 · 스파 풀빌라</div>
-          <h3>가평 감성216 스파 풀빌라 펜션
-            <small>스파 · 실내 풀 있는 가평 풀빌라</small>
-          </h3>
-          <p class="point">창밖이 <span class="hl">숲이라 더 예쁜 실내 풀</span>, 튜브 하나만 있어도 사진이 돼요.</p>
-          <div class="price">
-            <span class="pct">10%</span>
-            <strong class="now">101,700<em>원</em></strong>
-            <span class="was">113,000원</span>
-          </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpMbX4pIMC">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-
-      <article class="stay stay-card">
-        <div class="photo">
-          <span class="rank">04</span>
-          <span class="kind">독채 풀빌라</span>
-          <img src="stay3.jpg" alt="가평 오리온 독채 풀빌라 야외 풀" loading="lazy">
-          <span class="onphoto">산을 등진 야외 풀, 밤이 제일 예뻐요</span>
-        </div>
-        <div class="body">
-          <div class="region">가평 · 독채 풀빌라 스파</div>
-          <h3>가평 오리온 독채 풀빌라 스파 펜션
-            <small>산 아래 야외 풀 + 스파, 독채로</small>
-          </h3>
-          <p class="point">산이 배경인 <span class="hl">야외 풀과 스파</span>, 불 켜진 밤 풍경이 특히 예뻐요.</p>
-          <div class="price">
-            <span class="pct">10%</span>
-            <strong class="now">189,090<em>원</em></strong>
-            <span class="was">210,100원</span>
-          </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpNJ7044B2">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-
-      <article class="stay ticket">
-        <div class="photo">
-          <span class="rank">05</span>
-          <span class="kind">레저 할인권</span>
-          <img src="leisure2.jpg" alt="쁘띠프랑스 이탈리아마을 입장권" loading="lazy">
-          <span class="onphoto">파스텔 지붕이 늘어선 프랑스 마을</span>
-        </div>
-        <div class="body">
-          <span class="ticket-stub">🏰 테마마을 · 1매</span>
-          <div class="region">경기 가평 · 테마마을</div>
-          <h3>쁘띠프랑스 &amp; 이탈리아마을 입장권
-            <small>가평에서 이어서 들르기 좋은 테마마을</small>
-          </h3>
-          <p class="point">파스텔 지붕 골목이 <span class="hl">사진 스팟</span>인 곳, 12,000원이 제일 부담 없어요.</p>
-          <div class="price">
-            <span class="pct">25%</span>
-            <strong class="now">12,000<em>원</em></strong>
-            <span class="was">16,000원</span>
-          </div>
-          <div class="meta">
-            <span class="chip deal">정가 대비 25%</span>
-            <span class="dot"></span><span>특별 할인권</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpNbp9416W">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ================= PACKAGE 03 ================= -->
-  <section class="pkg">
-    <div class="pkg-head">
-      <div class="pkg-top">
-        <span class="pkg-no">PACKAGE 03</span>
-        <span class="pkg-day">부산 · 통영</span>
-      </div>
-      <h2>부산·통영 코스
-        <small>프라이빗 풀빌라 1 + 감성펜션 1 + 케이블카 1</small>
-      </h2>
-      <p class="route"><span class="ico">🌊</span>낮엔 미륵산 케이블카로 바다 한 번에, 밤엔 디피랑 불빛. 숙소는 부산 프라이빗 풀빌라·통영 테라스 펜션 중 하나.</p>
-    </div>
-
-    <div class="stays">
-      <article class="stay stay-card">
-        <div class="photo">
-          <span class="rank">06</span>
-          <span class="kind">프라이빗 풀빌라</span>
-          <img src="stay4.jpg" alt="부산 누누하우스 풀빌라 실내 수영장" loading="lazy">
-          <span class="onphoto">창을 열면 산, 물 위에 앉은 하루</span>
-        </div>
-        <div class="body">
-          <div class="region">부산 강서 · 프라이빗 풀빌라</div>
-          <h3>부산 누누하우스 풀빌라
-            <small>창 전체가 산으로 열린 실내 풀</small>
-          </h3>
-          <p class="point">창가 <span class="hl">프라이빗 수영장</span>에서 산을 통째로 봐요.</p>
-          <div class="price">
-            <span class="pct">10%</span>
-            <strong class="now">315,900<em>원</em></strong>
-            <span class="was">351,000원</span>
-          </div>
-          <div class="meta">
-            <span class="chip wow">와우회원 10%</span>
-            <span class="dot"></span><span>1박 최저가</span>
-          </div>
-          <a class="go" href="https://link.coupang.com/a/jpNLRcj09Y">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
-        </div>
-      </article>
-
-      <article class="stay stay-card">
-        <div class="photo">
-          <span class="rank">07</span>
           <span class="kind warm">감성펜션</span>
           <img src="stay5.jpg" alt="통영 프레전트 감성펜션 테라스" loading="lazy">
           <span class="onphoto">테라스에 앉으면 물과 마을이 한눈에</span>
         </div>
         <div class="body">
-          <div class="region">통영 · 감성펜션</div>
+          <div class="region">통영 · 감성펜션 [숙소]</div>
           <h3>통영 프레전트 감성펜션
             <small>테라스에서 와인 한 잔 하기 좋은 곳</small>
           </h3>
@@ -469,20 +331,21 @@
             <span class="chip wow">와우회원 10%</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
+          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>02번 통영 케이블카+디피랑</b> · 같은 통영, 차로 20분 안쪽</div>
           <a class="go" href="https://link.coupang.com/a/jpL9FJSBXg">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
 
       <article class="stay ticket">
         <div class="photo">
-          <span class="rank">08</span>
+          <span class="rank">02</span>
           <span class="kind">레저 할인권</span>
           <img src="leisure3.jpg" alt="통영 케이블카 1회왕복 + 디피랑" loading="lazy">
           <span class="onphoto">미륵산 위에서 한려수도를 한눈에</span>
         </div>
         <div class="body">
           <span class="ticket-stub">🚡 케이블카 + 야간 미디어아트</span>
-          <div class="region">경남 통영 · 케이블카</div>
+          <div class="region">경남 통영 · 케이블카 [놀거리]</div>
           <h3>통영 케이블카 1회왕복 + 디피랑
             <small>케이블카 + 디피랑(야간 미디어아트) 묶음권</small>
           </h3>
@@ -496,37 +359,58 @@
             <span class="chip deal">정가 대비 27%</span>
             <span class="dot"></span><span>묶음 할인권</span>
           </div>
+          <div class="pairline"><span class="n">↔</span>01번 프레전트에 묶는 놀거리 · 케이블카역 → 동피랑 차로 15분</div>
           <a class="go" href="https://link.coupang.com/a/jpNc1uyaaG">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- ================= PACKAGE 04 ================= -->
-  <section class="pkg">
+  <!-- ================= COURSE 02 ================= -->
+  <section class="pkg" id="course2">
     <div class="pkg-head">
       <div class="pkg-top">
-        <span class="pkg-no">PACKAGE 04</span>
-        <span class="pkg-day">제주</span>
+        <span class="pkg-no">COURSE 02</span>
+        <span class="pkg-who" data-card="유아 · 어린이 가족">🧸 유아 · 어린이 가족</span>
+        <span class="pkg-day">1박 2일 · 제주</span>
       </div>
-      <h2>제주 코스
-        <small>독채 1 + 아쿠아리움 1</small>
+      <h2>유아·어린이 가족 나들이 코스
+        <small>아이와 함께 · 실내 아쿠아리움 → 조용한 독채 → 아침 산책</small>
       </h2>
-      <p class="route"><span class="ico">🐬</span>첫날 낮엔 아쿠아플라넷, 밤엔 조용한 독채에서 하룻밤. 비 와도 되는 코스.</p>
+      <p class="route"><span class="ico">🐬</span>비 와도 되는 실내 아쿠아리움으로 하루를 보내고, 밤엔 아이 재울 수 있는 조용한 독채. 제주 동부로 들어가는 코스.</p>
+      <div class="tl" data-card="D1 아쿠아플라넷(실내) → 동부 독채 · D2 송당 산책 후 공항">
+        <div class="tl-row">
+          <span class="tl-day">DAY 1</span>
+          <ul>
+            <li><span class="t">12:30</span>중문에서 점심</li>
+            <li><span class="t">14:00</span><b>아쿠아플라넷 제주</b> · 실내라 비·바람 상관없이 2~3시간</li>
+            <li><span class="t">17:30</span>마트에서 아침거리 장보기</li>
+            <li><span class="t">18:30</span><b>순덕이별당</b> 체크인 (독채·복층, 16시부터 체크인)</li>
+          </ul>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day">DAY 2</span>
+          <ul>
+            <li><span class="t">09:00</span>독채에서 늦은 아침</li>
+            <li><span class="t">10:30</span>송당 들판 산책 · 높은오름 입구까지 걸어서 3분</li>
+            <li><span class="t">12:00</span>체크아웃 → 공항</li>
+          </ul>
+        </div>
+      </div>
     </div>
 
     <div class="stays">
       <article class="stay stay-card">
         <div class="photo">
-          <span class="rank">09</span>
+          <span class="rank">03</span>
           <span class="kind">독채 스테이</span>
           <img src="stay6.jpg" alt="제주 순덕이별당 야경" loading="lazy">
           <span class="onphoto">제주 밤, 불 켜진 작은 별장</span>
         </div>
         <div class="body">
-          <div class="region">제주 · 독채 감성숙소</div>
+          <div class="region">제주 구좌 · 독채 감성숙소 [숙소]</div>
           <h3>제주 순덕이별당
-            <small>제주에서 조용히 하룻밤</small>
+            <small>아이 재우기 좋은 조용한 독채, 송당 들판</small>
           </h3>
           <p class="point">비 온 뒤 <span class="hl">불빛이 젖은 길에 번지는 밤</span>이 예쁜 제주 독채예요.</p>
           <div class="price">
@@ -536,20 +420,21 @@
             <span class="chip plain">독채</span>
             <span class="dot"></span><span>1박 최저가</span>
           </div>
+          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>04번 아쿠아플라넷 제주</b> · 중문까지 차로 50분 안팎</div>
           <a class="go" href="https://link.coupang.com/a/jpMhSHj8ai">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
         </div>
       </article>
 
       <article class="stay ticket">
         <div class="photo">
-          <span class="rank">10</span>
+          <span class="rank">04</span>
           <span class="kind">레저 할인권</span>
           <img src="leisure4.jpg" alt="아쿠아플라넷 제주 입장권" loading="lazy">
           <span class="onphoto">비 와도 OK, 실내 대형 수조</span>
         </div>
         <div class="body">
           <span class="ticket-stub">🐠 아쿠아리움 · 1매</span>
-          <div class="region">제주 서귀포 · 아쿠아리움</div>
+          <div class="region">제주 서귀포 · 아쿠아리움 [놀거리]</div>
           <h3>아쿠아플라넷 제주 입장권
             <small>12월 특가 · 실내라 날씨 상관없어요</small>
           </h3>
@@ -563,17 +448,290 @@
             <span class="chip deal">12월 특가 21%</span>
             <span class="dot"></span><span>실내 관람</span>
           </div>
+          <div class="pairline"><span class="n">↔</span>03번 순덕이별당에 묶는 놀거리 · 유모차로 한 바퀴 도는 실내 코스</div>
           <a class="go" href="https://link.coupang.com/a/jpNeJiTrJk">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
         </div>
       </article>
     </div>
   </section>
 
+  <!-- ================= COURSE 03 ================= -->
+  <section class="pkg" id="course3">
+    <div class="pkg-head">
+      <div class="pkg-top">
+        <span class="pkg-no">COURSE 03</span>
+        <span class="pkg-who" data-card="초등 · 액티비티">🎢 초등 · 액티비티</span>
+        <span class="pkg-day">1박 2일 · 양평/이천</span>
+      </div>
+      <h2>초등·신나는 액티비티 코스
+        <small>물놀이 좋아하는 초등과 · 숙소 프라이빗 풀 → 이천 테르메덴</small>
+      </h2>
+      <p class="route"><span class="ico">🎢</span>첫날은 숙소 프라이빗 풀에서 물놀이, 다음 날은 이천 테르메덴 온천 풀. 물놀이를 두 번 하는 코스예요.</p>
+      <div class="tl" data-card="D1 숙소 프라이빗 풀·바비큐 · D2 이천 테르메덴(차 40~50분)">
+        <div class="tl-row">
+          <span class="tl-day">DAY 1</span>
+          <ul>
+            <li><span class="t">15:00</span><b>양평 에피소드706</b> 체크인 · 용문산 자락 독채</li>
+            <li><span class="t">16:00</span>조명 켜진 <b>야외 풀</b>에서 물놀이 (겨울철 풀 운영은 날짜 선택 때 확인)</li>
+            <li><span class="t">19:00</span>바비큐 · 불멍</li>
+          </ul>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day">DAY 2</span>
+          <ul>
+            <li><span class="t">09:00</span>숙소에서 아침</li>
+            <li><span class="t">11:00</span><b>이천 테르메덴</b> 풀앤스파 · 용문에서 차로 40~50분</li>
+            <li><span class="t">16:00</span>온천에 몸 데우고 귀가</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="stays">
+      <article class="stay stay-card">
+        <div class="photo">
+          <span class="rank">05</span>
+          <span class="kind">프라이빗 풀</span>
+          <img src="stay1.jpg" alt="양평 에피소드706 프라이빗 풀" loading="lazy">
+          <span class="onphoto">불빛 켜진 풀에서 보내는 밤</span>
+        </div>
+        <div class="body">
+          <div class="region">경기 양평 용문 · 프라이빗 풀 독채 [숙소]</div>
+          <h3>양평 에피소드706
+            <small>밤에 더 예쁜, 불빛 켜진 야외 풀</small>
+          </h3>
+          <p class="point">조명 걸린 <span class="hl">프라이빗 야외 풀</span>과 카페 자리가 한 세트예요.</p>
+          <div class="price">
+            <span class="pct">10%</span>
+            <strong class="now">90,000<em>원</em></strong>
+            <span class="was">100,000원</span>
+          </div>
+          <div class="meta">
+            <span class="chip wow">와우회원 10%</span>
+            <span class="dot"></span><span>1박 최저가</span>
+          </div>
+          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>06번 이천 테르메덴</b> · 같은 수도권, 차로 40~50분</div>
+          <a class="go" href="https://link.coupang.com/a/jpNItcE3fE">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="stay ticket">
+        <div class="photo">
+          <span class="rank">06</span>
+          <span class="kind">레저 할인권</span>
+          <img src="leisure5.jpg" alt="이천 테르메덴 풀앤스파" loading="lazy">
+          <span class="onphoto">숲 속 노천온천, 겨울에 제일 좋은 곳</span>
+        </div>
+        <div class="body">
+          <span class="ticket-stub">♨️ 온천 · 풀앤스파</span>
+          <div class="region">경기 이천 · 온천 워터파크 [놀거리]</div>
+          <h3>이천 테르메덴 풀앤스파
+            <small>하이시즌권 · 사용 기간 12/1 ~ 2027.3.1</small>
+          </h3>
+          <p class="point">숲 속 <span class="hl">노천온천 + 실내외 풀</span>, 겨울에 물놀이 한 번 더.</p>
+          <div class="price">
+            <span class="pct">5%</span>
+            <strong class="now">23,700<em>원</em></strong>
+            <span class="was">25,000원</span>
+          </div>
+          <div class="meta">
+            <span class="chip deal">겨울 시즌권</span>
+            <span class="dot"></span><span>12/1~3/1 사용</span>
+          </div>
+          <div class="pairline"><span class="n">↔</span>05번 에피소드706에 묶는 놀거리 · 둘째 날 오전에 출발하면 딱</div>
+          <a class="go" href="https://link.coupang.com/a/jpOtCtq3no">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= COURSE 04 ================= -->
+  <section class="pkg" id="course4">
+    <div class="pkg-head">
+      <div class="pkg-top">
+        <span class="pkg-no">COURSE 04</span>
+        <span class="pkg-who" data-card="친구 · 감성">📸 친구 · 감성</span>
+        <span class="pkg-day">1박 2일 · 가평</span>
+      </div>
+      <h2>친구끼리 감성 인생샷 코스
+        <small>친구·동갑내기 · 파스텔 마을 인생샷 → 숲 보이는 실내 풀</small>
+      </h2>
+      <p class="route"><span class="ico">📸</span>낮엔 파스텔 지붕 골목에서 인생샷, 밤엔 숲이 창에 걸린 실내 풀. 사진만 남는 하루.</p>
+      <div class="tl" data-card="D1 쁘띠프랑스 인생샷 → 감성216 실내 풀 · D2 청평호 카페">
+        <div class="tl-row">
+          <span class="tl-day">DAY 1</span>
+          <ul>
+            <li><span class="t">13:00</span><b>쁘띠프랑스&amp;이탈리아마을</b> · 파스텔 골목 사진 스팟</li>
+            <li><span class="t">16:00</span><b>가평 감성216</b> 체크인 · 숲이 창에 걸린 실내 풀</li>
+            <li><span class="t">19:30</span>바비큐 · 튜브 하나로 사진 놀이</li>
+          </ul>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day">DAY 2</span>
+          <ul>
+            <li><span class="t">09:00</span>숙소 커피 · 늦은 아침</li>
+            <li><span class="t">11:00</span>청평호 카페 한 바퀴</li>
+            <li><span class="t">12:00</span>귀가</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="stays">
+      <article class="stay stay-card">
+        <div class="photo">
+          <span class="rank">07</span>
+          <span class="kind">스파 풀빌라</span>
+          <img src="stay2.jpg" alt="가평 감성216 스파 풀빌라 실내 수영장" loading="lazy">
+          <span class="onphoto">숲이 그대로 창에 걸린 실내 풀</span>
+        </div>
+        <div class="body">
+          <div class="region">가평 · 스파 풀빌라 [숙소]</div>
+          <h3>가평 감성216 스파 풀빌라 펜션
+            <small>스파 · 실내 풀 있는 가평 풀빌라</small>
+          </h3>
+          <p class="point">창밖이 <span class="hl">숲이라 더 예쁜 실내 풀</span>, 튜브 하나만 있어도 사진이 돼요.</p>
+          <div class="price">
+            <span class="pct">10%</span>
+            <strong class="now">101,700<em>원</em></strong>
+            <span class="was">113,000원</span>
+          </div>
+          <div class="meta">
+            <span class="chip wow">와우회원 10%</span>
+            <span class="dot"></span><span>1박 최저가</span>
+          </div>
+          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>08번 쁘띠프랑스</b> · 같은 가평, 체크인 전에 들르기 좋아요</div>
+          <a class="go" href="https://link.coupang.com/a/jpMbX4pIMC">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="stay ticket">
+        <div class="photo">
+          <span class="rank">08</span>
+          <span class="kind">레저 할인권</span>
+          <img src="leisure2.jpg" alt="쁘띠프랑스 이탈리아마을 입장권" loading="lazy">
+          <span class="onphoto">파스텔 지붕이 늘어선 프랑스 마을</span>
+        </div>
+        <div class="body">
+          <span class="ticket-stub">🏰 테마마을 · 1매</span>
+          <div class="region">경기 가평 · 테마마을 [놀거리]</div>
+          <h3>쁘띠프랑스 &amp; 이탈리아마을 입장권
+            <small>가평에서 이어서 들르기 좋은 테마마을</small>
+          </h3>
+          <p class="point">파스텔 지붕 골목이 <span class="hl">사진 스팟</span>인 곳, 12,000원이 제일 부담 없어요.</p>
+          <div class="price">
+            <span class="pct">25%</span>
+            <strong class="now">12,000<em>원</em></strong>
+            <span class="was">16,000원</span>
+          </div>
+          <div class="meta">
+            <span class="chip deal">정가 대비 25%</span>
+            <span class="dot"></span><span>특별 할인권</span>
+          </div>
+          <div class="pairline"><span class="n">↔</span>07번 감성216에 묶는 놀거리 · 체크인 15시 전에 사진 먼저</div>
+          <a class="go" href="https://link.coupang.com/a/jpNbp9416W">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= COURSE 05 ================= -->
+  <section class="pkg" id="course5">
+    <div class="pkg-head">
+      <div class="pkg-top">
+        <span class="pkg-no">COURSE 05</span>
+        <span class="pkg-who" data-card="부모님 · 시니어">🌿 부모님 · 시니어</span>
+        <span class="pkg-day">1박 2일 · 부산</span>
+      </div>
+      <h2>부모님 모시고 시니어 힐링 코스
+        <small>부모님·시니어 추천 · 창 전체가 산인 풀빌라 → 바다 위 케이블카</small>
+      </h2>
+      <p class="route"><span class="ico">🌿</span>걸음은 적게, 풍경은 크게. 창 전체가 산으로 열린 조용한 풀빌라에서 하루, 다음 날 바다 위 케이블카 한 번.</p>
+      <div class="tl" data-card="D1 누누하우스 체크인·온수풀 · D2 송도 해상케이블카(차 30~40분)">
+        <div class="tl-row">
+          <span class="tl-day">DAY 1</span>
+          <ul>
+            <li><span class="t">15:00</span><b>부산 누누하우스</b> 체크인 · 창 전체가 산</li>
+            <li><span class="t">16:00</span>실내 풀·데크에서 쉬기 (사계절 운영)</li>
+            <li><span class="t">18:00</span>바비큐 · 일찍 들어가 쉬기</li>
+          </ul>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day">DAY 2</span>
+          <ul>
+            <li><span class="t">09:00</span>숙소에서 아침</li>
+            <li><span class="t">10:30</span><b>송도 해상케이블카</b> 왕복 · 바다 위로 40분, 차로 30~40분</li>
+            <li><span class="t">12:30</span>남포동·자갈치에서 점심</li>
+            <li><span class="t">15:00</span>귀가</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="stays">
+      <article class="stay stay-card">
+        <div class="photo">
+          <span class="rank">09</span>
+          <span class="kind">프라이빗 풀빌라</span>
+          <img src="stay4.jpg" alt="부산 누누하우스 풀빌라 실내 수영장" loading="lazy">
+          <span class="onphoto">창을 열면 산, 물 위에 앉은 하루</span>
+        </div>
+        <div class="body">
+          <div class="region">부산 강서 · 프라이빗 풀빌라 [숙소]</div>
+          <h3>부산 누누하우스 풀빌라
+            <small>창 전체가 산으로 열린 실내 풀, 사계절 운영</small>
+          </h3>
+          <p class="point">창가 <span class="hl">프라이빗 수영장</span>에서 산을 통째로 봐요.</p>
+          <div class="price">
+            <span class="pct">10%</span>
+            <strong class="now">315,900<em>원</em></strong>
+            <span class="was">351,000원</span>
+          </div>
+          <div class="meta">
+            <span class="chip wow">와우회원 10%</span>
+            <span class="dot"></span><span>1박 최저가</span>
+          </div>
+          <div class="pairline"><span class="n">↔</span>이 숙소의 짝은 <b>10번 송도 해상케이블카</b> · 같은 부산, 차로 30~40분</div>
+          <a class="go" href="https://link.coupang.com/a/jpNLRcj09Y">쿠팡에서 날짜·가격 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="stay ticket">
+        <div class="photo">
+          <span class="rank">10</span>
+          <span class="kind">레저 할인권</span>
+          <img src="leisure6.jpg" alt="송도 해상케이블카 왕복탑승권" loading="lazy">
+          <span class="onphoto">바다 위를 가로지르는 40분</span>
+        </div>
+        <div class="body">
+          <span class="ticket-stub">🚡 해상케이블카 · 왕복</span>
+          <div class="region">부산 서구 · 해상케이블카 [놀거리]</div>
+          <h3>송도 해상케이블카 왕복탑승권
+            <small>12월권 · 사용 기간 12/1 ~ 12/31</small>
+          </h3>
+          <p class="point">바다 위로 <span class="hl">왕복 40분</span>, 앉아서 부산 앞바다를 다 봐요.</p>
+          <div class="price">
+            <span class="pct">7%</span>
+            <strong class="now">13,000<em>원</em></strong>
+            <span class="was">14,000원</span>
+          </div>
+          <div class="meta">
+            <span class="chip deal">정가 대비 7%</span>
+            <span class="dot"></span><span>12월 사용권</span>
+          </div>
+          <div class="pairline"><span class="n">↔</span>09번 누누하우스에 묶는 놀거리 · 둘째 날 점심은 남포동에서</div>
+          <a class="go" href="https://link.coupang.com/a/jpOyE0Tplc">쿠팡에서 할인권 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <div class="tips">
-    <h2><span class="ico">✓</span>예약 전에 이 3가지는 꼭 봐요</h2>
+    <h2><span class="ico">✓</span>예약 전에 이 4가지는 꼭 봐요</h2>
     <ol>
       <li>숙소는 <b>‘1박 최저가’</b>예요. 링크를 열고 <b>날짜를 먼저 바꿔 보세요.</b> 주말·연휴는 금액이 올라가요.</li>
-      <li>할인권은 <b>사용 기간·사용 인원·권종</b>이 정해져 있어요. 에버랜드는 2027년 1월 31일까지, 나머지는 상품 페이지의 유효기간을 확인하세요.</li>
+      <li>할인권은 <b>사용 기간</b>이 정해져 있어요. 테르메덴은 2027년 3월 1일까지, 송도 해상케이블카는 12월 31일까지, 나머지는 상품 페이지의 유효기간을 확인하세요.</li>
+      <li><b>야외 풀·온천 운영</b>은 계절과 날짜에 따라 달라요. 물놀이 코스(03·04)는 날짜를 고를 때 운영 여부를 먼저 확인하세요.</li>
       <li>숙소 <b>취소·환불 규정</b>과 결제 화면의 <b>최종 금액·객실 인원</b>을 마지막에 다시 확인하세요.</li>
     </ol>
   </div>
