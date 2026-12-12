@@ -2588,10 +2588,10 @@ document.documentElement.className = document.documentElement.className.replace(
     });
   }
 
-  /* URL 해시: #travel / #course1~5 → 여행 탭, #deals → 특가 탭 */
+  /* URL 해시: #travel / #course1~10 → 여행 탭, #deals → 특가 탭 */
   function fromHash() {
     var h = (window.location.hash || '').replace('#', '');
-    if (h === 'travel' || /^course[1-5]$/.test(h)) {
+    if (h === 'travel' || /^course([1-9]|10)$/.test(h)) {
       activate('travel', /^course/.test(h) ? h : null);
     } else {
       activate('deals');
