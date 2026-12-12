@@ -1787,11 +1787,15 @@
     }
   }
 
-  function scrollToTabs() {
+  /* 탭을 바꾸면 새 코너의 머리말이 보이도록 그 패널 위로 올라갑니다
+     (sticky 탭 바는 붙어 있어도 문서상 위치가 아니므로 패널 기준으로 계산) */
+  function scrollToPaneTop() {
+    var pane = document.querySelector('.pane.is-active');
+    if (!pane) return;
     var bar = document.querySelector('.hub-tabs');
-    if (!bar) return;
-    var offset = (parseFloat(getComputedStyle(root).getPropertyValue('--topbar-h')) || 41) + 8;
-    var y = bar.getBoundingClientRect().top + window.pageYOffset - offset;
+    var offset = (parseFloat(getComputedStyle(root).getPropertyValue('--topbar-h')) || 41)
+      + (bar ? bar.offsetHeight : 0) + 12;
+    var y = Math.max(0, pane.getBoundingClientRect().top + window.pageYOffset - offset);
     if (window.pageYOffset > y + 2) window.scrollTo({ top: y, behavior: 'smooth' });
   }
 
@@ -1808,7 +1812,7 @@
   tabs.forEach(function (t) {
     t.addEventListener('click', function () {
       activate(t.getAttribute('data-tab'), null, { updateHash: true });
-      window.requestAnimationFrame(scrollToTabs);
+      window.requestAnimationFrame(scrollToPaneTop);
     });
   });
 
@@ -1816,7 +1820,7 @@
   Array.prototype.slice.call(document.querySelectorAll('[data-goto]')).forEach(function (b) {
     b.addEventListener('click', function () {
       activate(b.getAttribute('data-goto'), null, { updateHash: true });
-      window.requestAnimationFrame(scrollToTabs);
+      window.requestAnimationFrame(scrollToPaneTop);
     });
   });
 
