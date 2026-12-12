@@ -232,7 +232,7 @@
   }
 
   /* ---------- 탭 패널 ---------- */
-  .pane{display:none}
+  .pane{display:none;overflow-anchor:none}
   .pane.is-active{display:block;animation:paneIn .3s cubic-bezier(.2,.75,.3,1) both}
   @keyframes paneIn{
     from{opacity:0;transform:translateY(9px)}
@@ -1787,16 +1787,19 @@
     }
   }
 
-  /* 탭을 바꾸면 새 코너의 머리말이 보이도록 그 패널 위로 올라갑니다
-     (sticky 탭 바는 붙어 있어도 문서상 위치가 아니므로 패널 기준으로 계산) */
+  /* 탭을 바꾸면 새 코너의 머리말이 화면 위쪽에 오도록 이동합니다.
+     sticky 탭 바는 붙어 있어도 문서상 위치가 아니므로 패널 기준으로 계산하고,
+     패널이 바뀐 직후의 레이아웃이 확정된 다음(2프레임 뒤) 한 번에 이동합니다. */
   function scrollToPaneTop() {
-    var pane = document.querySelector('.pane.is-active');
-    if (!pane) return;
-    var bar = document.querySelector('.hub-tabs');
-    var offset = (parseFloat(getComputedStyle(root).getPropertyValue('--topbar-h')) || 41)
-      + (bar ? bar.offsetHeight : 0) + 12;
-    var y = Math.max(0, pane.getBoundingClientRect().top + window.pageYOffset - offset);
-    if (window.pageYOffset > y + 2) window.scrollTo({ top: y, behavior: 'smooth' });
+    window.requestAnimationFrame(function () {
+      var pane = document.querySelector('.pane.is-active');
+      if (!pane) return;
+      var bar = document.querySelector('.hub-tabs');
+      var offset = (parseFloat(getComputedStyle(root).getPropertyValue('--topbar-h')) || 41)
+        + (bar ? bar.offsetHeight : 0) + 12;
+      var y = Math.max(0, pane.getBoundingClientRect().top + window.pageYOffset - offset);
+      if (window.pageYOffset > y + 2) window.scrollTo(0, y);
+    });
   }
 
   /* URL 해시: #travel / #course1~5 → 여행 탭, #deals → 특가 탭 */
