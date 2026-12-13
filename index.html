@@ -50,19 +50,17 @@
     html{scroll-behavior:smooth}
   }
   body{
-    background:var(--bg);
+    background-color:var(--tab-base);
+    background-image:
+      radial-gradient(1200px 560px at 84% -12%, var(--tab-halo-1) 0%, rgba(255,255,255,0) 66%),
+      radial-gradient(900px 420px at 6% 0%, var(--tab-halo-2) 0%, rgba(255,255,255,0) 70%);
+    background-repeat:no-repeat;
     color:var(--ink);
     font-family:Pretendard, -apple-system, "Apple SD Gothic Neo", system-ui, sans-serif;
     -webkit-font-smoothing:antialiased;
     font-size:16px;
     line-height:1.5;
-    transition:background-color .35s ease;
-  }
-  body[data-tab="travel"]{
-    background:
-      radial-gradient(1200px 560px at 84% -12%, #FCF0D2 0%, rgba(252,240,210,0) 68%),
-      radial-gradient(900px 420px at 6% 0%, #FDF8EC 0%, rgba(253,248,236,0) 70%),
-      #FFFCF7;
+    transition:--tab-base .5s ease,--tab-halo-1 .5s ease,--tab-halo-2 .5s ease,background-color .5s ease;
   }
   a{-webkit-tap-highlight-color:transparent}
   .wrap{
@@ -77,14 +75,13 @@
   /* ---------- top bar ---------- */
   .topbar{
     position:sticky;top:0;z-index:30;
-    background:rgba(249,249,251,.92);
+    background:rgba(255,255,255,.88);
     backdrop-filter:saturate(180%) blur(12px);
     -webkit-backdrop-filter:saturate(180%) blur(12px);
-    border-bottom:1px solid rgba(17,24,39,.07);
+    border-bottom:1px solid var(--tab-line-soft);
     padding-top:env(safe-area-inset-top);
-    transition:background-color .35s ease,border-color .35s ease;
+    transition:background-color .35s ease,border-color .5s ease;
   }
-  body[data-tab="travel"] .topbar{background:rgba(255,252,247,.94);border-bottom-color:rgba(212,175,55,.24)}
   .topbar-in{
     max-width:1040px;margin:0 auto;
     padding:10px 16px;
@@ -176,64 +173,104 @@
   }
 
   /* ---------- 탭 바 (JavaScript 전환) ---------- */
+  /* 탭별 라이트 팔레트: body[data-tab] 이 --tab-* 값을 갈아끼우면
+     페이지 배경 · 탭바 테두리 · 활성 버튼 색이 같은 값으로 함께 바뀝니다. */
+  @property --tab-base{syntax:'<color>';inherits:true;initial-value:#FAF7FF}
+  @property --tab-halo-1{syntax:'<color>';inherits:true;initial-value:#E6D8FF}
+  @property --tab-halo-2{syntax:'<color>';inherits:true;initial-value:#F2ECFF}
+
+  body[data-tab="deals"]{
+    --tab-base:#FAF7FF; --tab-halo-1:#E6D8FF; --tab-halo-2:#F2ECFF;
+    --tab-accent:#7C3AED; --tab-accent-2:#5B21B6;
+    --tab-soft:#F3EEFF; --tab-ink:#5B21B6;
+    --tab-line:#E0D4FB; --tab-line-soft:#EBE2FC;
+    --tab-glow:rgba(124,58,237,.20);
+  }
+  body[data-tab="travel"]{
+    --tab-base:#F3FCFE; --tab-halo-1:#CFEFF9; --tab-halo-2:#E3FAF5;
+    --tab-accent:#0891B2; --tab-accent-2:#0E7490;
+    --tab-soft:#E6F7FC; --tab-ink:#0B6E8A;
+    --tab-line:#C9E9F3; --tab-line-soft:#DEF2F9;
+    --tab-glow:rgba(8,145,178,.20);
+  }
+  body[data-tab="desk"]{
+    --tab-base:#F3F7FF; --tab-halo-1:#D8E4FF; --tab-halo-2:#ECF2FF;
+    --tab-accent:#2563EB; --tab-accent-2:#1D4ED8;
+    --tab-soft:#E8F0FF; --tab-ink:#1D4ED8;
+    --tab-line:#D2E0FF; --tab-line-soft:#E4EDFF;
+    --tab-glow:rgba(37,99,235,.20);
+  }
+  body[data-tab="gift"]{
+    --tab-base:#FFF5F8; --tab-halo-1:#FFDDE9; --tab-halo-2:#FFF0F5;
+    --tab-accent:#DB2777; --tab-accent-2:#BE185D;
+    --tab-soft:#FFE9F1; --tab-ink:#BE185D;
+    --tab-line:#F9D3E1; --tab-line-soft:#FCE4ED;
+    --tab-glow:rgba(219,39,119,.18);
+  }
+  body[data-tab="fashion"]{
+    --tab-base:#FEF9F2; --tab-halo-1:#F7E4C6; --tab-halo-2:#FDF1DD;
+    --tab-accent:#B4632B; --tab-accent-2:#8A4A22;
+    --tab-soft:#FAEEDC; --tab-ink:#8A4A22;
+    --tab-line:#EEDCC0; --tab-line-soft:#F6EAD6;
+    --tab-glow:rgba(180,99,43,.18);
+  }
+
   .hub-tabs{
     position:sticky;
     top:var(--topbar-h);
     z-index:20;
     display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:5px;
-    background:rgba(255,255,255,.97);
-    backdrop-filter:saturate(160%) blur(10px);
-    -webkit-backdrop-filter:saturate(160%) blur(10px);
-    border:1px solid var(--violet-line);
+    grid-template-columns:repeat(5,1fr);
+    gap:4px;
+    background:rgba(255,255,255,.84);
+    backdrop-filter:saturate(180%) blur(16px);
+    -webkit-backdrop-filter:saturate(180%) blur(16px);
+    border:1.5px solid var(--tab-line);
     border-radius:18px;
     padding:5px;
-    margin:0 0 16px;
-    box-shadow:0 6px 20px rgba(17,24,39,.07);
-    transition:border-color .35s ease,box-shadow .35s ease;
-  }
-  body[data-tab="travel"] .hub-tabs{
-    border-color:rgba(212,175,55,.34);
-    box-shadow:0 8px 24px rgba(197,155,39,.14);
-    background:rgba(255,252,247,.97);
+    margin:0 0 18px;
+    box-shadow:0 1px 2px rgba(17,24,39,.05), 0 10px 26px var(--tab-glow);
+    transition:border-color .5s ease,box-shadow .5s ease,background-color .5s ease;
   }
   .hub-tab{
     -webkit-appearance:none;appearance:none;
-    border:0;background:transparent;font:inherit;cursor:pointer;
-    display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px 5px;
-    text-align:center;line-height:1.24;
-    font-size:12.4px;font-weight:800;letter-spacing:-.02em;
-    color:#6B7280;padding:10px 6px;border-radius:13px;
+    border:1px solid rgba(17,24,39,.07);
+    background:rgba(255,255,255,.74);
+    font:inherit;cursor:pointer;
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 6px;
+    text-align:center;line-height:1.22;
+    font-size:12.4px;font-weight:800;letter-spacing:-.03em;
+    color:#333C4B;
+    padding:10px 6px;border-radius:14px;
     word-break:keep-all;
-    transition:background-color .18s ease,color .18s ease,box-shadow .18s ease;
+    transition:background-color .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease,transform .18s ease;
   }
+  .hub-tab .tab-e{font-size:14.5px;line-height:1;transition:transform .25s ease}
+  .hub-tab .tab-l{white-space:nowrap}
   .hub-tab .tab-n{
-    font-size:10.5px;font-weight:800;letter-spacing:0;
-    padding:2px 7px;border-radius:999px;
-    background:#F1F2F6;color:#6B7280;
+    font-size:10.2px;font-weight:800;letter-spacing:0;
+    padding:1.5px 7px;border-radius:999px;
+    background:var(--tab-soft);color:var(--tab-ink);
+    border:1px solid var(--tab-line);
     font-variant-numeric:tabular-nums;
-    transition:background-color .18s ease,color .18s ease;
+    transition:background-color .25s ease,color .25s ease,border-color .25s ease;
   }
-  .hub-tab.is-active .tab-n{background:rgba(255,255,255,.24);color:#fff}
-  .hub-tab[data-tab="deals"].is-active{
-    background:linear-gradient(135deg,#7C3AED 0%, #5B21B6 100%);
+  .hub-tab:hover{background:#fff;border-color:var(--tab-line-soft)}
+  .hub-tab.is-active{
+    background:linear-gradient(135deg,var(--tab-accent) 0%, var(--tab-accent-2) 100%);
+    border-color:transparent;
     color:#fff;
-    box-shadow:0 4px 12px rgba(109,40,217,.26);
+    box-shadow:0 6px 16px var(--tab-glow), inset 0 1px 0 rgba(255,255,255,.30);
+    transform:translateY(-1px);
   }
-  .hub-tab[data-tab="travel"].is-active{
-    background:linear-gradient(135deg,#18181B 0%, #2B2721 52%, #18181B 100%);
-    color:#F5D77F;
-    box-shadow:0 4px 14px rgba(24,24,27,.30), inset 0 0 0 1px rgba(212,175,55,.6);
+  .hub-tab.is-active .tab-n{
+    background:rgba(255,255,255,.24);color:#fff;border-color:rgba(255,255,255,.40);
   }
-  .hub-tab[data-tab="travel"].is-active .tab-n{
-    background:rgba(245,215,127,.16);color:#F5D77F;
-  }
-  .hub-tab:not(.is-active):hover{background:#F7F5FB}
-  .hub-tab:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
-  @media (max-width:420px){
-    .hub-tab{font-size:11.4px;padding:9px 4px;gap:2px 4px}
-    .hub-tab .tab-n{font-size:9.8px;padding:1.5px 6px}
+  .hub-tab.is-active .tab-e{transform:scale(1.06)}
+  .hub-tab:focus-visible{outline:2.5px solid var(--tab-accent);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){
+    .hub-tab,.hub-tab .tab-n,.hub-tab .tab-e{transition:none}
+    .hub-tab.is-active{transform:none}
   }
 
   /* ---------- 탭 패널 ---------- */
@@ -1193,55 +1230,18 @@
   #pane-fashion .cpoint .hl{background:linear-gradient(transparent 62%,#F3E1C6 62%)}
   #pane-fashion .cgo{background:linear-gradient(135deg,#3A2A1E 0%,#6B4A2F 100%)}
 
-  /* 탭 바: 5개 탭 */
-  .hub-tabs{grid-template-columns:repeat(5,1fr)}
+  /* 탭 바: 5개 탭 · 모바일(390px) 최적화 */
   @media (max-width:560px){
-    .hub-tab{font-size:10.6px;padding:8px 2px;gap:1px 3px}
+    .hub-tabs{gap:3px;padding:4px;border-radius:16px;margin-left:-6px;margin-right:-6px}
+    .hub-tab{
+      flex-direction:column;flex-wrap:nowrap;gap:2px;
+      padding:8px 2px;font-size:11px;letter-spacing:-.045em;border-radius:12px;
+    }
+    .hub-tab .tab-e{font-size:13px}
     .hub-tab .tab-n{display:none}
   }
   @media (max-width:380px){
-    .hub-tab{font-size:9.8px;letter-spacing:-.03em}
-  }
-  @media (min-width:720px){.hub-tabs{grid-template-columns:repeat(5,1fr)}}
-  .hub-tab[data-tab="desk"].is-active{
-    background:linear-gradient(135deg,#2C3440 0%, #14181F 55%, #2C3440 100%);
-    color:#F3DC9E;
-    box-shadow:0 4px 14px rgba(20,24,31,.30), inset 0 0 0 1px rgba(214,183,126,.55);
-  }
-  .hub-tab[data-tab="desk"].is-active .tab-n{background:rgba(243,220,158,.18);color:#F3DC9E}
-  .hub-tab[data-tab="gift"].is-active{
-    background:linear-gradient(135deg,#5B3341 0%, #3A2029 55%, #5B3341 100%);
-    color:#F7DBE2;
-    box-shadow:0 4px 14px rgba(58,32,41,.30), inset 0 0 0 1px rgba(229,185,196,.55);
-  }
-  .hub-tab[data-tab="gift"].is-active .tab-n{background:rgba(247,219,226,.18);color:#F7DBE2}
-  body[data-tab="desk"] .hub-tabs{
-    border-color:rgba(184,146,74,.34);
-    box-shadow:0 8px 24px rgba(150,120,40,.13);
-    background:rgba(255,253,248,.97);
-  }
-  body[data-tab="gift"] .hub-tabs{
-    border-color:rgba(183,106,131,.30);
-    box-shadow:0 8px 24px rgba(150,80,100,.13);
-    background:rgba(255,250,251,.97);
-  }
-  .hub-tab[data-tab="fashion"].is-active{
-    background:linear-gradient(135deg,#5A3D28 0%, #2E2119 55%, #5A3D28 100%);
-    color:#F6E3C8;
-    box-shadow:0 4px 14px rgba(46,33,25,.30), inset 0 0 0 1px rgba(226,196,154,.55);
-  }
-  .hub-tab[data-tab="fashion"].is-active .tab-n{background:rgba(246,227,200,.18);color:#F6E3C8}
-  body[data-tab="fashion"]{
-    background:
-      radial-gradient(1200px 560px at 84% -12%, #F6E7D2 0%, rgba(246,231,210,0) 68%),
-      radial-gradient(900px 420px at 6% 0%, #FDF6EC 0%, rgba(253,246,236,0) 70%),
-      #FFFBF6;
-  }
-  body[data-tab="fashion"] .topbar{background:rgba(255,251,246,.94);border-bottom-color:rgba(176,123,69,.24)}
-  body[data-tab="fashion"] .hub-tabs{
-    border-color:rgba(176,123,69,.30);
-    box-shadow:0 8px 24px rgba(120,80,45,.13);
-    background:rgba(255,251,246,.97);
+    .hub-tab{font-size:10.4px}
   }
 
 </style>
@@ -1274,19 +1274,19 @@ document.documentElement.className = document.documentElement.className.replace(
   <nav class="hub-tabs" role="tablist" aria-label="서연의 오늘의 픽 코너">
     <button class="hub-tab is-active" type="button" role="tab" id="tab-deals"
             data-tab="deals" aria-controls="pane-deals" aria-selected="true" tabindex="0"
-            aria-label="🛒 오늘의 반품·살림 특가 (12)">🛒 반품·살림<span class="tab-n">12</span></button>
+            aria-label="🛒 오늘의 반품·살림 특가 (12)"><span class="tab-e" aria-hidden="true">🛒</span><span class="tab-l">반품·살림</span><span class="tab-n">12</span></button>
     <button class="hub-tab" type="button" role="tab" id="tab-travel"
             data-tab="travel" aria-controls="pane-travel" aria-selected="false" tabindex="-1"
-            aria-label="🏡 주말 1박 2일 여행·레저 (10코스)">🏡 여행·레저<span class="tab-n">10코스</span></button>
+            aria-label="🏡 주말 1박 2일 여행·레저 (10코스)"><span class="tab-e" aria-hidden="true">🏡</span><span class="tab-l">여행·레저</span><span class="tab-n">10코스</span></button>
     <button class="hub-tab" type="button" role="tab" id="tab-desk"
             data-tab="desk" aria-controls="pane-desk" aria-selected="false" tabindex="-1"
-            aria-label="💻 데스크·가젯 (8)">💻 데스크·가젯<span class="tab-n">8</span></button>
+            aria-label="💻 데스크·가젯 (8)"><span class="tab-e" aria-hidden="true">💻</span><span class="tab-l">데스크·가젯</span><span class="tab-n">8</span></button>
     <button class="hub-tab" type="button" role="tab" id="tab-gift"
             data-tab="gift" aria-controls="pane-gift" aria-selected="false" tabindex="-1"
-            aria-label="🎁 실패 없는 선물 (8)">🎁 선물<span class="tab-n">8</span></button>
+            aria-label="🎁 실패 없는 선물 (8)"><span class="tab-e" aria-hidden="true">🎁</span><span class="tab-l">선물</span><span class="tab-n">8</span></button>
     <button class="hub-tab" type="button" role="tab" id="tab-fashion"
             data-tab="fashion" aria-controls="pane-fashion" aria-selected="false" tabindex="-1"
-            aria-label="👔 패션 8종 (4가지 날)">👔 패션<span class="tab-n">8</span></button>
+            aria-label="👔 패션 8종 (4가지 날)"><span class="tab-e" aria-hidden="true">👔</span><span class="tab-l">패션</span><span class="tab-n">8</span></button>
   </nav>
 
   <!-- ===== 패널 1 ===== -->
