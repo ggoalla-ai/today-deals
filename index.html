@@ -1078,8 +1078,67 @@
   .citem:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(17,24,39,.05), 0 14px 28px rgba(17,24,39,.09)}
   .cpic{position:relative;background:#F7F5F0;aspect-ratio:1/1;overflow:hidden}
   .cpic img{width:100%;height:100%;object-fit:cover;display:block}
+
+  /* ---------- 상품 카드 스와이프 갤러리 (데스크·선물·패션) ---------- */
+  .cpic .gal{position:absolute;inset:0}
+  .cpic .gal-track{
+    display:flex;height:100%;width:100%;
+    overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+    scrollbar-width:none;-ms-overflow-style:none;
+    touch-action:pan-x pan-y;
+  }
+  .cpic .gal-track::-webkit-scrollbar{width:0;height:0;display:none}
+  .cpic .gal-img{
+    flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block;
+    scroll-snap-align:center;scroll-snap-stop:always;
+    -webkit-user-drag:none;user-select:none;
+  }
+  .cpic .gal-count{
+    position:absolute;right:8px;bottom:8px;z-index:4;
+    display:inline-flex;align-items:center;gap:1px;
+    background:rgba(20,16,12,.62);color:#fff;
+    font-size:10px;font-weight:800;letter-spacing:.02em;
+    padding:2px 7px;border-radius:999px;
+    border:1px solid rgba(255,255,255,.34);
+    backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+    font-variant-numeric:tabular-nums;
+  }
+  .cpic .gal-count b{color:#FFF1C1;font-weight:800}
+  .cpic .gal-count i{font-style:normal;opacity:.7;margin:0 1px}
+  .cpic .gal-dots{
+    position:absolute;left:0;right:0;bottom:10px;z-index:4;
+    display:flex;justify-content:center;align-items:center;gap:4px;
+    pointer-events:none;
+  }
+  .cpic .gal-dots i{
+    width:5px;height:5px;border-radius:999px;background:rgba(255,255,255,.6);
+    box-shadow:0 0 3px rgba(0,0,0,.35);
+    transition:width .2s ease,background-color .2s ease;
+  }
+  .cpic .gal-dots i.is-on{width:14px;background:#FFF1C1;box-shadow:0 0 6px rgba(0,0,0,.4)}
+  .cpic .gal-arrow{
+    display:none;position:absolute;top:50%;transform:translateY(-50%);z-index:5;
+    width:26px;height:26px;padding:0;border-radius:50%;cursor:pointer;
+    align-items:center;justify-content:center;
+    background:rgba(255,255,255,.9);color:#141416;
+    border:1px solid rgba(0,0,0,.14);
+    box-shadow:0 2px 8px rgba(18,14,6,.22);
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    font-size:15px;line-height:1;font-weight:700;
+    transition:opacity .18s ease,background-color .18s ease;
+  }
+  @media (hover:hover) and (pointer:fine){
+    .cpic .gal-arrow{display:inline-flex}
+  }
+  .cpic .gal-arrow.is-prev{left:6px}
+  .cpic .gal-arrow.is-next{right:6px}
+  .cpic .gal-arrow[disabled]{opacity:.3;cursor:default}
+  .cpic .gal-arrow:not([disabled]):hover{background:#fff}
   .ctag{
-    position:absolute;left:9px;top:9px;
+    position:absolute;left:9px;top:9px;z-index:6;
     font-size:10px;font-weight:900;letter-spacing:.02em;color:#3F3726;
     background:rgba(255,255,255,.94);border:1px solid #EADFC2;border-radius:999px;padding:3px 8px;
   }
@@ -2793,7 +2852,16 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="cset-items">
       <article class="citem">
         <div class="cpic">
-          <img src="desk/desk1_1.jpg" alt="신지모루 슬림폴드 노트북 거치대" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="신지모루 슬림폴드 노트북 거치대 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="desk/desk1_1.jpg" alt="신지모루 슬림폴드 노트북 거치대" loading="lazy" draggable="false">
+              <img class="gal-img" src="desk/desk1_1b.jpg" alt="신지모루 슬림폴드 거치대에 노트북을 올려 책상에 세워 둔 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">거치대</span>
         </div>
         <div class="cbody">
@@ -2809,7 +2877,16 @@ document.documentElement.className = document.documentElement.className.replace(
       </article>
       <article class="citem">
         <div class="cpic">
-          <img src="desk/desk1_2.jpg" alt="앤커 나노2 65W 미니 충전기" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="앤커 나노2 65W 미니 충전기 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="desk/desk1_2.jpg" alt="앤커 나노2 65W 미니 충전기" loading="lazy" draggable="false">
+              <img class="gal-img" src="desk/desk1_2b.jpg" alt="앤커 나노2 65W 충전기를 콘센트에 꽂아 노트북을 충전하는 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">충전기</span>
         </div>
         <div class="cbody">
@@ -2861,7 +2938,16 @@ document.documentElement.className = document.documentElement.className.replace(
       </article>
       <article class="citem">
         <div class="cpic">
-          <img src="desk/desk2_2.jpg" alt="로지텍 리프트 버티컬 무선 마우스" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="로지텍 리프트 버티컬 무선 마우스 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="desk/desk2_2.jpg" alt="로지텍 리프트 버티컬 무선 마우스" loading="lazy" draggable="false">
+              <img class="gal-img" src="desk/desk2_2b.jpg" alt="로지텍 리프트 그래파이트를 옆에서 본 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">마우스</span>
         </div>
         <div class="cbody">
@@ -2897,7 +2983,16 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="cset-items">
       <article class="citem">
         <div class="cpic">
-          <img src="desk/desk3_1.jpg" alt="앤커 나노 파워뱅크 45W" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="앤커 나노 파워뱅크 45W 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="desk/desk3_1.jpg" alt="앤커 나노 파워뱅크 45W" loading="lazy" draggable="false">
+              <img class="gal-img" src="desk/desk3_1b.jpg" alt="앤커 나노 파워뱅크 화이트와 일체형 USB-C 케이블" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">보조배터리</span>
         </div>
         <div class="cbody">
@@ -2913,7 +3008,16 @@ document.documentElement.className = document.documentElement.className.replace(
       </article>
       <article class="citem">
         <div class="cpic">
-          <img src="desk/desk3_2.jpg" alt="앤커 7-in-1 USB-C 허브" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="앤커 7-in-1 USB-C 허브 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="desk/desk3_2.jpg" alt="앤커 7-in-1 USB-C 허브" loading="lazy" draggable="false">
+              <img class="gal-img" src="desk/desk3_2b.jpg" alt="앤커 7-in-1 허브에 HDMI·USB 케이블과 카드리더를 꽂은 구성" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">허브</span>
         </div>
         <div class="cbody">
@@ -2949,7 +3053,16 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="cset-items">
       <article class="citem">
         <div class="cpic">
-          <img src="desk/desk4_1.jpg" alt="신지모루 맥세이프 셀픽스" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="신지모루 맥세이프 셀픽스 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="desk/desk4_1.jpg" alt="신지모루 맥세이프 셀픽스" loading="lazy" draggable="false">
+              <img class="gal-img" src="desk/desk4_1b.jpg" alt="신지모루 M 셀픽스에 아이폰을 맥세이프로 붙여 든 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">삼각대</span>
         </div>
         <div class="cbody">
@@ -3020,7 +3133,16 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="cset-items">
       <article class="citem">
         <div class="cpic">
-          <img src="gift/gift1_1.jpg" alt="뷰카 클래식 디퓨저 선물세트" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="뷰카 클래식 디퓨저 선물세트 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="gift/gift1_1.jpg" alt="뷰카 클래식 디퓨저 선물세트" loading="lazy" draggable="false">
+              <img class="gal-img" src="gift/gift1_1b.jpg" alt="뷰카 디퓨저 3개입 선물세트 박스와 본품 3병 구성" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">디퓨저</span>
         </div>
         <div class="cbody">
@@ -3072,7 +3194,16 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="cset-items">
       <article class="citem">
         <div class="cpic">
-          <img src="gift/gift2_1.jpg" alt="LAMY 사파리 만년필 해리포터 에디션" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="LAMY 사파리 만년필 해리포터 에디션 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="gift/gift2_1.jpg" alt="LAMY 사파리 만년필 해리포터 에디션" loading="lazy" draggable="false">
+              <img class="gal-img" src="gift/gift2_1b.jpg" alt="LAMY 사파리 만년필 그리핀도르 에디션의 기숙사 앰블럼 클립과 촉을 가까이서 본 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">만년필</span>
         </div>
         <div class="cbody">
@@ -3124,7 +3255,16 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="cset-items">
       <article class="citem">
         <div class="cpic">
-          <img src="gift/gift3_1.jpg" alt="스파알 포터블 목 어깨 마사지기" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="스파알 포터블 목 어깨 마사지기 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="gift/gift3_1.jpg" alt="스파알 포터블 목 어깨 마사지기" loading="lazy" draggable="false">
+              <img class="gal-img" src="gift/gift3_1b.jpg" alt="스파알 포터블 목 어깨 마사지기를 목에 걸고 쓰는 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">마사지기</span>
         </div>
         <div class="cbody">
@@ -3247,7 +3387,17 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="cset-items">
       <article class="citem">
         <div class="cpic">
-          <img src="fashion/fashion1_1.jpg" alt="미쏘 여성용 테일러드 오버핏 울 자켓" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="미쏘 여성용 테일러드 오버핏 울 자켓 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="fashion/fashion1_1.jpg" alt="미쏘 여성용 테일러드 오버핏 울 자켓" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion1_1b.jpg" alt="미쏘 테일러드 오버핏 울 자켓을 비니와 스커트에 맞춰 입은 착장" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion1_1c.jpg" alt="미쏘 테일러드 오버핏 울 자켓의 어깨선과 라펠을 가까이서 본 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+          </div>
           <span class="ctag">자켓</span>
         </div>
         <div class="cbody">
@@ -3263,7 +3413,17 @@ document.documentElement.className = document.documentElement.className.replace(
       </article>
       <article class="citem">
         <div class="cpic">
-          <img src="fashion/fashion1_2.jpg" alt="로엠 여성용 올데이 벨티드 원턱 와이드 밴딩 슬랙스" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="로엠 여성용 올데이 벨티드 원턱 와이드 밴딩 슬랙스 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="fashion/fashion1_2.jpg" alt="로엠 여성용 올데이 벨티드 원턱 와이드 밴딩 슬랙스" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion1_2b.jpg" alt="로엠 원턱 와이드 슬랙스를 블레이저에 맞춰 입은 정면 착장" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion1_2c.jpg" alt="로엠 원턱 와이드 슬랙스의 핀턱과 넓은 통을 가까이서 본 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+          </div>
           <span class="ctag">슬랙스</span>
         </div>
         <div class="cbody">
@@ -3299,7 +3459,17 @@ document.documentElement.className = document.documentElement.className.replace(
     <div class="cset-items">
       <article class="citem">
         <div class="cpic">
-          <img src="fashion/fashion2_1.jpg" alt="로엠 여성용 올데이 라운드넥 케이블 가디건" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="로엠 여성용 올데이 라운드넥 케이블 가디건 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="fashion/fashion2_1.jpg" alt="로엠 여성용 올데이 라운드넥 케이블 가디건" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion2_1b.jpg" alt="로엠 올데이 라운드넥 케이블 가디건을 입고 선 모습" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion2_1c.jpg" alt="로엠 케이블 가디건의 케이블 조직을 뒤에서 본 모습" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+          </div>
           <span class="ctag">가디건</span>
         </div>
         <div class="cbody">
@@ -3315,7 +3485,17 @@ document.documentElement.className = document.documentElement.className.replace(
       </article>
       <article class="citem">
         <div class="cpic">
-          <img src="fashion/fashion2_2.jpg" alt="로엠 여성용 스트레이트 데님 팬츠" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="로엠 여성용 스트레이트 데님 팬츠 사진 3장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="fashion/fashion2_2.jpg" alt="로엠 여성용 스트레이트 데님 팬츠" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion2_2b.jpg" alt="로엠 스트레이트 데님 팬츠를 입고 서점에 선 모습" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion2_2c.jpg" alt="로엠 스트레이트 데님 팬츠 정면 전신" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>3</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+          </div>
           <span class="ctag">데님</span>
         </div>
         <div class="cbody">
@@ -3367,7 +3547,16 @@ document.documentElement.className = document.documentElement.className.replace(
       </article>
       <article class="citem">
         <div class="cpic">
-          <img src="fashion/fashion3_2.jpg" alt="로엠 여성용 올데이 링클프리 셔츠" width="640" height="640" loading="lazy">
+          <div class="gal" data-gal>
+            <div class="gal-track" tabindex="0" role="group" aria-label="로엠 여성용 올데이 링클프리 셔츠 사진 2장, 좌우로 넘겨 보세요">
+              <img class="gal-img" src="fashion/fashion3_2.jpg" alt="로엠 여성용 올데이 링클프리 셔츠" loading="lazy" draggable="false">
+              <img class="gal-img" src="fashion/fashion3_2b.jpg" alt="로엠 올데이 링클프리 셔츠 아이보리 정면" loading="lazy" draggable="false">
+            </div>
+            <button class="gal-arrow is-prev" type="button" aria-label="이전 사진">&#8249;</button>
+            <button class="gal-arrow is-next" type="button" aria-label="다음 사진">&#8250;</button>
+            <span class="gal-count" aria-hidden="true"><b>1</b><i>/</i>2</span>
+            <div class="gal-dots" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
           <span class="ctag">셔츠</span>
         </div>
         <div class="cbody">
