@@ -1137,8 +1137,11 @@
   /* 탭 바: 5개 탭 */
   .hub-tabs{grid-template-columns:repeat(5,1fr)}
   @media (max-width:560px){
-    .hub-tab{font-size:10.8px;padding:9px 2px;gap:1px 3px;word-break:normal;overflow-wrap:anywhere}
+    .hub-tab{font-size:10.6px;padding:8px 2px;gap:1px 3px}
     .hub-tab .tab-n{display:none}
+  }
+  @media (max-width:380px){
+    .hub-tab{font-size:9.8px;letter-spacing:-.03em}
   }
   @media (min-width:720px){.hub-tabs{grid-template-columns:repeat(5,1fr)}}
   .hub-tab[data-tab="desk"].is-active{
