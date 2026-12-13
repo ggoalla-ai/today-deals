@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>서연's 오늘의 픽 | 반품특가 · 여행코스 · 데스크 · 선물</title>
+<title>서연's 오늘의 픽 | 반품특가 · 여행코스 · 데스크 · 선물 · 패션</title>
 <meta name="description" content="반품·살림 특가 12종, 주말 1박 2일 여행 코스 10개, 책상 셋업 4가지, 상황별 선물 8종을 한 페이지에서. 서연이 직접 골라 정리한 오늘의 픽.">
 <meta property="og:title" content="서연's 오늘의 픽 | 반품특가 · 여행 · 데스크 · 선물">
 <meta property="og:description" content="생필품 특가부터 1박 2일 감성 코스, 책상 셋업과 상황별 선물까지 — 직접 골라 정리한 오늘의 픽.">
@@ -963,7 +963,7 @@
   /* =========================================================
      프리미엄 큐레이션 코너 (#pane-desk, #pane-gift)
      ========================================================= */
-  #pane-desk,#pane-gift{padding-top:2px}
+  #pane-desk,#pane-gift,#pane-fashion{padding-top:2px}
   .hp-hero{padding:4px 0 2px}
   .hp-eyebrow{
     display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;
@@ -1114,9 +1114,33 @@
   .cgo:hover{filter:brightness(1.12)}
   .cgo .arrow{font-weight:900}
 
-  /* 탭 바: 4개 탭 */
-  .hub-tabs{grid-template-columns:1fr 1fr}
-  @media (min-width:720px){.hub-tabs{grid-template-columns:repeat(4,1fr)}}
+  /* 패션 코너: 모던 에스프레소 · 웜 카멜 */
+  #pane-fashion .hp-eyebrow{color:#8A5326;background:#F7EBDC}
+  #pane-fashion .hp-title .hp-accent{color:#A96B32}
+  #pane-fashion .hp-title .hp-mark{color:#8A5326;background:#F7EBDC}
+  #pane-fashion .hp-nav a{color:#8A5A33;background:#FDF7EF;border-color:#EDDCC6}
+  #pane-fashion .hp-nav a:hover{background:#F8EBD8;border-color:#E0C7A4}
+  #pane-fashion .hp-legend{background:#FFFBF5;border-color:#EFE1CD}
+  #pane-fashion .hp-legend .lg{color:#8A5326;background:#F7EBDC}
+  #pane-fashion .cset{background:#FFFDF9;border-color:#EDDFC9;box-shadow:0 2px 6px rgba(140,100,60,.05), 0 14px 34px rgba(120,85,45,.08)}
+  #pane-fashion .cset::before{background:linear-gradient(90deg,#E2C49A,#B07B45 42%,#EBD7B7)}
+  #pane-fashion .cset-head{background:linear-gradient(180deg,#FBF2E4 0%,#FFFDF9 100%)}
+  #pane-fashion .cset-no{color:#8A5326;background:#F6E7D2}
+  #pane-fashion .cset-who{color:#7A4F2C;border-color:#EEDCC4}
+  #pane-fashion .cset-budget{color:#8A5326;background:#F7EBDC}
+  #pane-fashion .cset-sum{background:linear-gradient(135deg,#2E2119 0%,#4A3527 100%);box-shadow:0 8px 18px rgba(70,48,32,.18)}
+  #pane-fashion .ctag{color:#7A4F2C;border-color:#EEDCC4}
+  #pane-fashion .clove{color:#8A5326;background:#F7EBDC}
+  #pane-fashion .cpoint .hl{background:linear-gradient(transparent 62%,#F3E1C6 62%)}
+  #pane-fashion .cgo{background:linear-gradient(135deg,#3A2A1E 0%,#6B4A2F 100%)}
+
+  /* 탭 바: 5개 탭 */
+  .hub-tabs{grid-template-columns:repeat(5,1fr)}
+  @media (max-width:560px){
+    .hub-tab{font-size:10.8px;padding:9px 2px;gap:1px 3px;word-break:normal;overflow-wrap:anywhere}
+    .hub-tab .tab-n{display:none}
+  }
+  @media (min-width:720px){.hub-tabs{grid-template-columns:repeat(5,1fr)}}
   .hub-tab[data-tab="desk"].is-active{
     background:linear-gradient(135deg,#2C3440 0%, #14181F 55%, #2C3440 100%);
     color:#F3DC9E;
@@ -1139,6 +1163,24 @@
     box-shadow:0 8px 24px rgba(150,80,100,.13);
     background:rgba(255,250,251,.97);
   }
+  .hub-tab[data-tab="fashion"].is-active{
+    background:linear-gradient(135deg,#5A3D28 0%, #2E2119 55%, #5A3D28 100%);
+    color:#F6E3C8;
+    box-shadow:0 4px 14px rgba(46,33,25,.30), inset 0 0 0 1px rgba(226,196,154,.55);
+  }
+  .hub-tab[data-tab="fashion"].is-active .tab-n{background:rgba(246,227,200,.18);color:#F6E3C8}
+  body[data-tab="fashion"]{
+    background:
+      radial-gradient(1200px 560px at 84% -12%, #F6E7D2 0%, rgba(246,231,210,0) 68%),
+      radial-gradient(900px 420px at 6% 0%, #FDF6EC 0%, rgba(253,246,236,0) 70%),
+      #FFFBF6;
+  }
+  body[data-tab="fashion"] .topbar{background:rgba(255,251,246,.94);border-bottom-color:rgba(176,123,69,.24)}
+  body[data-tab="fashion"] .hub-tabs{
+    border-color:rgba(176,123,69,.30);
+    box-shadow:0 8px 24px rgba(120,80,45,.13);
+    background:rgba(255,251,246,.97);
+  }
 
 </style>
 <script>/* JS가 있으면 첫 페인트 전에 no-js 폴백을 끕니다(두 코너가 동시에 그려지는 깜빡임 방지) */
@@ -1158,7 +1200,7 @@ document.documentElement.className = document.documentElement.className.replace(
   <!-- ===== 페이지 마스트헤드 (통합 성격 안내) ===== -->
   <div class="page-head">
     <h1>매일 고르는 <span class="a1">알뜰 특가</span> <span class="amp">&amp;</span> <span class="a2">취향 좋은 큐레이션</span></h1>
-    <p>생필품 특가부터 주말 1박 2일 코스, 책상 위 셋업, 상황별 선물까지 — 오늘 쓸 것과 이번 주말 갈 곳, 그리고 건넬 선물을 한 페이지에 모았어요.</p>
+    <p>생필품 특가부터 주말 1박 2일 코스, 책상 위 셋업, 상황별 선물, 날마다의 출근룩까지 — 오늘 쓸 것과 이번 주말 갈 곳, 건넬 선물, 그리고 입을 옷을 한 페이지에 모았어요.</p>
   </div>
   </div>
 
@@ -1181,6 +1223,9 @@ document.documentElement.className = document.documentElement.className.replace(
     <button class="hub-tab" type="button" role="tab" id="tab-gift"
             data-tab="gift" aria-controls="pane-gift" aria-selected="false" tabindex="-1"
             aria-label="🎁 실패 없는 선물 (8)">🎁 선물<span class="tab-n">8</span></button>
+    <button class="hub-tab" type="button" role="tab" id="tab-fashion"
+            data-tab="fashion" aria-controls="pane-fashion" aria-selected="false" tabindex="-1"
+            aria-label="👔 패션 8종 (4가지 날)">👔 패션<span class="tab-n">8</span></button>
   </nav>
 
   <!-- ===== 패널 1 ===== -->
@@ -3169,9 +3214,235 @@ document.documentElement.className = document.documentElement.className.replace(
     </button>
   </section>
 
+  <section class="pane" id="pane-fashion" role="tabpanel" aria-labelledby="tab-fashion">
+    <header class="hp-hero">
+      <p class="hp-eyebrow">👔 패션 8종 · 4가지 날</p>
+      <h2 class="hp-title">어떤 날 입을지로 고르는<br><span class="hp-accent">실패 없는 출근룩</span> <span class="hp-mark">4가지 날</span></h2>
+      <p class="hp-lede">미팅·금요일·한파·주말 — <b>날마다 두 벌</b>씩 놓았어요.
+      사이즈가 이미 검증된 브랜드 라인과 클래식 아이템만 골라서, 하나만 사도 되고 둘을 같이 입으면 한 벌이 됩니다.
+      가격은 오늘 오전에 직접 열어 확인한 <b>판매가</b>예요.</p>
+      <nav class="hp-nav"><a href="#fashion1">🎯 미팅 있는 날</a><a href="#fashion2">☕ 금요일 오피스</a><a href="#fashion3">🧥 한파 출근길</a><a href="#fashion4">🥐 주말 브런치</a></nav>
+      <div class="hp-legend"><span class="lg">고르는 법</span> 한 날에 <b>두 가지</b> — 하나만 골라도 되고, 같이 담으면 세트가 돼요.
+      가격은 <b>지금 판매가</b>이고, 위쪽 <b>세트 합계</b>는 둘 다 담았을 때 금액이에요. 사이즈·색상은 상품 페이지에서 확인하세요.</div>
+    </header>
+
+  <section class="cset" id="fashion1">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 01</span>
+        <span class="cset-who">🎯 미팅 있는 날</span>
+        <span class="cset-budget">한 벌 12만원대</span>
+      </div>
+      <h2>미팅 있는 날은 테일러드로<small>울 자켓 + 원턱 와이드 슬랙스 · 위아래 모두 여유 있는 핏</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">119,950<em>원</em></strong>
+        <span class="sum-love">✦ 미쏘 · 로엠</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>자켓은 오버핏, 슬랙스는 와이드 — 한 사이즈 고민이 줄어요. 회의가 긴 날에도 앉았다 일어난 자리가 덜 보입니다.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="fashion/fashion1_1.jpg" alt="미쏘 여성용 테일러드 오버핏 울 자켓" width="640" height="640" loading="lazy">
+          <span class="ctag">자켓</span>
+        </div>
+        <div class="cbody">
+          <h3>미쏘 여성용 테일러드 오버핏 울 자켓<small>MIWJKGT1PG · 울 혼합 오버핏</small></h3>
+          <span class="clove">✦ 미쏘</span>
+          <p class="cpoint"><span class="hl">울 혼합</span> 테일러드라 한겨울 미팅 자리에도 단정해요.</p>
+          <div class="cprice">
+            <strong class="cnow">85,000<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jq8qEJBKdE">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="fashion/fashion1_2.jpg" alt="로엠 여성용 올데이 벨티드 원턱 와이드 밴딩 슬랙스" width="640" height="640" loading="lazy">
+          <span class="ctag">슬랙스</span>
+        </div>
+        <div class="cbody">
+          <h3>로엠 올데이 벨티드 원턱 와이드 슬랙스<small>다크그레이 · 벨티드 원턱</small></h3>
+          <span class="clove">✦ 로엠</span>
+          <p class="cpoint"><span class="hl">벨트가 달려</span> 허리선이 잡히고, 밴딩이라 하루 종일 편해요.</p>
+          <div class="cprice">
+            <strong class="cnow">34,950<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jq8y9diiw8">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="fashion2">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 02</span>
+        <span class="cset-who">☕ 금요일 오피스</span>
+        <span class="cset-budget">한 벌 6만원대</span>
+      </div>
+      <h2>금요일은 니트에 데님 한 장<small>케이블 가디건 + 스트레이트 데님 · 같은 브랜드로 핏을 맞췄어요</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">59,900<em>원</em></strong>
+        <span class="sum-love">✦ 로엠 2종</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>같은 브랜드로 맞추면 색과 핏이 어긋나지 않아요. 가디건은 걸치고, 데님은 그대로 — 하루가 편한 쪽으로.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="fashion/fashion2_1.jpg" alt="로엠 여성용 올데이 라운드넥 케이블 가디건" width="640" height="640" loading="lazy">
+          <span class="ctag">가디건</span>
+        </div>
+        <div class="cbody">
+          <h3>로엠 올데이 라운드넥 케이블 가디건<small>브라운 · 라운드넥 케이블 조직</small></h3>
+          <span class="clove">✦ 로엠</span>
+          <p class="cpoint"><span class="hl">케이블 조직</span>이라 셔츠 위에 걸쳐도 눌리지 않아요.</p>
+          <div class="cprice">
+            <strong class="cnow">29,950<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jq8B7aflcG">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="fashion/fashion2_2.jpg" alt="로엠 여성용 스트레이트 데님 팬츠" width="640" height="640" loading="lazy">
+          <span class="ctag">데님</span>
+        </div>
+        <div class="cbody">
+          <h3>로엠 여성용 스트레이트 데님 팬츠<small>미디엄 블루 · 스트레이트 핏</small></h3>
+          <span class="clove">✦ 로엠</span>
+          <p class="cpoint"><span class="hl">스트레이트 핏</span> — 힙을 덮어 출근에도 주말에도 그대로.</p>
+          <div class="cprice">
+            <strong class="cnow">29,950<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jq8EjP4vNk">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="fashion3">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 03</span>
+        <span class="cset-who">🧥 한파 출근길</span>
+        <span class="cset-budget">한 벌 7만원대</span>
+      </div>
+      <h2>추운 날 출근은 코트 안에 셔츠 하나<small>벨티드 트렌치 + 링클프리 셔츠 · 벗어도 단정한 레이어드</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">73,590<em>원</em></strong>
+        <span class="sum-love">✦ 나인식스뉴욕 · 로엠</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>코트 안에 셔츠만 받치면 끝. 셔츠는 아이보리라 어떤 코트 색에도 붙어요.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="fashion/fashion3_1.jpg" alt="나인식스뉴욕 클래식 벨티드 더블 트렌치 롱 코트" width="640" height="640" loading="lazy">
+          <span class="ctag">트렌치</span>
+        </div>
+        <div class="cbody">
+          <h3>나인식스뉴욕 클래식 벨티드 더블 트렌치 롱 코트<small>NQ3JH002L0 · 카멜</small></h3>
+          <span class="clove">✦ 나인식스뉴욕</span>
+          <p class="cpoint"><span class="hl">더블 버튼 + 벨트</span>로 허리를 잡아 주는 클래식 핏.</p>
+          <div class="cprice">
+            <strong class="cnow">43,640<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jq8FIl4mfQ">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="fashion/fashion3_2.jpg" alt="로엠 여성용 올데이 링클프리 셔츠" width="640" height="640" loading="lazy">
+          <span class="ctag">셔츠</span>
+        </div>
+        <div class="cbody">
+          <h3>로엠 올데이 링클프리 셔츠<small>RMYWG49A11 · 아이보리</small></h3>
+          <span class="clove">✦ 로엠</span>
+          <p class="cpoint"><span class="hl">링클프리</span> 원단이라 아침에 그냥 걸쳐도 돼요.</p>
+          <div class="cprice">
+            <strong class="cnow">29,950<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jq8Hms3ok0">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cset" id="fashion4">
+    <div class="cset-head">
+      <div class="cset-top">
+        <span class="cset-no">SET 04</span>
+        <span class="cset-who">🥐 주말 브런치</span>
+        <span class="cset-budget">한 벌 6만원대</span>
+      </div>
+      <h2>주말 브런치엔 니트 원피스 하나<small>반폴라 미디 원피스 + 토트 크로스백 · 준비 5분</small></h2>
+      <div class="cset-sum">
+        <span class="sum-k">세트 합계</span>
+        <strong class="sum-v">60,590<em>원</em></strong>
+        <span class="sum-love">✦ 양놀 · 리치모리</span>
+        <span class="sum-note">두 개를 함께 담았을 때 · 각 상품 가격은 아래 카드에</span>
+      </div>
+      <p class="cset-line"><span class="ico">✦</span>원피스 하나에 가방만 들면 준비 끝. 가방은 월요일 출근 가방으로도 그대로 씁니다.</p>
+    </div>
+    <div class="cset-items">
+      <article class="citem">
+        <div class="cpic">
+          <img src="fashion/fashion4_1.jpg" alt="양놀 반폴라 긴팔 니트 미디 원피스" width="640" height="640" loading="lazy">
+          <span class="ctag">원피스</span>
+        </div>
+        <div class="cbody">
+          <h3>양놀 반폴라 긴팔 니트 미디 원피스<small>오트밀 · 반폴라 미디</small></h3>
+          <span class="clove">✦ 양놀</span>
+          <p class="cpoint"><span class="hl">반폴라 미디</span> — 목선은 따뜻하고 다리는 길어 보여요.</p>
+          <div class="cprice">
+            <strong class="cnow">29,790<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jq8Iuf6Bau">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="citem">
+        <div class="cpic">
+          <img src="fashion/fashion4_2.jpg" alt="리치모리 클래식 토트 크로스백" width="640" height="640" loading="lazy">
+          <span class="ctag">가방</span>
+        </div>
+        <div class="cbody">
+          <h3>리치모리 클래식 토트 크로스백<small>블랙 · 토트 + 크로스 스트랩</small></h3>
+          <span class="clove">✦ 리치모리</span>
+          <p class="cpoint"><span class="hl">토트 + 크로스</span> 두 가지로 멜 수 있어요.</p>
+          <div class="cprice">
+            <strong class="cnow">30,800<em>원</em></strong>
+            <span class="cship">· 쿠팡 판매가</span>
+          </div>
+          <a class="cgo" href="https://link.coupang.com/a/jq8JIZ482m">쿠팡에서 보기 <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+    <button class="other-link" type="button" data-goto="gift">
+      <span class="t">🎁 상황별 선물도 같이 볼까요?</span>
+      <span class="s">집들이·승진·부모님·기념일, 상황마다 두 가지씩 고른 선물 8종이 네 번째 탭에 있어요 →</span>
+    </button>
+  </section>
+
   <footer class="site-foot">
     <div class="foot-t">가격 확인 시각</div>
-    <p>살림·반품 특가 12종은 <b>2026년 12월 13일(일) 오전 8시 50분</b>, 여행·레저 10개 코스와 데스크·선물 16종은 같은 날 <b>오후 5시 25분</b> 기준으로 직접 열어 확인한 값이에요.</p>
+    <p>살림·반품 특가 12종은 <b>2026년 12월 13일(일) 오전 8시 50분</b>, 여행·레저 10개 코스와 데스크·선물 16종은 같은 날 <b>오후 5시 25분</b>, 패션 8종은 같은 날 <b>오전 10시 20분</b> 기준으로 직접 열어 확인한 값이에요.</p>
     <p>쿠폰·재고·판매자 사정에 따라 실제 결제 가격과 등급 구성은 달라질 수 있어요. 숙소 금액은 <b>1박 최저가</b>, 할인권은 <b>판매처 판매가</b>이며 날짜·요일·객실·권종에 따라 달라지고, 여행 사진은 각 숙소·시설이 공개한 실제 사진(여기어때·공식 홈페이지 등)이라 판매처 대표 이미지와 다를 수 있어요.</p>
     <span class="law">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   </footer>
@@ -3180,7 +3451,7 @@ document.documentElement.className = document.documentElement.className.replace(
 
 <noscript>
   <div style="max-width:1040px;margin:0 auto;padding:0 16px 40px;font-size:12.5px;line-height:1.6;color:#4B5563">
-    자바스크립트를 켜면 탭으로 넘겨 볼 수 있어요. 지금은 네 코너를 위아래로 모두 표시합니다.
+    자바스크립트를 켜면 탭으로 넘겨 볼 수 있어요. 지금은 다섯 코너를 위아래로 모두 표시합니다.
   </div>
 </noscript>
 
@@ -3264,6 +3535,8 @@ document.documentElement.className = document.documentElement.className.replace(
       activate('desk', /^desk[1-4]$/.test(h) ? h : null);
     } else if (h === 'gift' || /^gift[1-4]$/.test(h)) {
       activate('gift', /^gift[1-4]$/.test(h) ? h : null);
+    } else if (h === 'fashion' || /^fashion[1-4]$/.test(h)) {
+      activate('fashion', /^fashion[1-4]$/.test(h) ? h : null);
     } else {
       activate('deals');
     }
